@@ -1,0 +1,6002 @@
+[
+ {
+  "id":0,
+  "q":"What is the more common name for a lexicon, of which Dr. Johnson's is an early example?",
+  "ta":"Dictionary",
+  "entropy":0.21990089712734448
+ },
+ {
+  "id":1,
+  "q":"Which city, the third largest in Denmark, is the birthplace of Hans Christian Andersen?",
+  "ta":"Odense",
+  "entropy":0.42248490936118555
+ },
+ {
+  "id":2,
+  "q":"By which name is the drug acetylsalicylic acid better known?",
+  "ta":"Aspirin",
+  "entropy":0.015138948970337756
+ },
+ {
+  "id":3,
+  "q":"Who described a cauliflower as a cabbage with a college education",
+  "ta":"Mark Twain",
+  "entropy":0.15164203594662048
+ },
+ {
+  "id":4,
+  "q":"Who was the first President of the French Fifth Republic?",
+  "ta":"Charles de Gaulle",
+  "entropy":0.08320877941345067
+ },
+ {
+  "id":5,
+  "q":"Who won the FIFA World Cup for Association Football in Germany in 2006?",
+  "ta":"Italy",
+  "entropy":0.19772195335147238
+ },
+ {
+  "id":6,
+  "q":"According to the Bible, Jesus was at a wedding in Cana when he turned water into what?",
+  "ta":"Wine",
+  "entropy":0.24851721593291456
+ },
+ {
+  "id":7,
+  "q":"Which Dutch artist painted 'The Seven Deadly Sins and the Four Last Things' in approximately 1500?",
+  "ta":"Hieronymus Bosch",
+  "entropy":0.1621735156095632
+ },
+ {
+  "id":8,
+  "q":"What is the name of the longest bone in the upper arm?",
+  "ta":"HUMERUS",
+  "entropy":0.05560615792287743
+ },
+ {
+  "id":9,
+  "q":"In which country was Nick Leeson when his unauthorised trades on the futures market brought about the collapse of Barings Bank?",
+  "ta":"SINGAPORE",
+  "entropy":0.253553150677691
+ },
+ {
+  "id":10,
+  "q":"What word can mean either a song for sailors or a dilapidated house?",
+  "ta":"Shanty",
+  "entropy":0.21538594962009905
+ },
+ {
+  "id":11,
+  "q":"What mostly-dead language was used to write the Hindu Vedas?",
+  "ta":"Sanskrit",
+  "entropy":0.2417852306224314
+ },
+ {
+  "id":12,
+  "q":"Just as The Lord of the Rings franchise gave a major fillip to New Zealand's tourism, the HBO hit Game of Thrones (predominantly) had a similar effect on what part of the world?",
+  "ta":"Northern Ireland",
+  "entropy":0.5213442353518764
+ },
+ {
+  "id":13,
+  "q":"Which 1950 film stars Bette Davis as Margo Channing, an aging Broadway star?",
+  "ta":"ALL ABOUT EVE",
+  "entropy":0.01941927669755277
+ },
+ {
+  "id":14,
+  "q":"Who was the first test tube baby",
+  "ta":"Louise Brown",
+  "entropy":0.04709968733158814
+ },
+ {
+  "id":15,
+  "q":"Cable-stayed, Pontoon and Suspension are all types of what?",
+  "ta":"Bridges",
+  "entropy":0.11817173837041844
+ },
+ {
+  "id":16,
+  "q":"Which king married Elizabeth of York, the daughter of Edward IV and Elizabeth Woodville?",
+  "ta":"HENRY VII",
+  "entropy":0.23270732493460555
+ },
+ {
+  "id":17,
+  "q":"\"Who joined Roy Jenkins, Bill Rogers and Shirley Williams as the Social Democrats \"\"Gang of Four\"\"?\"",
+  "ta":"DAVID OWEN",
+  "entropy":0.42351252698594344
+ },
+ {
+  "id":18,
+  "q":"What is Homer's local bar called?",
+  "ta":"Moe's Tavern",
+  "entropy":0.06586680002937222
+ },
+ {
+  "id":19,
+  "q":"Which bank, the fourth largest investment bank in the USA, filed for bankruptcy on September 15th 2008?",
+  "ta":"Lehman Brothers",
+  "entropy":0.16606821693587068
+ },
+ {
+  "id":20,
+  "q":"Where was the supposedly golden land of El Dorado?",
+  "ta":"South America",
+  "entropy":0.37919789399272574
+ },
+ {
+  "id":21,
+  "q":"\u2018Triticum\u2019 is the Latin name for which cereal crop?",
+  "ta":"Wheat",
+  "entropy":0.05442555312818047
+ },
+ {
+  "id":22,
+  "q":"What is Dr Doom's first name?",
+  "ta":"Victor",
+  "entropy":0.21416721592132407
+ },
+ {
+  "id":23,
+  "q":"On which river is the German town of Wittenburg?",
+  "ta":"Elbe",
+  "entropy":0.2852079186387105
+ },
+ {
+  "id":24,
+  "q":"Which artist painted 'The Birth of Venus'?",
+  "ta":"SANDRO BOTTICELLI",
+  "entropy":0.025662653327103623
+ },
+ {
+  "id":25,
+  "q":"Often used in sushi, which Japanese delicacy consists of very fresh raw seafood, sliced into thin pieces and served with a dipping sauce?",
+  "ta":"SASHIMI",
+  "entropy":0.04563415072956389
+ },
+ {
+  "id":26,
+  "q":"Which town in Hertfordshire was founded in 1903 as the world's first Garden City?",
+  "ta":"LETCHWORTH",
+  "entropy":0.2172609200808757
+ },
+ {
+  "id":27,
+  "q":"In the Royal Air Force, which rank is between Squadron Leader and Group Captain?",
+  "ta":"Wing Commander",
+  "entropy":0.3648173145740351
+ },
+ {
+  "id":28,
+  "q":"In which county is Greenham Common, scene of the peace camp from 1981 to 2001?",
+  "ta":"BERKSHIRE",
+  "entropy":0.8075725727577171
+ },
+ {
+  "id":29,
+  "q":"The secret police force created by Papa Doc Duvalier, the Tonton Macoute terrorized the citizens of what country?",
+  "ta":"Haiti",
+  "entropy":0.03431094367717586
+ },
+ {
+  "id":30,
+  "q":"What is the name of the substance obtained from the dried bladders of fish, used in brewing and wine-making ?",
+  "ta":"ISINGLASS",
+  "entropy":0.12827886519405077
+ },
+ {
+  "id":31,
+  "q":"A monument begun in 1948, in the Black Hills of South Dakota , when finished, will be of which American Indian Lakota chief?",
+  "ta":"CRAZY HORSE",
+  "entropy":0.29379709143655985
+ },
+ {
+  "id":32,
+  "q":"In 1946, what useful gadget was invented by Percy Spencer?",
+  "ta":"MICROWAVE OVEN",
+  "entropy":0.3751270826860759
+ },
+ {
+  "id":33,
+  "q":"Tony Curtis played Albert DeSalvo in which 1968 film?",
+  "ta":"The Boston Strangler",
+  "entropy":0.46781687826137625
+ },
+ {
+  "id":34,
+  "q":"Who was the Egyptian sun god? (Hint: his name is only two letters long)",
+  "ta":"Ra",
+  "entropy":0.16547771211201917
+ },
+ {
+  "id":35,
+  "q":"Which make of rocket propels research hardware for the European Space Agency?",
+  "ta":"ARIANE",
+  "entropy":0.33714730569511325
+ },
+ {
+  "id":36,
+  "q":"After being called various names including the Congo Free State, Belgian Congo and Congo-Lopoldville, what was the (now) Democratic Republic of the Congo known as?",
+  "ta":"Zaire",
+  "entropy":0.36906680031185984
+ },
+ {
+  "id":37,
+  "q":"Author Malcolm Gladwell popularized the notion (2000s) that to become truly expert at something a minimum of how many hours practice is required?",
+  "ta":"10,000",
+  "entropy":0.02699180052909249
+ },
+ {
+  "id":38,
+  "q":"Who played the part of Betty Rizzo in the film 'Grease'?",
+  "ta":"STOCKARD CHANNING",
+  "entropy":0.07856521519441356
+ },
+ {
+  "id":39,
+  "q":"On the sleeve of the 'Beatles' album 'Abbey Road', who has a cigarette in his right hand?",
+  "ta":"PAUL McCARTNEY",
+  "entropy":0.3432713832604244
+ },
+ {
+  "id":40,
+  "q":"What instrument is the basis of the occupational name for a stringed instrument maker, notably of violins and guitars?",
+  "ta":"Lute",
+  "entropy":0.5238878465136383
+ },
+ {
+  "id":41,
+  "q":"The author Dick Francis was formerly famous in which sport?",
+  "ta":"Horse racing",
+  "entropy":0.45934776262704585
+ },
+ {
+  "id":42,
+  "q":"According to the Gospel of Luke, in which village did two disciples meet Jesus after the resurrection and ate with him \u2013 a scene depicted by Titian, Caravaggio and others?",
+  "ta":"EMMAUS",
+  "entropy":0.40467884255759107
+ },
+ {
+  "id":43,
+  "q":"Who played the Penguin in the 1992 film Batman Returns?",
+  "ta":"Danny Devito",
+  "entropy":0.13594748728116188
+ },
+ {
+  "id":44,
+  "q":"What is the flagship campus of the University of California?",
+  "ta":"Berkeley",
+  "entropy":0.7326888965485417
+ },
+ {
+  "id":45,
+  "q":"What nation ended conscription to its Bundeswehr in 2011?",
+  "ta":"Germany",
+  "entropy":0.29590561655607733
+ },
+ {
+  "id":46,
+  "q":"Which often embattled city is the supposed resting place of OT patriarch Abraham?",
+  "ta":"HEBRON",
+  "entropy":0.3085762460538976
+ },
+ {
+  "id":47,
+  "q":"Who was the last South African to win the Open Golf Championship?",
+  "ta":"ERNIE ELS",
+  "entropy":0.21680510169225234
+ },
+ {
+  "id":48,
+  "q":"May 24, 1941 saw the birth, in Duluth MN, of one Robert Allen Zimmerman, who has spent the last 50 years entertaining us under what name?",
+  "ta":"Bob Dylan",
+  "entropy":0.10524038356000444
+ },
+ {
+  "id":49,
+  "q":"Which organ that develops in pregnant women provides the unborn baby with nourishment and oxygen?",
+  "ta":"PLACENTA",
+  "entropy":0.1876494148121041
+ },
+ {
+  "id":50,
+  "q":"Which is the main city in the New Zealand region of Canterbury?",
+  "ta":"Christchurch",
+  "entropy":0.036785831929122575
+ },
+ {
+  "id":51,
+  "q":"How many bonus points does a Scrabble player receive when playing all 7 of their tiles in a single turn?",
+  "ta":"50",
+  "entropy":0.10021905186277244
+ },
+ {
+  "id":52,
+  "q":"Who is the father of the modern country of Turkey?",
+  "ta":"Mustafa Kemal Atat\u00fcrk",
+  "entropy":0.17204529563964277
+ },
+ {
+  "id":53,
+  "q":"Which Louisiana port is regarded as the birthplace of jazz",
+  "ta":"New Orleans",
+  "entropy":0.010747970131135522
+ },
+ {
+  "id":54,
+  "q":"Which writer created the detective Harry Hole?",
+  "ta":"JO NESBO",
+  "entropy":0.03537789835337018
+ },
+ {
+  "id":55,
+  "q":"The parliament of which country has met at the Binnenhof since 1446?",
+  "ta":"Netherlands",
+  "entropy":0.33331536330178474
+ },
+ {
+  "id":56,
+  "q":"What name is given to a word formed from the initial letters of a series of words e.g. AIDS?",
+  "ta":"Acronym",
+  "entropy":0.10264666615713763
+ },
+ {
+  "id":57,
+  "q":"Name the character played by Anthony Perkins in Hitchcock's 1960 movie, Psycho.",
+  "ta":"Norman Bates",
+  "entropy":0.05104134865016895
+ },
+ {
+  "id":58,
+  "q":"In the TV series 'Rawhide', what was Clint Eastwood's character called?",
+  "ta":"Rowdy Yates",
+  "entropy":0.09160133720493528
+ },
+ {
+  "id":59,
+  "q":"Ares, equating to the Roman god Mars, is the Greek god of?",
+  "ta":"War",
+  "entropy":0.24733240474789175
+ },
+ {
+  "id":60,
+  "q":"\"\"\"Everything's All Right\"\" and \"\"Heaven on Their Minds\"\" are songs from which musical?\"",
+  "ta":"Jesus Christ Superstar",
+  "entropy":0.019823392005033122
+ },
+ {
+  "id":61,
+  "q":"A rhombus has how any sides?",
+  "ta":"4",
+  "entropy":0.0020919726745666774
+ },
+ {
+  "id":62,
+  "q":"What is the name of Rose Tyler\u2019s boyfriend in the UK television series \u2018Doctor Who\u2019?",
+  "ta":"Mickey Smith",
+  "entropy":0.4243030009169244
+ },
+ {
+  "id":63,
+  "q":"What city has the busiest European underground railway system?",
+  "ta":"Moscow",
+  "entropy":0.5517996534906727
+ },
+ {
+  "id":64,
+  "q":"Who is the current holder (May 2009) of the Olympic and World record for the 100 metres at 9.69 seconds?",
+  "ta":"Usain Bolt",
+  "entropy":0.13702394836117512
+ },
+ {
+  "id":65,
+  "q":"What is the nationality of singer Rihanna?",
+  "ta":"BARBADIAN",
+  "entropy":0.043627919239901135
+ },
+ {
+  "id":66,
+  "q":"What was the name of the first human spaceflight to land on the moon, in July 1969?",
+  "ta":"Apollo 11",
+  "entropy":0.07147531248415377
+ },
+ {
+  "id":67,
+  "q":"Rheumatism affects what part of the body?",
+  "ta":"Joints",
+  "entropy":0.11769223595704766
+ },
+ {
+  "id":68,
+  "q":"\"About which British politician did Francois Mitterrand say, \"\"She has the mouth of Marilyn Monroe and the eyes of Caligula?\"\"\"",
+  "ta":"Margaret Thatcher",
+  "entropy":0.11558117832680245
+ },
+ {
+  "id":69,
+  "q":"Who did late actor Humphrey Bogart marry in 1945?",
+  "ta":"Lauren Bacall",
+  "entropy":0.035926853200932106
+ },
+ {
+  "id":70,
+  "q":"\"How many \"\"tribes of Israel\"\" were there that descended from Jacob/Israel?\"",
+  "ta":"12",
+  "entropy":0.01850420219145492
+ },
+ {
+  "id":71,
+  "q":"What is the common name for a cavy?",
+  "ta":"Guinea Pig",
+  "entropy":0.32093555674959573
+ },
+ {
+  "id":72,
+  "q":"\"What pen name was used by the Spanish orator Dolores Ibarruri, who said \"\"It is better to die on your feet than to live on your knees\"\"?\"",
+  "ta":"La Pasionaria",
+  "entropy":0.22577459423369156
+ },
+ {
+  "id":73,
+  "q":"What is a prong of a fork called",
+  "ta":"Tine",
+  "entropy":0.1291226874306269
+ },
+ {
+  "id":74,
+  "q":"What is the largest internal human organ?",
+  "ta":"Liver",
+  "entropy":0.49556677632585416
+ },
+ {
+  "id":75,
+  "q":"What is the colour of the jersey worn by the leader in the Tour de France",
+  "ta":"Yellow",
+  "entropy":0.32874261537461336
+ },
+ {
+  "id":76,
+  "q":"The Crucible, a 1953 play by Arthur Miller, was set in what city?",
+  "ta":"Salem",
+  "entropy":0.5228611208869586
+ },
+ {
+  "id":77,
+  "q":"Who is Steffi Graf's husband?",
+  "ta":"Andre Agassi",
+  "entropy":0.1417460624080062
+ },
+ {
+  "id":78,
+  "q":"Klaipeda is the main port sewing which EU country?",
+  "ta":"LITHUANIA",
+  "entropy":0.1349699858472567
+ },
+ {
+  "id":79,
+  "q":"The best selling comedy recording artist of all time, which comedian is best known for his \"You might be a redneck\" one liners?",
+  "ta":"Jeff Foxworthy",
+  "entropy":0.10397116187181206
+ },
+ {
+  "id":80,
+  "q":"Sharing its name with another name for the city of Troy, what is the largest bone in the pelvis called?",
+  "ta":"Ilium",
+  "entropy":0.19232723924072462
+ },
+ {
+  "id":81,
+  "q":"Who starred along side Glen Campbell in the 1969 movie True Grit, based on a 1968 novel by Charles Portis?",
+  "ta":"John Wayne",
+  "entropy":0.26466015540356097
+ },
+ {
+  "id":82,
+  "q":"What is the state capital of New Mexico?",
+  "ta":"Santa Fe",
+  "entropy":0.04109655438231037
+ },
+ {
+  "id":83,
+  "q":"The flower-gardened residence Giverny, in Normandy, France, was home to what impressionist painter, noted for his garden pond scenes?",
+  "ta":"Claude Monet",
+  "entropy":0.020164965496822115
+ },
+ {
+  "id":84,
+  "q":"What are the Yeoman Warders, who have guarded the Tower of London since 1485, commonly called?",
+  "ta":"Beefeaters",
+  "entropy":0.011883283782253772
+ },
+ {
+  "id":85,
+  "q":"The western part of the island of Timor belongs to which country?",
+  "ta":"INDONESIA",
+  "entropy":0.47493141276586043
+ },
+ {
+  "id":86,
+  "q":"In which city was the first Disney theme park opened in 1955?",
+  "ta":"Anaheim",
+  "entropy":0.3664060157301301
+ },
+ {
+  "id":87,
+  "q":"Mamucium was the Roman name for which English city?",
+  "ta":"Manchester",
+  "entropy":0.30895619124165785
+ },
+ {
+  "id":88,
+  "q":"Those poor \u201cThree Blind Mice\u201d of nursery rhyme fame had their tails cut off by the farmer\u2019s wife using what sharp instrument?",
+  "ta":"A carving knife",
+  "entropy":0.47608512099822303
+ },
+ {
+  "id":89,
+  "q":"What goes after Netscape in the name of a popular Internet browser?",
+  "ta":"Navigator",
+  "entropy":0.722243487915668
+ },
+ {
+  "id":90,
+  "q":"What is the name of the city that was built to house workers on the Hoover Dam?",
+  "ta":"Boulder City",
+  "entropy":0.08421650517545562
+ },
+ {
+  "id":91,
+  "q":"Easter Island (Rapa Nui) belongs to which country?",
+  "ta":"Chile",
+  "entropy":0.08685570995032844
+ },
+ {
+  "id":92,
+  "q":"In which modern country was the capital of Aztec Empire sited?",
+  "ta":"MEXICO",
+  "entropy":0.051222101057347647
+ },
+ {
+  "id":93,
+  "q":"The skin of a shark was once used commercially as sandpaper. True or false?",
+  "ta":"True",
+  "entropy":0.2034154823941065
+ },
+ {
+  "id":94,
+  "q":"Muhammad Ali (who was born Cassius Marcellus Clay Jr.) is associated with which sport?",
+  "ta":"Boxing",
+  "entropy":0.23039278896543433
+ },
+ {
+  "id":95,
+  "q":"In Edinburgh what name is given to the streets that link the Castle with Holyrood Palace?",
+  "ta":"ROYAL MILE",
+  "entropy":0.19964303124033544
+ },
+ {
+  "id":96,
+  "q":"Who created the TV series Futurama'?",
+  "ta":"MATT GROENING",
+  "entropy":0.08074317606383809
+ },
+ {
+  "id":97,
+  "q":"What is the sum of all the numbers on a roulette wheel?",
+  "ta":"666",
+  "entropy":0.2864417917426686
+ },
+ {
+  "id":98,
+  "q":"In May 1987 the first ever Rugby Union World Cup was won by which nation?",
+  "ta":"New Zealand",
+  "entropy":0.07298028815369277
+ },
+ {
+  "id":99,
+  "q":"Slovenia was once part of which former European country?",
+  "ta":"Yugoslavia",
+  "entropy":0.13465456488168692
+ },
+ {
+  "id":100,
+  "q":"The Semperoper is the opera house of what European city? (hint: Slaughterhouse-Five)",
+  "ta":"Dresden",
+  "entropy":0.8176900185475776
+ },
+ {
+  "id":101,
+  "q":"The novels of Jo Nesbo which feature detective 'Harry Hole' were originally written in which European language?",
+  "ta":"NORWEGIAN",
+  "entropy":0.07615585162522782
+ },
+ {
+  "id":102,
+  "q":"Who plays the title character in the TV series 'Mrs Brown's Boys'?",
+  "ta":"BRENDAN O'CARROLL",
+  "entropy":0.06694843164423524
+ },
+ {
+  "id":103,
+  "q":"In which city does the Jacques Cartier Bridge span the St. Lawrence River?",
+  "ta":"MONTREAL",
+  "entropy":0.2454065461866505
+ },
+ {
+  "id":104,
+  "q":"Who did William the Conqueror appoint as his first Archbishop of Canterbury in 1070?",
+  "ta":"LANFRANC",
+  "entropy":0.02473919617729425
+ },
+ {
+  "id":105,
+  "q":"The Australian kookaburra is one of the largest species of which bird ?",
+  "ta":"KINGFISHER",
+  "entropy":0.14332778605540963
+ },
+ {
+  "id":106,
+  "q":"The Roman numerals DCLXVI equate to what number?",
+  "ta":"666",
+  "entropy":0.6617465532159769
+ },
+ {
+  "id":107,
+  "q":"Clio, typically holding a scroll, is the ancient Greek muse of?",
+  "ta":"History",
+  "entropy":0.04046884118678781
+ },
+ {
+  "id":108,
+  "q":"Who was the queen of the Brigantes who handed Caractacus over to the Romans?",
+  "ta":"Cartimandua",
+  "entropy":0.13420147139196859
+ },
+ {
+  "id":109,
+  "q":"What name is given to the HQ of the USA's Department of Defence?",
+  "ta":"The Pentagon",
+  "entropy":0.22818674766185024
+ },
+ {
+  "id":110,
+  "q":"In which north west town do councillors represent wards called Werneth, Saddleworth South and Shaw?",
+  "ta":"OLDHAM",
+  "entropy":0.31319958390071545
+ },
+ {
+  "id":111,
+  "q":"\"Which actress starred opposite Alan Ladd in the film \"\"The Blue Dahlia\"\"?\"",
+  "ta":"Veronica Lake",
+  "entropy":0.18647017370942331
+ },
+ {
+  "id":112,
+  "q":"How many sides does a dodecahedron have?",
+  "ta":"12",
+  "entropy":0.0006083011161772138
+ },
+ {
+  "id":113,
+  "q":"Who married Catharine von Bora, a former nun?",
+  "ta":"Martin Luther",
+  "entropy":0.3244426860026255
+ },
+ {
+  "id":114,
+  "q":"Which sport was, allegedly, invented by Abner Doubleday in Cooperstown, New York in 1839?",
+  "ta":"BASEBALL",
+  "entropy":0.19481774845484598
+ },
+ {
+  "id":115,
+  "q":"Which actress starred in the 1980s films The Breakfast Club and Pretty In Pink and later turned down the Julia Roberts role in Pretty Woman?",
+  "ta":"Molly Ringwald",
+  "entropy":0.012953372674726377
+ },
+ {
+  "id":116,
+  "q":"Who was on the English throne 1272 - 1307?",
+  "ta":"EDWARD I",
+  "entropy":0.3800576201274001
+ },
+ {
+  "id":117,
+  "q":"Who designed London's Regents Park in 1811?",
+  "ta":"John Nash",
+  "entropy":0.4744593881975147
+ },
+ {
+  "id":118,
+  "q":"\"Who wrote the songs \"\"Suzanne\"\", \"\"First We Take Manhattan\"\" and \"\"Everybody Knows\"\"?\"",
+  "ta":"Leonard Cohen",
+  "entropy":0.04436450065650005
+ },
+ {
+  "id":119,
+  "q":"The \u2018Aurora Australis\u2019 is also known by what name?",
+  "ta":"Southern Lights",
+  "entropy":0.14425727156368628
+ },
+ {
+  "id":120,
+  "q":"Pamplemousse is French for which fruit?",
+  "ta":"Grapefruit",
+  "entropy":0.19197434666021296
+ },
+ {
+  "id":121,
+  "q":"Who plays Minerva McGonagall in the Harry Potter films?",
+  "ta":"MAGGIE SMITH",
+  "entropy":0.3927122950763642
+ },
+ {
+  "id":122,
+  "q":"It takes a village to what?",
+  "ta":"Raise a Child",
+  "entropy":0.20455835461516736
+ },
+ {
+  "id":123,
+  "q":"Who wrote the three plays known as the Eugene Trilogy - Brighton Beach Memoirs, Biloxi Blues and Broadway Bound?",
+  "ta":"Neil Simon",
+  "entropy":0.03197870462592439
+ },
+ {
+  "id":124,
+  "q":"Who has played, on film, John Dillinger, Sweeney Todd, J M Barrie, Jack Kerouac and Ed Wood?",
+  "ta":"Johnny Depp",
+  "entropy":0.24961968707564466
+ },
+ {
+  "id":125,
+  "q":"In the acronym OFSTED, what one word do the letters ST represent?",
+  "ta":"STANDARDS",
+  "entropy":0.7711096276120658
+ },
+ {
+  "id":126,
+  "q":"The Hassan II Mosque, opened in 1993, with the world's tallest minaret, is in which country?",
+  "ta":"Morocco",
+  "entropy":0.08398093751204033
+ },
+ {
+  "id":127,
+  "q":"Where were the 1948 Olympics held?",
+  "ta":"London",
+  "entropy":0.22670276892009017
+ },
+ {
+  "id":128,
+  "q":"In which year did Winston Churchill retire as British Prime Minister?",
+  "ta":"1955",
+  "entropy":0.10122517612850397
+ },
+ {
+  "id":129,
+  "q":"Who is credited with overseeing the development of the computer mouse?",
+  "ta":"Douglas Engelbart",
+  "entropy":0.21092522541134498
+ },
+ {
+  "id":130,
+  "q":"What kind of bird appears on the flag of Papua New Guinea?",
+  "ta":"Bird of Paradise",
+  "entropy":0.2836930474416707
+ },
+ {
+  "id":131,
+  "q":"Who was British Foreign Secretary at the outbreak of World War I?",
+  "ta":"SIR EDWARD GREY",
+  "entropy":0.2271362315783769
+ },
+ {
+  "id":132,
+  "q":"Which actress took the lead roll in the 1988 film 'Working Girl'?",
+  "ta":"Melanie Griffith",
+  "entropy":0.18586350888977374
+ },
+ {
+  "id":133,
+  "q":"Phil Lynott was lead singer and bassist with which rock group from 1969 to 1983?",
+  "ta":"Thin Lizzy",
+  "entropy":0.1413579545699108
+ },
+ {
+  "id":134,
+  "q":"Under what pseudonym did Charles Lutwidge Dodgson write Alice's Adventures in Wonderland?",
+  "ta":"Lewis Carroll",
+  "entropy":0.03361402023515339
+ },
+ {
+  "id":135,
+  "q":"Who was the first American in space",
+  "ta":"Alan Shepard",
+  "entropy":0.11411534125327491
+ },
+ {
+  "id":136,
+  "q":"Who was Louis XVI's wife?",
+  "ta":"Marie Antoinette",
+  "entropy":0.01244043478321407
+ },
+ {
+  "id":137,
+  "q":"In what year did the Wright bros make their first powered flight",
+  "ta":"1903",
+  "entropy":0.008154391138245568
+ },
+ {
+  "id":138,
+  "q":"What city was sacked by Alaric and the Visigoths in 410 AD?",
+  "ta":"Rome",
+  "entropy":0.05274632883293768
+ },
+ {
+  "id":139,
+  "q":"What is the NATO phonetic alphabet call for Q?",
+  "ta":"Quebec",
+  "entropy":0.6034333647478988
+ },
+ {
+  "id":140,
+  "q":"Who recorded the album Listen Without Prejudice",
+  "ta":"George Michael",
+  "entropy":0.4184992085756815
+ },
+ {
+  "id":141,
+  "q":"Name the TV/movie actor who died in 2012 and starred in 1960s fantasy sitcom I Dream of Jeannie?",
+  "ta":"Larry Hagman",
+  "entropy":0.19655285717032067
+ },
+ {
+  "id":142,
+  "q":"According to Greek mythology, what was the name of the three headed dog which guarded the entrance to the underworld?",
+  "ta":"Cerberus",
+  "entropy":0.015211249252908942
+ },
+ {
+  "id":143,
+  "q":"\"Who was the \"\"Last King of Scotland\"\" in the film of that name?\"",
+  "ta":"Idi Amin",
+  "entropy":0.11499286067712905
+ },
+ {
+  "id":144,
+  "q":"What was the name of the secret police force run by former Haitian President Papa Doc Duvalier?",
+  "ta":"TONTON MACOUTES",
+  "entropy":0.21576277135080563
+ },
+ {
+  "id":145,
+  "q":"What colour are copper sulphate crystals?",
+  "ta":"Blue",
+  "entropy":0.36980881429759527
+ },
+ {
+  "id":146,
+  "q":"Gymnasium instructors often use a machine to determine a person's BMI reading. For what does the letter B stand?",
+  "ta":"BODY",
+  "entropy":0.4822081749011664
+ },
+ {
+  "id":147,
+  "q":"At which port do the rivers Rhine and Maas reach the sea?",
+  "ta":"Rotterdam",
+  "entropy":0.6492672343660378
+ },
+ {
+  "id":148,
+  "q":"Which English city stands on the river Nene?",
+  "ta":"Peterborough",
+  "entropy":0.2709439985686987
+ },
+ {
+  "id":149,
+  "q":"How many players in a baseball team?",
+  "ta":"9",
+  "entropy":0.0004187017534161185
+ },
+ {
+  "id":150,
+  "q":"Who directed the 1957 film 'The Bridge On The River Kwai'?",
+  "ta":"DAVID LEAN",
+  "entropy":0.006130847747379457
+ },
+ {
+  "id":151,
+  "q":"The Jasmund National Park is in which European country?",
+  "ta":"Germany",
+  "entropy":0.06432417423706698
+ },
+ {
+  "id":152,
+  "q":"What country has Baffin Bay to its west coast and Denmark Strait to its south-east?",
+  "ta":"Greenland",
+  "entropy":0.5714937684416981
+ },
+ {
+  "id":153,
+  "q":"Which British singer released a 2011 album entitled \u201921\u2019?",
+  "ta":"Adele",
+  "entropy":0.020538698081884924
+ },
+ {
+  "id":154,
+  "q":"Who was the first female presenter of Top Gear",
+  "ta":"Angela Rippon",
+  "entropy":0.5550997038270311
+ },
+ {
+  "id":155,
+  "q":"In what country did espresso originate?",
+  "ta":"Italy",
+  "entropy":0.13306288460805474
+ },
+ {
+  "id":156,
+  "q":"Which unit merged with the Royal Flying Corps to form the R.A.F in 1918?",
+  "ta":"Royal Naval Air Service",
+  "entropy":0.19924875139734788
+ },
+ {
+  "id":157,
+  "q":"What was the name of the killer who carried out the horrific massacre at Hungerford?",
+  "ta":"MICHAEL RYAN",
+  "entropy":0.43024363147060996
+ },
+ {
+  "id":158,
+  "q":"The Venus Rosewater Dish is awarded to the winners of which tennis event?",
+  "ta":"Wimbledon",
+  "entropy":0.309782909136928
+ },
+ {
+  "id":159,
+  "q":"In which English city was Dick Turpin hanged?",
+  "ta":"York",
+  "entropy":0.8091362336512283
+ },
+ {
+  "id":160,
+  "q":"Which US state borders Canada and the Connecticut River, and has the Green Mountains running through its centre?",
+  "ta":"Vermont",
+  "entropy":0.47365184781851116
+ },
+ {
+  "id":161,
+  "q":"What was the nationality of Pedro Proenca who refereed the final?",
+  "ta":"Portuguese",
+  "entropy":0.6682709001641003
+ },
+ {
+  "id":162,
+  "q":"In what opera does Police Chief Scarpia appear ?",
+  "ta":"TOSCA",
+  "entropy":0.45705742579283126
+ },
+ {
+  "id":163,
+  "q":"According to majority scholarly opinion, what was Jesus Christ's main spoken language?",
+  "ta":"Aramaic",
+  "entropy":0.22207280039819352
+ },
+ {
+  "id":164,
+  "q":"Kickflips, ollies, Nollies and nosediving are moves in what sport?",
+  "ta":"Skateboarding",
+  "entropy":0.16069663092327324
+ },
+ {
+  "id":165,
+  "q":"Which constellation, that lies between Cancer and Virgo, contains the stars called Regulus, Denebola, Regulus, Wolf 359, Gliese 436, and Algieba?",
+  "ta":"Leo",
+  "entropy":0.8497155670711726
+ },
+ {
+  "id":166,
+  "q":"Which musical was based on the life of Annie Oakley?",
+  "ta":"Annie Get Your Gun",
+  "entropy":0.24378118087852954
+ },
+ {
+  "id":167,
+  "q":"\"What does the SI unit \"\"Newton\"\" measure?\"",
+  "ta":"Force",
+  "entropy":0.8183596499912185
+ },
+ {
+  "id":168,
+  "q":"Entertainer Georgios Kyriacos Panayiotou is better known by what name?",
+  "ta":"George Michael",
+  "entropy":0.3399357885680492
+ },
+ {
+  "id":169,
+  "q":"In Greek mythology who was punished for not returning the love of Echo by falling in love with his own reflection and pining away and dying, with a flower replacing his body?",
+  "ta":"Narcissus",
+  "entropy":0.16112098999914196
+ },
+ {
+  "id":170,
+  "q":"What apple-like fruit containing pulp covered seeds with a golden-red rind is formed from (usually scarlet) flowers?",
+  "ta":"Pomegranate",
+  "entropy":0.20513330822508125
+ },
+ {
+  "id":171,
+  "q":"Which country's top tier soccer league has teams called Helsingborgs IF and Kalmar FF?",
+  "ta":"Sweden",
+  "entropy":0.03027928047531583
+ },
+ {
+  "id":172,
+  "q":"What genus of flowering plants in the carnation family is also known as \u2018baby\u2019s breath\u2019?",
+  "ta":"GYPSOPHILA",
+  "entropy":0.02177844620343664
+ },
+ {
+  "id":173,
+  "q":"\"From what Greek island do \"\"Lesbians\"\" come from?\"",
+  "ta":"Lesbos",
+  "entropy":0.17227832246276517
+ },
+ {
+  "id":174,
+  "q":"Whose band was famous for recording \u2018One O\u2019Clock Jump\u2019 and \u2018April in Paris\u2019?",
+  "ta":"Count Basie",
+  "entropy":0.2058643584099306
+ },
+ {
+  "id":175,
+  "q":"Which drink is advertised with the slogan made in Scotland from girders?",
+  "ta":"Irn-Bru",
+  "entropy":0.09005723507321768
+ },
+ {
+  "id":176,
+  "q":"Slovenia was once part of which former European country?",
+  "ta":"Yugoslavia",
+  "entropy":0.13465456488168692
+ },
+ {
+  "id":177,
+  "q":"\"What SI unit (International System of Units) of measurement is defined as \"\"The amount of substance that contains an equal number of elementary entities as there are atoms in 0.012kg of the isotope carbon-12\"\"?\"",
+  "ta":"Mole",
+  "entropy":0.7491892850362055
+ },
+ {
+  "id":178,
+  "q":"In which port did The Herald of Free Enterprise capsize in 1987?",
+  "ta":"Zeebrugge",
+  "entropy":0.0775433565749472
+ },
+ {
+  "id":179,
+  "q":"The island of Feurteventura lies in which body of water?",
+  "ta":"Atlantic Ocean",
+  "entropy":0.3971823730029449
+ },
+ {
+  "id":180,
+  "q":"\"What bebopping saxophonist was known as \"\"Bird\"\"?\"",
+  "ta":"Charlie Parker",
+  "entropy":0.11309275263375665
+ },
+ {
+  "id":181,
+  "q":"Who composed 'The Firebird' and 'The Rite of Spring'?",
+  "ta":"Igor Stravinsky",
+  "entropy":0.057337237773317125
+ },
+ {
+  "id":182,
+  "q":"Who was the recipient of the 1981 Booker Prize for their novel 'Midnight's Children'?",
+  "ta":"SALMAN RUSHDIE",
+  "entropy":0.17040988845300017
+ },
+ {
+  "id":183,
+  "q":"Which character is played by Peter Capaldi in The Thick of It?",
+  "ta":"Malcolm Tucker",
+  "entropy":0.29716408427588803
+ },
+ {
+  "id":184,
+  "q":"The city of Geneva is in which European country?",
+  "ta":"Switzerland",
+  "entropy":0.3554075657940229
+ },
+ {
+  "id":185,
+  "q":"The port of Dover is in which English county?",
+  "ta":"Kent",
+  "entropy":0.12760298892595112
+ },
+ {
+  "id":186,
+  "q":"Actress Liv Tyler's father is the lead singer of what band?",
+  "ta":"Aerosmith",
+  "entropy":0.031498108411559755
+ },
+ {
+  "id":187,
+  "q":"That dietary staple of seafarers for over 400 years, hard tack is a type of what?",
+  "ta":"Biscuit",
+  "entropy":0.24638328918545035
+ },
+ {
+  "id":188,
+  "q":"In which decade was Mount Everest first climbed?",
+  "ta":"1950s",
+  "entropy":0.08089355098088505
+ },
+ {
+  "id":189,
+  "q":"Who was the Canadian jazz pianist (1925-2007), winner of eight Grammy Awards who released over 200 recordings?",
+  "ta":"OSCAR PETERSON",
+  "entropy":0.23865819333016697
+ },
+ {
+  "id":190,
+  "q":"You might see a Haka at a game of what?",
+  "ta":"Rugby",
+  "entropy":0.292766196478608
+ },
+ {
+  "id":191,
+  "q":"Denis Healey was an MP for a constituency in which city throughout his career?",
+  "ta":"LEEDS",
+  "entropy":0.6837647637140569
+ },
+ {
+  "id":192,
+  "q":"In which capital city would you travel on Klongs, and visit Wats?",
+  "ta":"BANGKOK",
+  "entropy":0.026009459828921423
+ },
+ {
+  "id":193,
+  "q":"Known as The Sunshine State, what was the 27th state to join the union on March 3, 1845?",
+  "ta":"Florida",
+  "entropy":0.11592719323483656
+ },
+ {
+  "id":194,
+  "q":"Known as the 'City of Roses', which is the most populous city in the US state of Oregon?",
+  "ta":"PORTLAND",
+  "entropy":0.6049797798813995
+ },
+ {
+  "id":195,
+  "q":"\"What Olympic event is sometimes called \"\"horse ballet\"\"?\"",
+  "ta":"Dressage",
+  "entropy":0.28613353428009447
+ },
+ {
+  "id":196,
+  "q":"The ancient cities of Leptis Magna and Cyrene can be found in which modern-day country?",
+  "ta":"Libya",
+  "entropy":0.07809386413425698
+ },
+ {
+  "id":197,
+  "q":"Where in Britain would you find the River Medina?",
+  "ta":"Isle of Wight",
+  "entropy":0.17264355891319416
+ },
+ {
+  "id":198,
+  "q":"What gives mead its sweet taste?",
+  "ta":"Honey",
+  "entropy":0.6025894567129699
+ },
+ {
+  "id":199,
+  "q":"The main airport of which capital is located at Schwechat?",
+  "ta":"Vienna",
+  "entropy":0.18733914900502274
+ },
+ {
+  "id":200,
+  "q":"What type of creature is also known as a white ant?",
+  "ta":"Termite",
+  "entropy":0.35605532146559576
+ },
+ {
+  "id":201,
+  "q":"Who is the storyteller in the 'One Thousand and One Nights'?",
+  "ta":"Scheherazade",
+  "entropy":0.05465300655341452
+ },
+ {
+  "id":202,
+  "q":"Who was famously shot dead while playing cards in Deadwood, South Dakota, on 2 August 1876?",
+  "ta":"Wild Bill Hickok",
+  "entropy":0.1781106741809726
+ },
+ {
+  "id":203,
+  "q":"Well known in the 1960s, what was the profession of Holland-Dozier-Holland?",
+  "ta":"Songwriters",
+  "entropy":0.38798816928051905
+ },
+ {
+  "id":204,
+  "q":"The Silfra fissure, in the Pingvallavatn valley, uniquely offering scuba-diving between the N American and Euroasian tectonic plates is in?",
+  "ta":"Iceland",
+  "entropy":0.3693804546771832
+ },
+ {
+  "id":205,
+  "q":"Bridgetown is the capital city of which island nation?",
+  "ta":"Barbados",
+  "entropy":0.017534635391545376
+ },
+ {
+  "id":206,
+  "q":"What nationality is Yann Martel who won the Mann-Booker prize in 2002 for 'Life of Pi'?",
+  "ta":"CANADIAN",
+  "entropy":0.1529036677785172
+ },
+ {
+  "id":207,
+  "q":"John of Gaunt was the uncle of which English King?",
+  "ta":"RICHARD II",
+  "entropy":0.42313991358141895
+ },
+ {
+  "id":208,
+  "q":"What was the name of the United Arab Emirates before the end of the protectorate in 1971?",
+  "ta":"Trucial States",
+  "entropy":0.19701209064800523
+ },
+ {
+  "id":209,
+  "q":"Under what name does rapper Shawn Carter record",
+  "ta":"Jay-Z",
+  "entropy":0.2737388927144457
+ },
+ {
+  "id":210,
+  "q":"What volcano destroyed the city of Pompeii?",
+  "ta":"Mount Vesuvius",
+  "entropy":0.018284299268577806
+ },
+ {
+  "id":211,
+  "q":"Which city is served by Lester B. Pearson Airport?",
+  "ta":"TORONTO",
+  "entropy":0.1433749291265319
+ },
+ {
+  "id":212,
+  "q":"Which African country is bordered by Ivory Coast to the west, Burkina Faso to the north and Togo to the east?",
+  "ta":"Ghana",
+  "entropy":0.8149144113079397
+ },
+ {
+  "id":213,
+  "q":"Which star, the brightest in the constellation Lyra, is the fifth-brightest of all the stars visible in the night sky?",
+  "ta":"Vega",
+  "entropy":0.8562583460263387
+ },
+ {
+  "id":214,
+  "q":"In which sport did Dave Prowse ('Darth Vader') represent England at the 1962 Commonwealth Games?",
+  "ta":"WEIGHTLIFTING",
+  "entropy":0.5884042081609416
+ },
+ {
+  "id":215,
+  "q":"In which country was tennis player Juan Martin del Potro born?",
+  "ta":"ARGENTINA",
+  "entropy":0.08258998385174914
+ },
+ {
+  "id":216,
+  "q":"The Pictish language was spoken in which nation in early medieval times?",
+  "ta":"Scotland",
+  "entropy":0.30106674672055384
+ },
+ {
+  "id":217,
+  "q":"In what city was the Motown record label founded?",
+  "ta":"Detroit",
+  "entropy":0.06673421420700197
+ },
+ {
+  "id":218,
+  "q":"\"In the film \"\"The Absent-Minded professor\"\" what substance was invented by Fred MacMurray?\"",
+  "ta":"FLUBBER",
+  "entropy":0.491969823643362
+ },
+ {
+  "id":219,
+  "q":"The colour sepia is named after the pigment from the ink sac of which marine creature?",
+  "ta":"Cuttlefish",
+  "entropy":0.12661804997684709
+ },
+ {
+  "id":220,
+  "q":"According to the rules of Monopoly, how many consecutive rolls of doubles does it take to get sent directly to jail?",
+  "ta":"3",
+  "entropy":0.3571973772458815
+ },
+ {
+  "id":221,
+  "q":"Which 2013 film tells the story of P L Travers (authoress of Mary Poppins) meeting with Walt Disney?",
+  "ta":"SAVING MR BANKS",
+  "entropy":0.20879368544678115
+ },
+ {
+  "id":222,
+  "q":"Played by Tom Hanks in the movie, what is the name of the hero in Dan Browns books Angels & Demons, The DaVinci Code, and The Lost Symbol?",
+  "ta":"Robert Langdon",
+  "entropy":0.02769956889188319
+ },
+ {
+  "id":223,
+  "q":"Who played John Christie in 1960\u2019s film 10, Rillington Place?",
+  "ta":"Richard Attenborough",
+  "entropy":0.1373446832157557
+ },
+ {
+  "id":224,
+  "q":"In humans, Polyphagia is an excessive desire to do what?",
+  "ta":"Eat",
+  "entropy":0.5147887957548253
+ },
+ {
+  "id":225,
+  "q":"In which modern country was the capital of Aztec Empire sited?",
+  "ta":"MEXICO",
+  "entropy":0.051222101057347647
+ },
+ {
+  "id":226,
+  "q":"Which scientist was appointed as Chemical Assistant at the Royal Institution by Humphrey Davy in March 1813?",
+  "ta":"Michael Faraday",
+  "entropy":0.1325909785670856
+ },
+ {
+  "id":227,
+  "q":"For which country did Daniel Vettori play cricket?",
+  "ta":"NEW ZEALAND",
+  "entropy":0.32176044455868386
+ },
+ {
+  "id":228,
+  "q":"Loop, bight, elbow, standing end and working end are the components of what, the varieties of which are the subject of a 1944 encyclopedic work The Ashley Book of ___?",
+  "ta":"Knots",
+  "entropy":0.4873891332508963
+ },
+ {
+  "id":229,
+  "q":"In which US State would you find the 'Bonneville Salt Flats'?",
+  "ta":"Utah",
+  "entropy":0.16225798775652092
+ },
+ {
+  "id":230,
+  "q":"\"What city is also called \"\"Nola\"\" and \"\"The Big Easy\"\"?\"",
+  "ta":"New Orleans",
+  "entropy":0.019056129429996408
+ },
+ {
+  "id":231,
+  "q":"Julius Nyerere was the first President of which country?",
+  "ta":"Tanzania",
+  "entropy":0.14401552618311825
+ },
+ {
+  "id":232,
+  "q":"What is the state capital of Washington?",
+  "ta":"OLYMPIA",
+  "entropy":0.4578677700157444
+ },
+ {
+  "id":233,
+  "q":"Penelope was the wife of which Greek hero?",
+  "ta":"Odysseus",
+  "entropy":0.03816980665816058
+ },
+ {
+  "id":234,
+  "q":"\"Which American revolutionary leader wrote the influential pamphlet \"\"Common Sense\"\" in 1776?\"",
+  "ta":"Thomas Paine",
+  "entropy":0.11887001612609727
+ },
+ {
+  "id":235,
+  "q":"Bowline, clove hitch, square, and sheepshank are all types of what?",
+  "ta":"Knots",
+  "entropy":0.14914580507820752
+ },
+ {
+  "id":236,
+  "q":"In the American sit-com 'Two And A Half Men', which actor plays the newly introduced character 'Walden Schmidt'?",
+  "ta":"ASHTON KUTCHER",
+  "entropy":0.07971338071431643
+ },
+ {
+  "id":237,
+  "q":"Zorro is Spanish for which animal?",
+  "ta":"Fox",
+  "entropy":0.4476599103632857
+ },
+ {
+  "id":238,
+  "q":"In which century did the Montgolfier brothers succeed in launching the first manned ascent in a hot-air balloon?",
+  "ta":"18th Century",
+  "entropy":0.23061661258811414
+ },
+ {
+  "id":239,
+  "q":"According to Greek mythology, who was the father of Zeus?",
+  "ta":"CRONUS",
+  "entropy":0.02386067672323138
+ },
+ {
+  "id":240,
+  "q":"How long, in feet, is a tennis court?",
+  "ta":"78",
+  "entropy":0.020524457187983264
+ },
+ {
+  "id":241,
+  "q":"Which family of birds, common throughout the world has the family name 'Strigidae'?",
+  "ta":"OWLS",
+  "entropy":0.2819602565803579
+ },
+ {
+  "id":242,
+  "q":"What was Napoleon\u2019s horse that he named after one of his victories?",
+  "ta":"Marengo",
+  "entropy":0.1700460969144418
+ },
+ {
+  "id":243,
+  "q":"Which series of children's books (and TV programme) is set on the island of Sodor?",
+  "ta":"Thomas the Tank Engine",
+  "entropy":0.14935446962741247
+ },
+ {
+  "id":244,
+  "q":"Author Malcolm Gladwell popularized the notion (2000s) that to become truly expert at something a minimum of how many hours practice is required?",
+  "ta":"10,000",
+  "entropy":0.02699180052909249
+ },
+ {
+  "id":245,
+  "q":"Complete the name of this popular ice cream flavour: Rum and _____?",
+  "ta":"Raisin",
+  "entropy":0.20223436141017495
+ },
+ {
+  "id":246,
+  "q":"During World War I, by what name was the spy Margarethe Geertruida Zella better known?",
+  "ta":"MATA HARI",
+  "entropy":0.08293589241063577
+ },
+ {
+  "id":247,
+  "q":"A professional mining engineer, who was the President of the US at the start of the Great Depression?",
+  "ta":"Herbert Hoover",
+  "entropy":0.1405215870156081
+ },
+ {
+  "id":248,
+  "q":"The Davis Strait lies between Baffin Island and which country (also considered a dependency)?",
+  "ta":"Greenland",
+  "entropy":0.7262332261240468
+ },
+ {
+  "id":249,
+  "q":"Who was the American serial killer, nicknamed 'The Green River Killer', who at his trial in 2003, confessed to the murders of 48 women in Washington state?",
+  "ta":"GARY RIDGWAY",
+  "entropy":0.07542757341569063
+ },
+ {
+  "id":250,
+  "q":"Brideshead Revisited, written in 1945, was a famous novel by which famous author?",
+  "ta":"EVELYN WAUGH",
+  "entropy":0.23450128688459135
+ },
+ {
+  "id":251,
+  "q":"Which football club play home games at Pride Park?",
+  "ta":"DERBY COUNTY",
+  "entropy":0.07772413322510813
+ },
+ {
+  "id":252,
+  "q":"Which fuel is formed by the fossilization of plants?",
+  "ta":"Coal",
+  "entropy":0.5819103541283991
+ },
+ {
+  "id":253,
+  "q":"Which European country contains the ski resorts of Davos and Klosters?",
+  "ta":"SWITZERLAND",
+  "entropy":0.12259222602240188
+ },
+ {
+  "id":254,
+  "q":"Who wrote the novel Moby Dick?",
+  "ta":"Herman Melville",
+  "entropy":0.015639051976582424
+ },
+ {
+  "id":255,
+  "q":"Was Shirley Temple 21; 25 or 29 when she made her last film in 1949 ?",
+  "ta":"21",
+  "entropy":0.6421818044958326
+ },
+ {
+  "id":256,
+  "q":"Which blue pigment used in paints was discovered accidentally in Berlin in 1704 by Heinrich Diesbach and Johann Konrad Dippel?",
+  "ta":"PRUSSIAN BLUE",
+  "entropy":0.39102223611634424
+ },
+ {
+  "id":257,
+  "q":"Who is the patron saint of physicians and surgeons?",
+  "ta":"Saint LUKE",
+  "entropy":0.581885260503641
+ },
+ {
+  "id":258,
+  "q":"Who succeeded Lenin as the leader of the Soviet Union when he died in 1924?",
+  "ta":"Joseph Stalin",
+  "entropy":0.10887903598941749
+ },
+ {
+  "id":259,
+  "q":"Who, in 1919, achieved the first nuclear disintegrations by bombarding nitrogen with alpha particles?",
+  "ta":"Ernest Rutherford",
+  "entropy":0.23575761836614628
+ },
+ {
+  "id":260,
+  "q":"Who won the 2013 World Touring Car Championship?",
+  "ta":"Yvan Muller",
+  "entropy":0.19026446276118583
+ },
+ {
+  "id":261,
+  "q":"The detonation of the first atomic bomb, Trinity, ushered in the Atomic Age, when the bomb was tested outside of Alamogordo in what US state on July 16, 1945?",
+  "ta":"New Mexico",
+  "entropy":0.03703730900260409
+ },
+ {
+  "id":262,
+  "q":"Which London Mayor declared war on the pigeons in Trafalgar Square in 2000?",
+  "ta":"Ken Livingstone",
+  "entropy":0.12380442339503217
+ },
+ {
+  "id":263,
+  "q":"Mexico is on what continent?",
+  "ta":"North America",
+  "entropy":0.1453831994534319
+ },
+ {
+  "id":264,
+  "q":"Where in the Ukraine was there a nuclear explosion in 1986?",
+  "ta":"Chernobyl",
+  "entropy":0.28762782844387286
+ },
+ {
+  "id":265,
+  "q":"What 'continental' moon of the Solar System has become the focus of extra-terrestrial life studies because its smooth surface suggests the presence of an ocean underneath?",
+  "ta":"Europa",
+  "entropy":0.14284779661485456
+ },
+ {
+  "id":266,
+  "q":"The Plaka is the old historical neighbourhood of which capital city?",
+  "ta":"Athens",
+  "entropy":0.02769408950222721
+ },
+ {
+  "id":267,
+  "q":"A red giant star typically evolves when its central hydrogen has converted to what gas?",
+  "ta":"Helium",
+  "entropy":0.12145927948143954
+ },
+ {
+  "id":268,
+  "q":"The record label and music company name HMV stood for what?",
+  "ta":"His Master's Voice",
+  "entropy":0.10119784572002427
+ },
+ {
+  "id":269,
+  "q":"Who is the native American subject of a poem by Longfellow?",
+  "ta":"Hiawatha",
+  "entropy":0.22272513389186044
+ },
+ {
+  "id":270,
+  "q":"Who became Roman Emperor after Tiberius in 37AD?",
+  "ta":"CALIGULA",
+  "entropy":0.18718305926880463
+ },
+ {
+  "id":271,
+  "q":"What was the pseudonym of the Swiss born architect, Charles Edouard Jeanneret?",
+  "ta":"LE CORBUSIER",
+  "entropy":0.019620311189101288
+ },
+ {
+  "id":272,
+  "q":"Originally built as a research lab off the coast of Puerto Rico, the world\u2019s first underwater hotel, the Jules Undersea Lodge, is now situated in which US state?",
+  "ta":"Florida",
+  "entropy":0.11361766188747555
+ },
+ {
+  "id":273,
+  "q":"\u2018White Teeth\u2019 was the award-winning 2000 debut novel of which British author?",
+  "ta":"Zadie Smith",
+  "entropy":0.038510171856347156
+ },
+ {
+  "id":274,
+  "q":"What long running children's TV series, produced by The Children's Television Workshop, was first aired on Nov 10, 1969 and has broadcast 4212 shows to date?",
+  "ta":"Sesame Street",
+  "entropy":0.02623873147171332
+ },
+ {
+  "id":275,
+  "q":"Ackee and saltfish is widely considered as the national dish of which island?",
+  "ta":"Jamaica",
+  "entropy":0.060251083059572455
+ },
+ {
+  "id":276,
+  "q":"Ascorbic acid is an essential dietary requirement, how is it more commonly known?",
+  "ta":"Vitamin C",
+  "entropy":0.09790337853696991
+ },
+ {
+  "id":277,
+  "q":"Steinlager comes from which Commonwealth country?",
+  "ta":"New Zealand",
+  "entropy":0.22617699296165358
+ },
+ {
+  "id":278,
+  "q":"Morten Harket was the lead singer for which band?",
+  "ta":"a-ha",
+  "entropy":0.04687374081784109
+ },
+ {
+  "id":279,
+  "q":"Who played Vince Everett in the 1957 film \u2018Jailhouse Rock\u2019?",
+  "ta":"Elvis Presley",
+  "entropy":0.03913044991667191
+ },
+ {
+  "id":280,
+  "q":"Modern versions of which appliance (commonplace by the 1970s in domestic residences in the USA) are descended from the 1886 invention of Josephine Cochrane which she unveiled at the 1893 Chicago World's Fair?",
+  "ta":"Dishwasher",
+  "entropy":0.4707359268522463
+ },
+ {
+  "id":281,
+  "q":"The site of the old English and pirate harbour of Port Royal is to be found where in the Caribbean?",
+  "ta":"JAMAICA",
+  "entropy":0.18690175855120625
+ },
+ {
+  "id":282,
+  "q":"Jeanne Louise Calment, the only person confirmed to have reached over 122 years of age, was born in which country in 1875?",
+  "ta":"France",
+  "entropy":0.12196988039574856
+ },
+ {
+  "id":283,
+  "q":"What city was supposedly founded by Romulus and Remus?",
+  "ta":"Rome",
+  "entropy":0.12188856881699411
+ },
+ {
+  "id":284,
+  "q":"What are the two inferior planets in our solar system?",
+  "ta":"Mercury and Venus",
+  "entropy":0.30953474993350677
+ },
+ {
+  "id":285,
+  "q":"What country sold land including the present-day states of Louisiana, Arkansas, and Oklahoma to the USA in 1803?",
+  "ta":"France",
+  "entropy":0.10463376138980408
+ },
+ {
+  "id":286,
+  "q":"Which planet was discovered in 1930?",
+  "ta":"PLUTO",
+  "entropy":0.819396166032787
+ },
+ {
+  "id":287,
+  "q":"Which US author wrote a series of novels about the Women's Murder Club?",
+  "ta":"James Patterson",
+  "entropy":0.0674907871035824
+ },
+ {
+  "id":288,
+  "q":"What series of video games takes place in the mythical land of Hyrule?",
+  "ta":"The Legend of Zelda",
+  "entropy":0.03635555451495018
+ },
+ {
+  "id":289,
+  "q":"The symbols known as the 'Five Ks' are central to which religion?",
+  "ta":"Sikhism",
+  "entropy":0.17442352501022992
+ },
+ {
+  "id":290,
+  "q":"In what opera does Police Chief Scarpia appear ?",
+  "ta":"TOSCA",
+  "entropy":0.45705742579283126
+ },
+ {
+  "id":291,
+  "q":"Which Russian revolutionary became Foreign Commissar, lost the battle for leadership to Stalin, was expelled from the Communist Party and lived in exile thereafter?",
+  "ta":"Leon Trotsky",
+  "entropy":0.3493863518774166
+ },
+ {
+  "id":292,
+  "q":"Which hi-tech company has its main assembly plant in Everett, Washington?",
+  "ta":"Boeing",
+  "entropy":0.06613791513115376
+ },
+ {
+  "id":293,
+  "q":"According to legend, what Lady rode naked through Coventry to protest high taxes?",
+  "ta":"Lady Godiva",
+  "entropy":0.15283961935967558
+ },
+ {
+  "id":294,
+  "q":"What male singing voice lies between bass and tenor?",
+  "ta":"Baritone",
+  "entropy":0.25950506760253655
+ },
+ {
+  "id":295,
+  "q":"What villain was famously portrayed by Bela Lugosi?",
+  "ta":"Count Dracula",
+  "entropy":0.09648739704267774
+ },
+ {
+  "id":296,
+  "q":"What was the pseudonym of the Far Eastern despot Saloth Sar?",
+  "ta":"Pol Pot",
+  "entropy":0.06530229229686887
+ },
+ {
+  "id":297,
+  "q":"Who wrote the novel \u2018One Flew Over the Cuckoo\u2019s Nest\u2019?",
+  "ta":"Ken Kesey",
+  "entropy":0.007937500712920221
+ },
+ {
+  "id":298,
+  "q":"Which BAFTA award-winning scriptwriter created the TV series The Street, Accused, The Lakes and Cracker?",
+  "ta":"JIMMY MCGOVERN",
+  "entropy":0.30491816694091656
+ },
+ {
+  "id":299,
+  "q":"\"Who wrote the song \"\"God bless America\"\"?\"",
+  "ta":"Irving Berlin",
+  "entropy":0.006012200840329168
+ },
+ {
+  "id":300,
+  "q":"What is the English translation of the German news magazine title Der Spiegel?",
+  "ta":"The Mirror",
+  "entropy":0.571815931775129
+ },
+ {
+  "id":301,
+  "q":"Who nailed a paper with 95 theses as a basis for debate with Friar John Tetzel to a church door at Wittenberg on 31 October 1517?",
+  "ta":"Martin Luther",
+  "entropy":0.04048463373394504
+ },
+ {
+  "id":302,
+  "q":"What is the German name for the Polish city of Gdansk ?",
+  "ta":"DANZIG",
+  "entropy":0.2672358832516467
+ },
+ {
+  "id":303,
+  "q":"In which country is the Bolivar the main unit of currency?",
+  "ta":"Venezuela",
+  "entropy":0.6096515302624436
+ },
+ {
+  "id":304,
+  "q":"Winner of the Nobel Peace Prize in 2006, the Grameen Bank was founded to offer small, collateral free loans to the rural poor of which country?",
+  "ta":"BANGLADESH",
+  "entropy":0.05808689498375701
+ },
+ {
+  "id":305,
+  "q":"Which US TV show, for which the cast list included Julia Louis-Dreyfus, Michael Richards and Jason Alexander, was set predominantly in an apartment block on New York City's Upper West Side (but shot mostly in Los Angeles, California)?",
+  "ta":"Seinfeld",
+  "entropy":0.04734283143458455
+ },
+ {
+  "id":306,
+  "q":"Known as the Empire State of the South, what was the 4th state to join the union on January 2, 1788?",
+  "ta":"Georgia",
+  "entropy":0.6445922756588088
+ },
+ {
+  "id":307,
+  "q":"Edward Norton, EricBana and Mark Ruffalo have all played which character on film?",
+  "ta":"THE HULK",
+  "entropy":0.30227996989351036
+ },
+ {
+  "id":308,
+  "q":"In the book by Miguel de Cervantes, who was Don Quixote\u2019s squire?",
+  "ta":"Sancho Panza",
+  "entropy":0.026853502460338217
+ },
+ {
+  "id":309,
+  "q":"Who is credited with the design of the small British car known as the Mini?",
+  "ta":"Alec Issigonis",
+  "entropy":0.09347633129863066
+ },
+ {
+  "id":310,
+  "q":"Who resigned in July 2000 as leader of the Scottish National Party?",
+  "ta":"ALEX SALMOND",
+  "entropy":0.2938870801105082
+ },
+ {
+  "id":311,
+  "q":"In maths/logic, the process of using one or more statements/facts to achieve a logical conclusion is known as?",
+  "ta":"Deduction",
+  "entropy":0.302203317063367
+ },
+ {
+  "id":312,
+  "q":"\"What is the term used to describe the collection of flowers in species that have more than one flower on an axis (sometimes called \"\"composite flowers\"\"?\"",
+  "ta":"Inflorescence",
+  "entropy":0.0574086655150393
+ },
+ {
+  "id":313,
+  "q":"The Alabama Three performed 'Woke Up This Morning', the title song to which very popular crime series?",
+  "ta":"The Sopranos",
+  "entropy":0.13132684981277465
+ },
+ {
+  "id":314,
+  "q":"In Judaism, what name is given to the Jewish New Year?",
+  "ta":"ROSH HASHANAH",
+  "entropy":0.037781125914192026
+ },
+ {
+  "id":315,
+  "q":"'Olfactophobia' is the morbid fear of what?",
+  "ta":"SMELLS",
+  "entropy":0.28133481133542587
+ },
+ {
+  "id":316,
+  "q":"Alphabetically, which is the last state in Australia?",
+  "ta":"WESTERN AUSTRALIA",
+  "entropy":0.3648031092223258
+ },
+ {
+  "id":317,
+  "q":"How many zeros are in a US quadrillion?",
+  "ta":"15",
+  "entropy":0.26038051074685237
+ },
+ {
+  "id":318,
+  "q":"Which mammal closely related to the zebra died out in the 1880s?",
+  "ta":"Quagga",
+  "entropy":0.12721375089021622
+ },
+ {
+  "id":319,
+  "q":"Enid Lyons was the first woman to be appointed to the federal cabinet in which country?",
+  "ta":"Australia",
+  "entropy":0.04230519442610426
+ },
+ {
+  "id":320,
+  "q":"In which film starring Humphrey Bogart did Peter Lorre play Joel Cairo and Sydney Greenstreet play Kasper Gutman?",
+  "ta":"THE MALTESE FALCON",
+  "entropy":0.13000188905864554
+ },
+ {
+  "id":321,
+  "q":"Which US Football team moved from the Three Rovers Stadium to the newly built Heinz Field in 2001 ?",
+  "ta":"PITTSBURGH STEELERS",
+  "entropy":0.2071230737009392
+ },
+ {
+  "id":322,
+  "q":"Who was known as the Father of the Symphony?",
+  "ta":"Haydn",
+  "entropy":0.3350570533284699
+ },
+ {
+  "id":323,
+  "q":"Who directed the 1962 film Lawrence of Arabia?",
+  "ta":"David Lean",
+  "entropy":0.005214311621380725
+ },
+ {
+  "id":324,
+  "q":"Who became British Prime Minister in March 1974?",
+  "ta":"Harold Wilson",
+  "entropy":0.08165217026688175
+ },
+ {
+  "id":325,
+  "q":"The Peloponnesian War, fought around 430 to 405 BC, was primarily a conflict between the city state of Athens and people from where?",
+  "ta":"Sparta",
+  "entropy":0.39562747364969514
+ },
+ {
+  "id":326,
+  "q":"For which film in 1950, starring Bette Davis and Anne Baxter, did British actor George Sanders win the Oscar as Best Supporting Actor?",
+  "ta":"ALL ABOUT EVE",
+  "entropy":0.04905216034061597
+ },
+ {
+  "id":327,
+  "q":"In the 1991 film 'Basic Instinct', who played Detective Nick Curran?",
+  "ta":"Michael Douglas",
+  "entropy":0.09440774078355581
+ },
+ {
+  "id":328,
+  "q":"Copacabana Beach is close to which city?",
+  "ta":"Rio de Janeiro",
+  "entropy":0.0508275837214992
+ },
+ {
+  "id":329,
+  "q":"Which country is also known as the Narodna Republic?",
+  "ta":"BULGARIA",
+  "entropy":0.8302353460856517
+ },
+ {
+  "id":330,
+  "q":"What was invented by the Chinese, imported into Britain from Italy by Charles lst and known to the Arabs as 'sherbet'?",
+  "ta":"Ice cream",
+  "entropy":0.3774156582434104
+ },
+ {
+  "id":331,
+  "q":"Rikki-Tikki-Tavi is the creation of which author?",
+  "ta":"Rudyard Kipling",
+  "entropy":0.010599299100243362
+ },
+ {
+  "id":332,
+  "q":"In which country is the Valle Central wine region?",
+  "ta":"Chile",
+  "entropy":0.35877411017577393
+ },
+ {
+  "id":333,
+  "q":"Trowbridge, Marlborough and Warminster, are three towns in which English county?",
+  "ta":"WILTSHIRE",
+  "entropy":0.024059507811082126
+ },
+ {
+  "id":334,
+  "q":"Which Mediterranean island do Kevin and Perry holiday on in the 2000 film \u2018Kevin and Perry Go Large\u2019?",
+  "ta":"Ibiza",
+  "entropy":0.27535580738107457
+ },
+ {
+  "id":335,
+  "q":"In what city was the Jewish temple located?",
+  "ta":"Jerusalem",
+  "entropy":0.46221204201240934
+ },
+ {
+  "id":336,
+  "q":"How many stars appear on the flag of New Zealand?",
+  "ta":"4",
+  "entropy":0.10096846400728225
+ },
+ {
+  "id":337,
+  "q":"What is the most popular breed of dog in the United States?",
+  "ta":"Labrador Retriever",
+  "entropy":0.08745583913569607
+ },
+ {
+  "id":338,
+  "q":"The 1937 novel \u2018The Road to Wigan Pier\u2019 was written by which British author?",
+  "ta":"George Orwell",
+  "entropy":0.12215054320814533
+ },
+ {
+  "id":339,
+  "q":"Wick and Thurso are towns in the far north of which country?",
+  "ta":"Scotland",
+  "entropy":0.5467865759817297
+ },
+ {
+  "id":340,
+  "q":"Who played Dorothy Zbornak in the US tv show \u2018The Golden Girls\u2019?",
+  "ta":"Bea Arthur",
+  "entropy":0.03629989876365161
+ },
+ {
+  "id":341,
+  "q":"Which island in the Atlantic that utilizes the Union Jack as part of its national flag, is closest to the USA?",
+  "ta":"BERMUDA",
+  "entropy":0.8865516466957114
+ },
+ {
+  "id":342,
+  "q":"Transylvania is in which European country?",
+  "ta":"Romania",
+  "entropy":0.05201095268189966
+ },
+ {
+  "id":343,
+  "q":"In which year was the Panama Canal opened?",
+  "ta":"1914",
+  "entropy":0.0007778817055728261
+ },
+ {
+  "id":344,
+  "q":"For how long does Rip Van Winkle sleep in Washington Irving's story ?",
+  "ta":"20 YEARS",
+  "entropy":0.03450211342442791
+ },
+ {
+  "id":345,
+  "q":"Who was the first Vice President of the USA?",
+  "ta":"JOHN ADAMS",
+  "entropy":0.027602333710353907
+ },
+ {
+  "id":346,
+  "q":"In heraldry, what colour is gules, when emblazoned on a coat of arms?",
+  "ta":"RED",
+  "entropy":0.5176579586473845
+ },
+ {
+  "id":347,
+  "q":"In the English language a 'perfect pangram' contains how many letters?",
+  "ta":"26",
+  "entropy":0.03834886795113276
+ },
+ {
+  "id":348,
+  "q":"Which Birmingham-based pop group had the first record played on BBC Radio One (`Flowers in the Rain') and evolved into the Electric Light Orchestra?",
+  "ta":"THE MOVE",
+  "entropy":0.2691917827632075
+ },
+ {
+  "id":349,
+  "q":"In which country did wafu salad dressing originate ?",
+  "ta":"JAPAN",
+  "entropy":0.6591632156282744
+ },
+ {
+  "id":350,
+  "q":"The term \u2018Googol\u2019 is written in number form as number 1 followed by how many zeros?",
+  "ta":"100",
+  "entropy":0.2336591755117545
+ },
+ {
+  "id":351,
+  "q":"What is surname of the singing brothers - Alan, Wayne, Merrill, Jay, Donny and Jimmy?",
+  "ta":"Osmond",
+  "entropy":0.20365491349462855
+ },
+ {
+  "id":352,
+  "q":"Which US city, originally named Fort Duquesne, is now named after a British Prime Minister?",
+  "ta":"Pittsburgh",
+  "entropy":0.2740363603574391
+ },
+ {
+  "id":353,
+  "q":"March 26, 1971 saw the formation of what country, when East Pakistan declared their independence from Pakistan?",
+  "ta":"Bangladesh",
+  "entropy":0.13889722275866515
+ },
+ {
+  "id":354,
+  "q":"With an average ground level of 1.5 meters above sea level, what Asian island nation is the lowest country in the world? (hint: it is also the smallest Asian country in both population and land area)",
+  "ta":"Maldives",
+  "entropy":0.3650836129156851
+ },
+ {
+  "id":355,
+  "q":"In WW2, what name was given to the attempted Allied liberation of the Netherlands in September 1944?",
+  "ta":"Operation Market Garden",
+  "entropy":0.053498008539406415
+ },
+ {
+  "id":356,
+  "q":"The UK-based multinational media/advertising corporation Hibu plc was previously named and retains branding based on which colour/color?",
+  "ta":"Yellow",
+  "entropy":0.7651729800686097
+ },
+ {
+  "id":357,
+  "q":"The nymph Daphne became a laurel tree escaping which Greek god?",
+  "ta":"Apollo",
+  "entropy":0.17765443025434943
+ },
+ {
+  "id":358,
+  "q":"Which Dutch navigator is credited as being the first European to sight New Zealand?",
+  "ta":"ABEL TASMAN",
+  "entropy":0.0923293707908376
+ },
+ {
+  "id":359,
+  "q":"In which English county is the site of the Civil War Battle of Naseby to be found?",
+  "ta":"Northamptonshire",
+  "entropy":0.27392023208912714
+ },
+ {
+  "id":360,
+  "q":"The Russian port of Astrakhan lies on the delta of which major river?",
+  "ta":"VOLGA",
+  "entropy":0.25460154032474275
+ },
+ {
+  "id":361,
+  "q":"Who is credited with the design of the 'Mini skirt'?",
+  "ta":"MARY QUANT",
+  "entropy":0.11597925830389767
+ },
+ {
+  "id":362,
+  "q":"On which of Florida's Keys could you visit Ernest Hemingway's house",
+  "ta":"Key West",
+  "entropy":0.18549056549312057
+ },
+ {
+  "id":363,
+  "q":"In 1969, P H Newby's book Something to Answer For was the first winner of what prize?",
+  "ta":"Booker Prize",
+  "entropy":0.4286221047047106
+ },
+ {
+  "id":364,
+  "q":"What collective description is used by most of the people we mistakenly call 'Eskimos'?",
+  "ta":"INUIT",
+  "entropy":0.24534010598697026
+ },
+ {
+  "id":365,
+  "q":"Who, in the Old Testament, sold his birthright for a piece of bread and a potage of lentils?",
+  "ta":"ESAU",
+  "entropy":0.2454394162504852
+ },
+ {
+  "id":366,
+  "q":"The European parliament meets in Strasbourg and which other city?",
+  "ta":"Brussels",
+  "entropy":0.24248562328230183
+ },
+ {
+  "id":367,
+  "q":"Who devised and created the Blake's Seven TV series?",
+  "ta":"Terry Nation",
+  "entropy":0.3537221201214314
+ },
+ {
+  "id":368,
+  "q":"Who skippered Stars & Stripes in the America's Cup in 1987 and 1988?",
+  "ta":"Dennis Conner",
+  "entropy":0.17102647816944275
+ },
+ {
+  "id":369,
+  "q":"Siena/sienna, ochre and umber are shades of?",
+  "ta":"Brown",
+  "entropy":0.7866064343144114
+ },
+ {
+  "id":370,
+  "q":"Buckland Abbey in Devon was the 16th century home of which man?",
+  "ta":"SIR FRANCIS DRAKE",
+  "entropy":0.2592353347291167
+ },
+ {
+  "id":371,
+  "q":"What type of weather condition was known as a \u2018London Particular\u2019?",
+  "ta":"Fog",
+  "entropy":0.7700615426139856
+ },
+ {
+  "id":372,
+  "q":"What kind of bird has varieties called tawny, short-eared and little?",
+  "ta":"OWL",
+  "entropy":0.5723749992933209
+ },
+ {
+  "id":373,
+  "q":"Which actor appeared to have a wooden leg in the 1956 film Moby Dick?",
+  "ta":"GREGORY PECK",
+  "entropy":0.25012045686906953
+ },
+ {
+  "id":374,
+  "q":"In which UK county is Hever Castle?",
+  "ta":"Kent",
+  "entropy":0.08247083370777752
+ },
+ {
+  "id":375,
+  "q":"What is the largest island in the Caribbean?",
+  "ta":"Cuba",
+  "entropy":0.7030637227441274
+ },
+ {
+  "id":376,
+  "q":"To which Mediterranean island were UN peacekeepers sent in 1964?",
+  "ta":"Cyprus",
+  "entropy":0.09326476883049209
+ },
+ {
+  "id":377,
+  "q":"What is the wife of an Earl called?",
+  "ta":"Countess",
+  "entropy":0.10034293284423104
+ },
+ {
+  "id":378,
+  "q":"Which Caribbean island is served by Grantley Adams Airport?",
+  "ta":"BARBADOS",
+  "entropy":0.028759830945299616
+ },
+ {
+  "id":379,
+  "q":"As President of Congress, whose signature dominates the Declaration of Independence?",
+  "ta":"John Hancock",
+  "entropy":0.15368735977662032
+ },
+ {
+  "id":380,
+  "q":"Which English author wrote the 1934 novel Goodbye Mr Chips?",
+  "ta":"James HILTON",
+  "entropy":0.23339698190547972
+ },
+ {
+  "id":381,
+  "q":"\"In the 1960-68 TV series, what was the character name of \"\"Danger Man\"\"?\"",
+  "ta":"JOHN DRAKE",
+  "entropy":0.16167495076570712
+ },
+ {
+  "id":382,
+  "q":"Which novel by A J Cronin is credited with laying down the foundation in Great Britain for the introduction of the National Health Service?",
+  "ta":"The Citadel",
+  "entropy":0.6670018479615192
+ },
+ {
+  "id":383,
+  "q":"Who was the black educationist who was born a slave but became a leader in the search for civil rights in the early 1900s?",
+  "ta":"Booker T. Washington",
+  "entropy":0.11763032092768266
+ },
+ {
+  "id":384,
+  "q":"Visage is French for which part of the body?",
+  "ta":"Face",
+  "entropy":0.253671715367782
+ },
+ {
+  "id":385,
+  "q":"44 years ago today, nerds everywhere found a new calling in life when what TV series debuted with the episode named \u201c\u201dThe Man Trap\u201d\u201d?",
+  "ta":"Star Trek",
+  "entropy":0.308501846260383
+ },
+ {
+  "id":386,
+  "q":"In which country was President Bashir Gemayel assassinated in 1982?",
+  "ta":"LEBANON",
+  "entropy":0.21535928811066032
+ },
+ {
+  "id":387,
+  "q":"The Proboscis Monkey is known for its very long what?",
+  "ta":"Nose",
+  "entropy":0.3652411872493344
+ },
+ {
+  "id":388,
+  "q":"Who wrote the novel 'High Fidelity'?",
+  "ta":"Nick Hornby",
+  "entropy":0.010244882981033744
+ },
+ {
+  "id":389,
+  "q":"On which British island can you walk the 'Tennyson Trail' from Carisbrooke to Alum Bay?",
+  "ta":"ISLE OF WIGHT",
+  "entropy":0.09767268756187122
+ },
+ {
+  "id":390,
+  "q":"In which year did Louis Bleriot become the fist man to cross the English Channel in an heavier than air craft?",
+  "ta":"1909",
+  "entropy":0.011301688144288134
+ },
+ {
+  "id":391,
+  "q":"Which country established a new capital at Naypyidaw in 2005?",
+  "ta":"MYANMAR",
+  "entropy":0.18872250142699307
+ },
+ {
+  "id":392,
+  "q":"What is the first name of the butler in the US tv series \u2018The Fresh Prince of Bel Air\u2019, starring Will Smith?",
+  "ta":"Geoffrey",
+  "entropy":0.6796863544811177
+ },
+ {
+  "id":393,
+  "q":"\"What is the name of the killer rat that features in the 1973 film \"\"Willard\"\"?\"",
+  "ta":"Ben",
+  "entropy":0.9306517278579662
+ },
+ {
+  "id":394,
+  "q":"Which child actress starred in Tiger Bay (1959), Pollyanna (1960) and The Parent Trap (1961)?",
+  "ta":"Hayley Mills",
+  "entropy":0.14612511437651185
+ },
+ {
+  "id":395,
+  "q":"July 2, 1961 saw Nobel Prize winner Ernest Hemingway commit suicide at his farm in Ketchum in what state?",
+  "ta":"Idaho",
+  "entropy":0.07365849656634106
+ },
+ {
+  "id":396,
+  "q":"Who was the first Tudor King of England?",
+  "ta":"Henry VII",
+  "entropy":0.08551347697231604
+ },
+ {
+  "id":397,
+  "q":"The Ostend Manifesto was a document written in 1854 that described the rationale for the United States to purchase what island from Spain?",
+  "ta":"Cuba",
+  "entropy":0.3049483055532708
+ },
+ {
+  "id":398,
+  "q":"Which planet has the biggest moon in our solar system?",
+  "ta":"Jupiter",
+  "entropy":0.4717251108899188
+ },
+ {
+  "id":399,
+  "q":"Name the male lead in the 1946 film The Big Sleep?",
+  "ta":"Humphrey Bogart",
+  "entropy":0.016387008591021882
+ },
+ {
+  "id":400,
+  "q":"\"Who played the part of US marshal Rooster Cogburn in the 2011 film \"\"True Grit\"\"?\"",
+  "ta":"Jeff Bridges",
+  "entropy":0.19462008642454862
+ },
+ {
+  "id":401,
+  "q":"Which proponent of Method acting directed the films 'On the Waterfront' and 'East of Eden'?",
+  "ta":"ELIA KAZAN",
+  "entropy":0.07573973458403363
+ },
+ {
+  "id":402,
+  "q":"Dushanbe is the capital city of which former Soviet republic?",
+  "ta":"Tajikistan",
+  "entropy":0.0019719401187942797
+ },
+ {
+  "id":403,
+  "q":"In 1901 Queen Victoria died in which building on the Isle of Wight?",
+  "ta":"Osborne House",
+  "entropy":0.4412371215385469
+ },
+ {
+  "id":404,
+  "q":"A left-handed boxer is called a \u2018what\u2019\u2026paw?",
+  "ta":"Southpaw",
+  "entropy":0.28053576791751245
+ },
+ {
+  "id":405,
+  "q":"Sand gropers traditionally hail from which Australian state?",
+  "ta":"Western Australia",
+  "entropy":0.43760399962927915
+ },
+ {
+  "id":406,
+  "q":"On Aug 2, 1943, what PT boat was run down by the Japanese destroyer Amagiri, resulting in a 5 day evasion scenario for future president John F. Kennedy and his remaining crew?",
+  "ta":"PT-109",
+  "entropy":0.15014448558857876
+ },
+ {
+  "id":407,
+  "q":"\"Who wrote the poem \"\"A Rime of the Ancient Mariner?\"",
+  "ta":"Samuel Taylor Coleridge",
+  "entropy":0.06166196773482165
+ },
+ {
+  "id":408,
+  "q":"\"If someone is eating \"\"longpig\"\" what type of flesh are they eating?\"",
+  "ta":"Human",
+  "entropy":0.9572712712771533
+ },
+ {
+  "id":409,
+  "q":"In what year did Mother Teresa of Calcutta win the Nobel Peace Prize?",
+  "ta":"1979",
+  "entropy":0.0002210793050281061
+ },
+ {
+  "id":410,
+  "q":"What style of music was made popular in the early 1970s largely due to the fame of Bob Marley, who incorporated nyabinghi and Rastafarian chanting into his music, lyrics and album covers?",
+  "ta":"Reggae",
+  "entropy":0.041066219091771536
+ },
+ {
+  "id":411,
+  "q":"\"The species name \"\"Fagus\"\" as in Fagus Sylvatica and Fagus Purpurea has the common English name for which tree ?\"",
+  "ta":"BEECH",
+  "entropy":0.1700219985591274
+ },
+ {
+  "id":412,
+  "q":"The Rhodope Mountains lie mostly in which East European country?",
+  "ta":"BULGARIA",
+  "entropy":0.18828816617473457
+ },
+ {
+  "id":413,
+  "q":"A woman was pushing her car. When she stopped at a hotel, she realised she was bankrupt. Why?",
+  "ta":"She was playing Monopoly",
+  "entropy":0.44996426476655155
+ },
+ {
+  "id":414,
+  "q":"What word is used for the lowest number of members of a committee etc, the presence of whom, is necessary before business can start?",
+  "ta":"QUORUM",
+  "entropy":0.24406336004792417
+ },
+ {
+  "id":415,
+  "q":"Which English Victorian author was born in 1812 in Old Commercial Rd, Landport, Portsmouth?",
+  "ta":"Charles Dickens",
+  "entropy":0.24792146194489167
+ },
+ {
+  "id":416,
+  "q":"Who wrote the poem 'The Eve of St. Agnes'?",
+  "ta":"JOHN KEATS",
+  "entropy":0.029505974260991982
+ },
+ {
+  "id":417,
+  "q":"The piece of cartilage which divides the nose into two separate chambers is called what?",
+  "ta":"Septum",
+  "entropy":0.3524719919163736
+ },
+ {
+  "id":418,
+  "q":"Who played the title role in the 1970 film \u2018Cromwell\u2019?",
+  "ta":"Richard Harris",
+  "entropy":0.1832139937332086
+ },
+ {
+  "id":419,
+  "q":"The ruins of Troy are in which modern-day country?",
+  "ta":"Turkey",
+  "entropy":0.2199867718137003
+ },
+ {
+  "id":420,
+  "q":"Which US novelist wrote 'Uncle Remus, His Songs and His Sayings'?",
+  "ta":"JOEL CHANDLER HARRIS",
+  "entropy":0.22560073587155438
+ },
+ {
+  "id":421,
+  "q":"Leila Williams was the first female presenter of which children's TV series?",
+  "ta":"BLUE PETER",
+  "entropy":0.42478030334978994
+ },
+ {
+  "id":422,
+  "q":"What country famously bans chewing gum?",
+  "ta":"Singapore",
+  "entropy":0.7169635564435397
+ },
+ {
+  "id":423,
+  "q":"In which English county are the Peckforton Hills?",
+  "ta":"Cheshire",
+  "entropy":0.10048700923520032
+ },
+ {
+  "id":424,
+  "q":"To within a year either way, in which year did the Mallard reach 126mph - a record for a steam loco?",
+  "ta":"1938",
+  "entropy":0.29021379974442596
+ },
+ {
+  "id":425,
+  "q":"Who was the 27th US President, assuming power in 1909?",
+  "ta":"WILLIAM HOWARD TAFT",
+  "entropy":0.17105386992263377
+ },
+ {
+  "id":426,
+  "q":"Geraldine Brooks' 2005 novel 'March' is narrated by the absentee father of which classic novel?",
+  "ta":"LITTLE WOMEN",
+  "entropy":0.36789316446166087
+ },
+ {
+  "id":427,
+  "q":"Name the film where a knickerless Sharon Stone crosses her legs.",
+  "ta":"BASIC INSTINCT",
+  "entropy":0.019334488298099455
+ },
+ {
+  "id":428,
+  "q":"Who was Cher's first husband?",
+  "ta":"Sonny Bono",
+  "entropy":0.03282232715194583
+ },
+ {
+  "id":429,
+  "q":"In which 1955 film does Frank Sinatra play Nathan Detroit?",
+  "ta":"Guys And Dolls",
+  "entropy":0.1710759917056914
+ },
+ {
+  "id":430,
+  "q":"Three Mile Island, scene of a 1979 radio-active disaster, is in which US state?",
+  "ta":"PENNSYLVANIA",
+  "entropy":0.07243606629139056
+ },
+ {
+  "id":431,
+  "q":"Due to the large number of languages used in the European Union, its anthem is purely instrumental. Despite this, the German lyrics from what work of Friedrich Schiller, connected to Beethoven, are often sung when the anthem is played?",
+  "ta":"Ode to Joy",
+  "entropy":0.23142491872002766
+ },
+ {
+  "id":432,
+  "q":"Who formally became Emperor of Japan in 1926 and became its constitutional monarch in 1946?",
+  "ta":"Hirohito",
+  "entropy":0.18703168003973672
+ },
+ {
+  "id":433,
+  "q":"The Gaudi designed Sagrada Familia church, whose construction began in 1882 and is unlikely to finish before 2026, is in which European city?",
+  "ta":"Barcelona",
+  "entropy":0.08410648826267167
+ },
+ {
+  "id":434,
+  "q":"\"The term \"\"Gallic\"\" means relating to what country?\"",
+  "ta":"France",
+  "entropy":0.4399124516352388
+ },
+ {
+  "id":435,
+  "q":"What is the name of the sugar found in milk?",
+  "ta":"Lactose",
+  "entropy":0.2096339322831756
+ },
+ {
+  "id":436,
+  "q":"Which pain relieving drug was first discovered in the bark of the willow tree?",
+  "ta":"Aspirin",
+  "entropy":0.016471204728883023
+ },
+ {
+  "id":437,
+  "q":"A swallowtail is a type of what?",
+  "ta":"Butterfly",
+  "entropy":0.4103792774486958
+ },
+ {
+  "id":438,
+  "q":"Which harbour is the setting for the painting 'Impression, Sunrise', which gave rise to the name of the art movement?",
+  "ta":"LE HAVRE",
+  "entropy":0.14636897828300824
+ },
+ {
+  "id":439,
+  "q":"In traditional English pantomime, which shrewd, witty, light-hearted character vied with Pierrot for the affection of Columbine, and was based on the Commedia Dell'Arte character Arlecchino?",
+  "ta":"Harlequin",
+  "entropy":0.13791427135995754
+ },
+ {
+  "id":440,
+  "q":"\"In the original version of the \"\"Donkey Kong\"\" computer game, the hero, Mario, attempted to rescue his girlfriend. What was her name?\"",
+  "ta":"Pauline",
+  "entropy":0.2513732285899394
+ },
+ {
+  "id":441,
+  "q":"The fossilised remains of a member of which extinct paleolithic race with heavy brow ridges and receding forehead were discovered in 1856?",
+  "ta":"Neanderthal",
+  "entropy":0.2800568507070815
+ },
+ {
+  "id":442,
+  "q":"Ambrosia, Pippin, Gravenstein, and McIntosh are all types of what?",
+  "ta":"Apples",
+  "entropy":0.1323401288257224
+ },
+ {
+  "id":443,
+  "q":"In what country is chess thought to have originated?",
+  "ta":"India",
+  "entropy":0.625033498770937
+ },
+ {
+  "id":444,
+  "q":"Who was the subject of two recent biographical movies, one starring Ashton Kutcher and the other starring Michael Fassbender?",
+  "ta":"Steve Jobs",
+  "entropy":0.21137628228776692
+ },
+ {
+  "id":445,
+  "q":"The Semien Mountains whose highest peak is Ras Dashen lie in what African country?",
+  "ta":"Ethiopia",
+  "entropy":0.10248684489693155
+ },
+ {
+  "id":446,
+  "q":"Meetings of Tory backbenchers are known by what name?",
+  "ta":"1922 Committee",
+  "entropy":0.43145671590556134
+ },
+ {
+  "id":447,
+  "q":"Lake Balaton is in which European country?",
+  "ta":"Hungary",
+  "entropy":0.03965038013029401
+ },
+ {
+  "id":448,
+  "q":"The islands of Funen, Zealand, Bornholm, Lolland, Falster, Mors and Langeland belong to which nation?",
+  "ta":"Denmark",
+  "entropy":0.10919061389065567
+ },
+ {
+  "id":449,
+  "q":"How many emirates make up the United Arab Emirates?",
+  "ta":"7",
+  "entropy":0.0015938500584209256
+ },
+ {
+  "id":450,
+  "q":"An ovoid object is shaped like \u2026what?",
+  "ta":"An Egg",
+  "entropy":0.28646792061623505
+ },
+ {
+  "id":451,
+  "q":"\"What law is \"\"the volume of a given mass of gas at a given temperature is inversely proportional to its pressure\"\"?\"",
+  "ta":"Boyle's law",
+  "entropy":0.33188340080280443
+ },
+ {
+  "id":452,
+  "q":"Carl Lewis won 9 Olympic gold medals. He won his first in what year?",
+  "ta":"1984",
+  "entropy":0.02521629621191425
+ },
+ {
+  "id":453,
+  "q":"In which year did Louis Bleriot make the first powered flight across the English Channel?",
+  "ta":"1909",
+  "entropy":0.002664956823759416
+ },
+ {
+  "id":454,
+  "q":"What is Decompression Sickness commonly called?",
+  "ta":"The Bends",
+  "entropy":0.4336427219231189
+ },
+ {
+  "id":455,
+  "q":"\"Who was the subject of the film \"\"I'm Not There\"\", and did not appear in it?\"",
+  "ta":"Bob Dylan",
+  "entropy":0.19473662912732528
+ },
+ {
+  "id":456,
+  "q":"An Ostrich can live up to 75 years. True or false?",
+  "ta":"True",
+  "entropy":0.4534743589315225
+ },
+ {
+  "id":457,
+  "q":"From 1781 until the adoption of the Constitution on 17 September 1787, the US government operated in terms of what document?",
+  "ta":"Articles of Confederation",
+  "entropy":0.07986979860130293
+ },
+ {
+  "id":458,
+  "q":"Which American, a signatory of the Declaration of Independence, proved that lightning is a form of electricity?",
+  "ta":"BENJAMIN FRANKLIN",
+  "entropy":0.08938487762989869
+ },
+ {
+  "id":459,
+  "q":"Accounting for approximately 84% of the earths mass, what is the layer that falls between the core and the crust?",
+  "ta":"Mantle",
+  "entropy":0.2877748631774737
+ },
+ {
+  "id":460,
+  "q":"Which country is known as 'the roof of the world'?",
+  "ta":"Tibet",
+  "entropy":0.4173077824202795
+ },
+ {
+  "id":461,
+  "q":"Whose theme song was 'Minnie the Moocher'?",
+  "ta":"CAB CALLOWAY",
+  "entropy":0.1715792423752074
+ },
+ {
+  "id":462,
+  "q":"Which 1898 Henry James novel features children named Miles and Flora?",
+  "ta":"THE TURN OF THE SCREW",
+  "entropy":0.17121293718029784
+ },
+ {
+  "id":463,
+  "q":"Which musical instrument is associated with jazz musician Kid Ory?",
+  "ta":"Trombone",
+  "entropy":0.35494360583761847
+ },
+ {
+  "id":464,
+  "q":"The inactive volcano, Mauna Kea (meaning 'white mountain' in the local native language), is in which US state?",
+  "ta":"Hawaii",
+  "entropy":0.17958670920527875
+ },
+ {
+  "id":465,
+  "q":"In which city did the Rolling Stones play a 2012 surprise gig at Le Trabendo club to 350 fans for \u00a312 each?",
+  "ta":"Paris",
+  "entropy":0.3265740723116676
+ },
+ {
+  "id":466,
+  "q":"American Linus Pauling, 1954 Nobel Prizewinner, conceived a helical structure fundamental to?",
+  "ta":"DNA",
+  "entropy":0.49617300534021586
+ },
+ {
+  "id":467,
+  "q":"Which artist did Valerie Solanas shoot and wound in New York in 1968?",
+  "ta":"Andy Warhol",
+  "entropy":0.05008183651289807
+ },
+ {
+  "id":468,
+  "q":"Which holy book consists of two parts, the Mishnah and the Gemara, the latter of which differs between the Jerusalem and Babylonian versions ?",
+  "ta":"The Talmud",
+  "entropy":0.178347205576956
+ },
+ {
+  "id":469,
+  "q":"Which 1978 film featured gangs called the T Birds and the Pink Ladies?",
+  "ta":"Grease",
+  "entropy":0.045317087856894464
+ },
+ {
+  "id":470,
+  "q":"Alberta is one of two Canadian provinces that is land-locked. What is the other?",
+  "ta":"Saskatchewan",
+  "entropy":0.255297950124319
+ },
+ {
+  "id":471,
+  "q":"Athena is the Greek counterpart of which Roman goddess?",
+  "ta":"Minerva",
+  "entropy":0.15391144151920463
+ },
+ {
+  "id":472,
+  "q":"What is the organic compound acid, chemical formula CH3COOH, and main component of vinegar?",
+  "ta":"Acetic acid",
+  "entropy":0.09919775172301155
+ },
+ {
+  "id":473,
+  "q":"Who played Jemima in the then new musical Cats in 1981, and later starred in more of Lloyd Webber's work, with two roles written for her: in the mass Requiem, and Christine Daa in The Phantom of the Opera?",
+  "ta":"Sarah Brightman",
+  "entropy":0.2760444508239067
+ },
+ {
+  "id":474,
+  "q":"Scotsman Alexander Selkirk was the inspiration for what Daniel Dafoe novel?",
+  "ta":"Robinson Crusoe",
+  "entropy":0.14402831044707134
+ },
+ {
+  "id":475,
+  "q":"What was Buster Keaton's real first name?",
+  "ta":"JOSEPH",
+  "entropy":0.2982600105176013
+ },
+ {
+  "id":476,
+  "q":"What is the capital of the province of British Columbia, Canada?",
+  "ta":"Victoria",
+  "entropy":0.07370658298753067
+ },
+ {
+  "id":477,
+  "q":"Zog the First proclaimed himself king of which country in 1928?",
+  "ta":"ALBANIA",
+  "entropy":0.4220189373025151
+ },
+ {
+  "id":478,
+  "q":"April 1, 1976 saw Ronald Wayne, Steve Wozniak, and whom, start a company to sell a computer mother board (including CPU, RAM, and video chip) for a mere $666.66?",
+  "ta":"Steve Jobs",
+  "entropy":0.29609508597559464
+ },
+ {
+  "id":479,
+  "q":"The Edgbaston Test Cricket Ground is in which English city?",
+  "ta":"Birmingham",
+  "entropy":0.010613681685817335
+ },
+ {
+  "id":480,
+  "q":"Which actor provides the voice of Po the Kung Fu Panda in the two films in the series?",
+  "ta":"Jack Black",
+  "entropy":0.09828565502717448
+ },
+ {
+  "id":481,
+  "q":"Who was the second president of the USA?",
+  "ta":"John Adams",
+  "entropy":0.26576225385513186
+ },
+ {
+  "id":482,
+  "q":"Havarti, Limburger, Fontina, and Edam are all types of what?",
+  "ta":"Cheese",
+  "entropy":0.21736297538901492
+ },
+ {
+  "id":483,
+  "q":"By what name is Reginald Dwight better known?",
+  "ta":"Elton John",
+  "entropy":0.01757177685999993
+ },
+ {
+  "id":484,
+  "q":"According to Greek mythology, who gave birth to the winged horse 'Pegasus'?",
+  "ta":"MEDUSA",
+  "entropy":0.17790225401158147
+ },
+ {
+  "id":485,
+  "q":"What was the nationality of William Baffin, who gave his name to Baffin Island?",
+  "ta":"ENGLISH",
+  "entropy":0.4986978889147766
+ },
+ {
+  "id":486,
+  "q":"\"The home of the drink called \"\"bourbon\"\" is Bourbon County. What state of the USA is it in?\"",
+  "ta":"Kentucky",
+  "entropy":0.3054488265296222
+ },
+ {
+  "id":487,
+  "q":"What famous corporation, having a flying crane logo, is named from Germany's late-medieval defensive commercial federation the Hanseatic League, and word for 'air'?",
+  "ta":"Lufthansa",
+  "entropy":0.13285836774189624
+ },
+ {
+  "id":488,
+  "q":"What was the name that Sir Malcolm Campbell gave to his record breaking boats and cars",
+  "ta":"Bluebird",
+  "entropy":0.2330163220433653
+ },
+ {
+  "id":489,
+  "q":"Which aircraft company made the W W 1 fighter the Camel",
+  "ta":"Sopwith",
+  "entropy":0.17980152379330241
+ },
+ {
+  "id":490,
+  "q":"In 2007, the largest known specimen of what, weighing 495 kg (1,091 lb) and measuring 4.2 m (14 ft) in length, was caught in the Ross Sea?",
+  "ta":"Colossal Squid",
+  "entropy":0.30771911874726143
+ },
+ {
+  "id":491,
+  "q":"Which musical instrument did Karen Carpenter normally play?",
+  "ta":"Drums",
+  "entropy":0.28073844942155446
+ },
+ {
+  "id":492,
+  "q":"From which European country did the 'Dorians' originate in the 11th century BC?",
+  "ta":"GREECE",
+  "entropy":0.26719342971944215
+ },
+ {
+  "id":493,
+  "q":"What is the correct name for the bone commonly known as the breastbone?",
+  "ta":"STERNUM",
+  "entropy":0.08862955373076008
+ },
+ {
+  "id":494,
+  "q":"A major critic of the conventional notion of God, who wrote the 1976 book, extending ideas of natural selection in evolution, The Selfish Gene?",
+  "ta":"Richard Dawkins",
+  "entropy":0.012113350183942636
+ },
+ {
+  "id":495,
+  "q":"What is Mad-Eye Moody's first name?",
+  "ta":"Alastor",
+  "entropy":0.19929341919914653
+ },
+ {
+  "id":496,
+  "q":"Which King of England was the father of both The Black Prince and John of Gaunt?",
+  "ta":"EDWARD III",
+  "entropy":0.21613867433681552
+ },
+ {
+  "id":497,
+  "q":"Which one of these flightless birds would be most likely to be tall enough to be able to walk over the others?",
+  "ta":"Ostrich",
+  "entropy":0.18346957901227123
+ },
+ {
+  "id":498,
+  "q":"In the Old Testament, who was the father of Rehoboam?",
+  "ta":"SOLOMON",
+  "entropy":0.5710837478172179
+ },
+ {
+  "id":499,
+  "q":"In which American state is Roswell, where it is claimed a U.F.O. crashed in 1947?",
+  "ta":"NEW MEXICO",
+  "entropy":0.10166460569706653
+ },
+ {
+  "id":500,
+  "q":"To within a year either side, in which year was the congestion charge introduced in London?",
+  "ta":"2003",
+  "entropy":0.01842464305515618
+ },
+ {
+  "id":501,
+  "q":"The Costa Smeralda is on the northeast coast of which island?",
+  "ta":"Sardinia",
+  "entropy":0.010025407037211548
+ },
+ {
+  "id":502,
+  "q":"What nationality is the armaments firm Bofors ?",
+  "ta":"SWEDISH",
+  "entropy":0.1256511495151093
+ },
+ {
+  "id":503,
+  "q":"Rock musician Bruce Springsteen and the TV crime family The Sopranos hail from which US state?",
+  "ta":"NEW JERSEY",
+  "entropy":0.07532609000314917
+ },
+ {
+  "id":504,
+  "q":"\"Who played Wanda in the film \"\"A fish called Wanda\"\" ?\"",
+  "ta":"JAMIE LEE CURTIS",
+  "entropy":0.12234896348082959
+ },
+ {
+  "id":505,
+  "q":"What term describes the point at which a celestial object in orbit around the Earth, such as the Moon, makes its closest approach to Earth?",
+  "ta":"PERIGEE",
+  "entropy":0.08432139741378042
+ },
+ {
+  "id":506,
+  "q":"Who became president of Egypt following the assassination of Anwar El Sadat in 1981?",
+  "ta":"Hosni Mubarak",
+  "entropy":0.016460639475489872
+ },
+ {
+  "id":507,
+  "q":"On which island could you find an active volcano called 'Hekla'?",
+  "ta":"ICELAND",
+  "entropy":0.1341295279023157
+ },
+ {
+  "id":508,
+  "q":"What are you suffering from if you have inflamed sebaceous glands",
+  "ta":"Acne",
+  "entropy":0.09308831163666678
+ },
+ {
+  "id":509,
+  "q":"What is the chemical symbol for Sodium?",
+  "ta":"Na",
+  "entropy":0.6577174177464993
+ },
+ {
+  "id":510,
+  "q":"Which type of richly hued wood is by far the most common wood used for Marimba and Xylophone keys?",
+  "ta":"ROSEWOOD",
+  "entropy":0.4028885704957251
+ },
+ {
+  "id":511,
+  "q":"What was the B-side of Gloria Gaynor\u2019s 1978 single Substitute?",
+  "ta":"I Will Survive",
+  "entropy":0.2291433322276661
+ },
+ {
+  "id":512,
+  "q":"In heraldry what colour is azure",
+  "ta":"Blue",
+  "entropy":0.6097069536593988
+ },
+ {
+  "id":513,
+  "q":"What common mineral's name (technically silica or SiO2) derives from old Polish-German 'kwardy', meaning 'hard'?",
+  "ta":"Quartz",
+  "entropy":0.21144480903256552
+ },
+ {
+  "id":514,
+  "q":"Which actress starred in Speed?",
+  "ta":"Sandra Bullock",
+  "entropy":0.07123532722655969
+ },
+ {
+  "id":515,
+  "q":"Who own a greyhound called Santa\u2019s Little Helper?",
+  "ta":"The Simpsons",
+  "entropy":0.334455367648538
+ },
+ {
+  "id":516,
+  "q":"Today marks the anniversary of one of the most the iconic moments in US history when US marines (and a Navy corpsman), raised a flag on top of Mt Suribachi, during the WWII battle for which island?",
+  "ta":"Iwo Jima",
+  "entropy":0.20249784877844915
+ },
+ {
+  "id":517,
+  "q":"Which US state is known as ?The Constitution State? as it was first to have a constitution in 1638-39?",
+  "ta":"Connecticut",
+  "entropy":0.23998455011288625
+ },
+ {
+  "id":518,
+  "q":"In which country are the cities of Bishkek, Batken, Karakol, Naryn, Osh and Jalal-Abad?",
+  "ta":"Kyrgyzstan",
+  "entropy":0.01259360166069116
+ },
+ {
+  "id":519,
+  "q":"Who did Brad Pitt dump for Angelina Jolie?",
+  "ta":"Jennifer Aniston",
+  "entropy":0.11400943209329378
+ },
+ {
+  "id":520,
+  "q":"In which country is Transylvania?",
+  "ta":"Romania",
+  "entropy":0.04397208462945393
+ },
+ {
+  "id":521,
+  "q":"Which English town was called Camulodunum in Latin?",
+  "ta":"Colchester",
+  "entropy":0.024813807033272926
+ },
+ {
+  "id":522,
+  "q":"Mandy Rice-Davies, Christine Keeler and Stephen Ward all became infamous in the UK for their part in what event in the 1960s?",
+  "ta":"The Profumo Affair",
+  "entropy":0.09965269514902769
+ },
+ {
+  "id":523,
+  "q":"Which theme park was opened in Billund in 1968 as Denmark's answer to 'Disneyland'?",
+  "ta":"LEGOLAND",
+  "entropy":0.4066882159422784
+ },
+ {
+  "id":524,
+  "q":"'The Potato Eaters' was a work of which famous artist?",
+  "ta":"VINCENT VAN GOGH",
+  "entropy":0.13831786310708746
+ },
+ {
+  "id":525,
+  "q":"\"Who painted mostly in egg tempera, is best known for \"\"Christina's World\"\", and whose common subject was Helga Testorf?\"",
+  "ta":"Andrew Wyeth",
+  "entropy":0.13553521764007562
+ },
+ {
+  "id":526,
+  "q":"What word in English is the definite article?",
+  "ta":"The",
+  "entropy":0.5063111569081068
+ },
+ {
+  "id":527,
+  "q":"Rigel and Betelgeuse are in which constellation?",
+  "ta":"Orion",
+  "entropy":0.19585031294109964
+ },
+ {
+  "id":528,
+  "q":"From which country does tokay wine come?",
+  "ta":"Hungary",
+  "entropy":0.21446705463564006
+ },
+ {
+  "id":529,
+  "q":"Which U.S. state has borders with Oklahoma,Colorado, Nebraska and Missouri?",
+  "ta":"KANSAS",
+  "entropy":0.26592032540609295
+ },
+ {
+  "id":530,
+  "q":"Boxer Lennox Lewis was born in which city?",
+  "ta":"London",
+  "entropy":0.7501504823470905
+ },
+ {
+  "id":531,
+  "q":"Who In 1963 became the first woman in space?",
+  "ta":"Valentina Tereshkova",
+  "entropy":0.027737877238142278
+ },
+ {
+  "id":532,
+  "q":"Charles Dickens was born in which English town in 1812?",
+  "ta":"PORTSMOUTH",
+  "entropy":0.3928888485016463
+ },
+ {
+  "id":533,
+  "q":"Who wrote the 1845 poem The Pied Piper of Hamelin?",
+  "ta":"Robert Browning",
+  "entropy":0.01644656911491574
+ },
+ {
+  "id":534,
+  "q":"In June 1975, Mozambique gained independence from which European country?",
+  "ta":"Portugal",
+  "entropy":0.06189311088411681
+ },
+ {
+  "id":535,
+  "q":"In which New York borough is Greenwich Village?",
+  "ta":"Manhattan",
+  "entropy":0.18846256721076954
+ },
+ {
+  "id":536,
+  "q":"Which German City is home to the headquarters of the Volkswagen car manufacturer?",
+  "ta":"WOLFSBURG",
+  "entropy":0.024126000312815157
+ },
+ {
+  "id":537,
+  "q":"Traditionally, what does a cooper make?",
+  "ta":"Barrels",
+  "entropy":0.18107740239599948
+ },
+ {
+  "id":538,
+  "q":"The explorer and navigator, Christopher Columbus, was born around 1451, in which city?",
+  "ta":"GENOA",
+  "entropy":0.11382834596145212
+ },
+ {
+  "id":539,
+  "q":"Who was the drummer with Led Zeppelin who died in 1980?",
+  "ta":"John Bonham",
+  "entropy":0.0852915897103177
+ },
+ {
+  "id":540,
+  "q":"Give the more common name for the plant, the Cranesbill?",
+  "ta":"GERANIUM",
+  "entropy":0.44677138327000826
+ },
+ {
+  "id":541,
+  "q":"Which singer married director Blake Edwards?",
+  "ta":"Julie Andrews",
+  "entropy":0.2431503255554846
+ },
+ {
+  "id":542,
+  "q":"Julius Nyerere was the first president of which African country?",
+  "ta":"Tanzania",
+  "entropy":0.18319585383751247
+ },
+ {
+  "id":543,
+  "q":"\"Sliced bread, advertised as \"\"the greatest forward step in the baking industry since bread was wrapped\"\", was first sold when?\"",
+  "ta":"1928",
+  "entropy":0.11137204438988291
+ },
+ {
+  "id":544,
+  "q":"Jafar, Abu and Iago are all characters in which Disney film?",
+  "ta":"Aladdin",
+  "entropy":0.05862390655552585
+ },
+ {
+  "id":545,
+  "q":"What was the name of the nanny allegedly murdered by Lord Lucan",
+  "ta":"Sandra Rivett",
+  "entropy":0.33322632522523504
+ },
+ {
+  "id":546,
+  "q":"Mary Todd was the wife of which US President?",
+  "ta":"Abraham Lincoln",
+  "entropy":0.024890003321343453
+ },
+ {
+  "id":547,
+  "q":"At which racecourse will you find the grave of racehorse 'Red Rum?",
+  "ta":"Aintree",
+  "entropy":0.10570835332885765
+ },
+ {
+  "id":548,
+  "q":"What is the capital of Kuwait?",
+  "ta":"Kuwait City",
+  "entropy":0.09607823827844188
+ },
+ {
+  "id":549,
+  "q":"Feb 2, 1905, saw the birth of what Russian born American author who founded the philosophical system called Objectivism?",
+  "ta":"Ayn Rand",
+  "entropy":0.07163472499925208
+ },
+ {
+  "id":550,
+  "q":"What is the common term for alopecia?",
+  "ta":"Baldness",
+  "entropy":0.15232669196029655
+ },
+ {
+  "id":551,
+  "q":"Which BBC current affairs programme, the longest-running in the world, is 60 years old this year ?",
+  "ta":"PANORAMA",
+  "entropy":0.37565342703520466
+ },
+ {
+  "id":552,
+  "q":"From which island does 'Marsala Wine' come?",
+  "ta":"SICILY",
+  "entropy":0.12807986888475442
+ },
+ {
+  "id":553,
+  "q":"Who preceded Ronald Reagan as American president?",
+  "ta":"Jimmy Carter",
+  "entropy":0.21680471116894268
+ },
+ {
+  "id":554,
+  "q":"Which fraternal organisation has a square and compasses, with or without a letter \u2018G\u2019, as its logo?",
+  "ta":"Freemasons",
+  "entropy":0.3494147823707442
+ },
+ {
+  "id":555,
+  "q":"\"The French call this art style \"\"nature morte\"\". What do we call it?\"",
+  "ta":"STILL LIFE",
+  "entropy":0.35331457433526864
+ },
+ {
+  "id":556,
+  "q":"Which American author wrote The Lost Symbol, Angels and Demons, etc?",
+  "ta":"Dan Brown",
+  "entropy":0.017147844367900334
+ },
+ {
+  "id":557,
+  "q":"Who was awarded the 100m Olympic Gold Medal at the Seoul Olympics in 1988 after the disqualification of Ben Johnson?",
+  "ta":"CARL LEWIS",
+  "entropy":0.2366954387254384
+ },
+ {
+  "id":558,
+  "q":"Which Roman Emperor who ruled from 300-377 AD was the first to be converted to Christianity?",
+  "ta":"CONSTANTINE",
+  "entropy":0.11893800644658944
+ },
+ {
+  "id":559,
+  "q":"What was stolen from the Louvre in 1911?",
+  "ta":"The Mona Lisa",
+  "entropy":0.07119828344002667
+ },
+ {
+  "id":560,
+  "q":"Wyndham Lewis was a major figure in which short-lived British avant-garde Art movement which had its only exhibition in 1915?",
+  "ta":"VORTICISM",
+  "entropy":0.1267656364246472
+ },
+ {
+  "id":561,
+  "q":"Hepatic is a adjective relating to which organ of the body?",
+  "ta":"LIVER",
+  "entropy":0.22803876054210498
+ },
+ {
+  "id":562,
+  "q":"La Presse is a best selling daily newspaper in which country",
+  "ta":"Canada",
+  "entropy":0.44166172844552953
+ },
+ {
+  "id":563,
+  "q":"In Greek mythology, who built the Labyrinth?",
+  "ta":"Daedalus",
+  "entropy":0.10748017871529021
+ },
+ {
+  "id":564,
+  "q":"Which politician, buried in Westminster Abbey in 1833, campaigned for more than 50 years against British slavery?",
+  "ta":"William Wilberforce",
+  "entropy":0.11124393184572719
+ },
+ {
+  "id":565,
+  "q":"Which Tottenham Hotspur manager signed Ossie Ardiles?",
+  "ta":"Keith Burkinshaw",
+  "entropy":0.25096599150573884
+ },
+ {
+  "id":566,
+  "q":"Who was the bass player and youngest member of the original line-up of Queen?",
+  "ta":"John Deacon",
+  "entropy":0.22250043942076125
+ },
+ {
+  "id":567,
+  "q":"What is the county town of Essex?",
+  "ta":"CHELMSFORD",
+  "entropy":0.09390447467181369
+ },
+ {
+  "id":568,
+  "q":"What is the scientific name for the human species?",
+  "ta":"Homo Sapiens",
+  "entropy":0.12131791952569743
+ },
+ {
+  "id":569,
+  "q":"Who led the mutiny on HMS Bounty on 28 April 1789?",
+  "ta":"Fletcher Christian",
+  "entropy":0.1358873863857041
+ },
+ {
+  "id":570,
+  "q":"The star Regulus is in which constellation?",
+  "ta":"Leo",
+  "entropy":0.6381396330405035
+ },
+ {
+  "id":571,
+  "q":"Located in Micronesia and covering just 21 square kilometres, what is the world's smallest island nation?",
+  "ta":"Nauru",
+  "entropy":0.13070747527416035
+ },
+ {
+  "id":572,
+  "q":"Which British football player was the most expensive transfer of 2013 going for second highest transfer fee in history?",
+  "ta":"GARETH BALE",
+  "entropy":0.5950142193707022
+ },
+ {
+  "id":573,
+  "q":"What is name of the piece of leather on which a barber sharpens a cut throat razor?",
+  "ta":"STROP",
+  "entropy":0.32704697071966093
+ },
+ {
+  "id":574,
+  "q":"\"What explorer sailed on the ship \"\"Terra Nova\"\"?\"",
+  "ta":"Robert Falcon Scott",
+  "entropy":0.2477107883441191
+ },
+ {
+  "id":575,
+  "q":"There are only two surviving examples of monotremes. One is the echidna (or spiny anteater). What is the other?",
+  "ta":"Platypus",
+  "entropy":0.1887470295490277
+ },
+ {
+  "id":576,
+  "q":"On January 26, 1879, who was granted a patent for r an electric lamp using \"a carbon filament or strip coiled and connected to platina contact wires\"",
+  "ta":"Thomas Edison",
+  "entropy":0.30100095414074374
+ },
+ {
+  "id":577,
+  "q":"Based in Seattle, the TV show Fraiser was a spinoff of what long running series?",
+  "ta":"Cheers",
+  "entropy":0.5426770345557788
+ },
+ {
+  "id":578,
+  "q":"Which \u2018A\u2019 is a bright blue colour, often associated with a clear, unclouded sky?",
+  "ta":"Azure",
+  "entropy":0.3655611566077193
+ },
+ {
+  "id":579,
+  "q":"On what continent are the following found: Mt Kilimanjaro, Ngorongoro Crater (the worlds largest unbroken caldera), Nile River, Okavango Delta, Red Sea Reef, Sahara Desert, and the Serengeti Migration?",
+  "ta":"Africa",
+  "entropy":0.6946482492729892
+ },
+ {
+  "id":580,
+  "q":"Which chemical compound  has the molecular formula H2O2?",
+  "ta":"Hydrogen peroxide",
+  "entropy":0.09655369480233322
+ },
+ {
+  "id":581,
+  "q":"Which state surrounds the Australian Capital territory including the capital Canberra?",
+  "ta":"New South Wales",
+  "entropy":0.28934285817992494
+ },
+ {
+  "id":582,
+  "q":"Which university did Cheryl Miller attend?",
+  "ta":"University of Southern California",
+  "entropy":0.16460118394354306
+ },
+ {
+  "id":583,
+  "q":"What city built the first underground train network?",
+  "ta":"London",
+  "entropy":0.6926489552672768
+ },
+ {
+  "id":584,
+  "q":"In which park would you find 'London Zoo'?",
+  "ta":"Regent's Park",
+  "entropy":0.06607383085129778
+ },
+ {
+  "id":585,
+  "q":"Which was the capital city of the Assyrian Empire?",
+  "ta":"NINEVEH",
+  "entropy":0.14629908224947102
+ },
+ {
+  "id":586,
+  "q":"Who played Commodus in the 2000 film Gladiator?",
+  "ta":"Joaquin Phoenix",
+  "entropy":0.013837472684631653
+ },
+ {
+  "id":587,
+  "q":"What is the name of the planet discovered in 1781 by William Herschel?",
+  "ta":"Uranus",
+  "entropy":0.041540249179149454
+ },
+ {
+  "id":588,
+  "q":"Who plays both of the Kray twins in the 2015 film Legend?",
+  "ta":"TOM HARDY",
+  "entropy":0.09639560676216799
+ },
+ {
+  "id":589,
+  "q":"In which US state will you find Johns Hopkins University?",
+  "ta":"Maryland",
+  "entropy":0.3190294114974455
+ },
+ {
+  "id":590,
+  "q":"What disease caused the deaths of Freddie Mercury, Liberace, and Arthur Ashe?",
+  "ta":"AIDS",
+  "entropy":0.29360014634909337
+ },
+ {
+  "id":591,
+  "q":"Which year of the 18th century was called 'The Year of Victories'?",
+  "ta":"1759",
+  "entropy":0.6988379415626707
+ },
+ {
+  "id":592,
+  "q":"In which European country is the resort of Antibes known for Roman remains?",
+  "ta":"FRANCE",
+  "entropy":0.06315549188575965
+ },
+ {
+  "id":593,
+  "q":"What was the first name of the 19th century Russian composer Mussorgsky?",
+  "ta":"Modest",
+  "entropy":0.33030222739627474
+ },
+ {
+  "id":594,
+  "q":"What is the Spanish name for Saint James, son of Zebedee, one of the Twelve Apostles of Jesus?",
+  "ta":"Santiago",
+  "entropy":0.2559397094855453
+ },
+ {
+  "id":595,
+  "q":"Who had a UK No. 1 hit in 1960 with Only the Lonely?",
+  "ta":"Roy Orbison",
+  "entropy":0.2539616831874522
+ },
+ {
+  "id":596,
+  "q":"In which year was the first English FA cup final held?",
+  "ta":"1872",
+  "entropy":0.09870640695474332
+ },
+ {
+  "id":597,
+  "q":"If you are swimming off the west coast of Australia what sea or ocean will you be swimming in",
+  "ta":"Indian Ocean",
+  "entropy":0.36760224869983604
+ },
+ {
+  "id":598,
+  "q":"Yerba Buena, was the original Spanish name of which Major American City?",
+  "ta":"SAN FRANCISCO",
+  "entropy":0.07489956192824487
+ },
+ {
+  "id":599,
+  "q":"Which composer was born on this day in Prague in 1841 \u2013 his Symphony number 9 in E minor From the New World is one of his most famous works?",
+  "ta":"Anton\u00edn Dvo\u0159\u00e1k",
+  "entropy":0.27397437597871344
+ },
+ {
+  "id":600,
+  "q":"Which vegetable has the Latin name Allium Porrum?",
+  "ta":"LEEK",
+  "entropy":0.3034494865021109
+ },
+ {
+  "id":601,
+  "q":"Carborundum and Corundum are compounds/minerals traditionally used in?",
+  "ta":"Abrasives",
+  "entropy":0.24466159921283523
+ },
+ {
+  "id":602,
+  "q":"Who bought CBS in 1929 and remained on the board until 1983?",
+  "ta":"William S. Paley",
+  "entropy":0.08521670676671027
+ },
+ {
+  "id":603,
+  "q":"In 1996, which New Zealand group got to no. 5 in the UK charts with \u2018How Bizarre\u2019?",
+  "ta":"OMC",
+  "entropy":0.3551646480570816
+ },
+ {
+  "id":604,
+  "q":"Which female US singer was voted Greatest Singer of all Time by Rolling Stone magazine in 2010",
+  "ta":"Aretha Franklin",
+  "entropy":0.19493588581880464
+ },
+ {
+  "id":605,
+  "q":"Which English football club won the 1994 FA Cup?",
+  "ta":"Manchester United",
+  "entropy":0.23003818379655627
+ },
+ {
+  "id":606,
+  "q":"Which prehistoric period preceded the Bronze Age?",
+  "ta":"Stone Age",
+  "entropy":0.40982118616029933
+ },
+ {
+  "id":607,
+  "q":"The character Robinson Crusoe was almost certainly based on whom?",
+  "ta":"ALEXANDER SELKIRK",
+  "entropy":0.15359345256042808
+ },
+ {
+  "id":608,
+  "q":"Who was killed on 4 January 1967 when his jet propelled boat, Bluebird K7, somersaulted and disintegrated on Coniston Water?",
+  "ta":"Donald Campbell",
+  "entropy":0.031017776166611152
+ },
+ {
+  "id":609,
+  "q":"In 1706, the Duke of Marlborough won the Battle of Ramillies. In which modem country is it?",
+  "ta":"Belgium",
+  "entropy":0.20314255406485726
+ },
+ {
+  "id":610,
+  "q":"Which British prime minister resigned in 1940?",
+  "ta":"Neville Chamberlain",
+  "entropy":0.13700220983074715
+ },
+ {
+  "id":611,
+  "q":"Which US state is named after Queen Henrietta Maria of France?",
+  "ta":"Maryland",
+  "entropy":0.9065448625389121
+ },
+ {
+  "id":612,
+  "q":"Which artist painted 'Dancer At The Barre'?",
+  "ta":"EDGAR DEGAS",
+  "entropy":0.23732248593385674
+ },
+ {
+  "id":613,
+  "q":"Ronnie Scott's club in London is the venue for what kind of music?",
+  "ta":"Jazz",
+  "entropy":0.299027014009548
+ },
+ {
+  "id":614,
+  "q":"\u2018Donnerstag\u2019 is German for which day of the week?",
+  "ta":"Thursday",
+  "entropy":0.29256040262110955
+ },
+ {
+  "id":615,
+  "q":"Who designed the Banqueting House in Whitehall, scene of the execution of Charles I?",
+  "ta":"INIGO JONES",
+  "entropy":0.04422109465209251
+ },
+ {
+  "id":616,
+  "q":"In what country was Erno Rubik, inventor of the Rubik cube born?",
+  "ta":"Hungary",
+  "entropy":0.034126386534011934
+ },
+ {
+  "id":617,
+  "q":"Mixing yellow and blue paint produces?",
+  "ta":"Green",
+  "entropy":0.4250960283916312
+ },
+ {
+  "id":618,
+  "q":"Born on July 28, 1866 in London, what author is behind books such as The Tale of Squirrel Nutkin, The Tale of Jemima Puddle-Duck, and The Tale of Peter Rabbit?",
+  "ta":"Beatrix Potter",
+  "entropy":0.022018218000171105
+ },
+ {
+  "id":619,
+  "q":"Who composed the music for the opera Idomeneo?",
+  "ta":"MOZART",
+  "entropy":0.329056271608695
+ },
+ {
+  "id":620,
+  "q":"What is the capital city of Cyprus?",
+  "ta":"NICOSIA",
+  "entropy":0.02893546898224798
+ },
+ {
+  "id":621,
+  "q":"Offa was King of which Anglo-Saxon Kingdom from 757 to 796?",
+  "ta":"MERCIA",
+  "entropy":0.031341650762490715
+ },
+ {
+  "id":622,
+  "q":"In 1949, in the last stages of the Chinese Civil War, Mao Zedong announced the creation of the People's Republic of China in which newly named capital of the Republic?",
+  "ta":"Beijing",
+  "entropy":0.35440489765175814
+ },
+ {
+  "id":623,
+  "q":"What large lake can be found on the California-Nevada border?",
+  "ta":"Lake Tahoe",
+  "entropy":0.10719613126087883
+ },
+ {
+  "id":624,
+  "q":"In which country does football team Penarol play?",
+  "ta":"Uruguay",
+  "entropy":0.05852714591953241
+ },
+ {
+  "id":625,
+  "q":"Polaris is the brightest star in which constellation?",
+  "ta":"URSA MINOR",
+  "entropy":0.20956237546326284
+ },
+ {
+  "id":626,
+  "q":"In Greek mythology, Pygmalion was the king of which Island?",
+  "ta":"Cyprus",
+  "entropy":0.3267064268676775
+ },
+ {
+  "id":627,
+  "q":"What did the Russian dog Laika become the first animal to do, in 1957?",
+  "ta":"Orbit the Earth",
+  "entropy":0.36990233341636086
+ },
+ {
+  "id":628,
+  "q":"What is the only country of the world that has an emperor?",
+  "ta":"Japan",
+  "entropy":0.6158322806870936
+ },
+ {
+  "id":629,
+  "q":"What is the name for the phenomenon that occurs, e.g., in magnetic and ferromagnetic materials and in the elastic, electric, and magnetic behaviour of materials, in which a lag occurs between the application or the removal of a force or field and its subsequent effect?",
+  "ta":"Hysteresis",
+  "entropy":0.16867758493506235
+ },
+ {
+  "id":630,
+  "q":"What was the occupation of Willy Loman in the play written in 1949 by Arthur Miller?",
+  "ta":"Salesman",
+  "entropy":0.34670223484316154
+ },
+ {
+  "id":631,
+  "q":"Who sang with James Taylor on hits Mockingbird and How Sweet It Is?",
+  "ta":"Carly Simon",
+  "entropy":0.13837650103027802
+ },
+ {
+  "id":632,
+  "q":"Sherborne Castle is in which English county?",
+  "ta":"Dorset",
+  "entropy":0.06455976372711962
+ },
+ {
+  "id":633,
+  "q":"Who, when he retired as heavyweight boxing world champion in April 1956, was the only heavyweight champion in boxing history to retire having won every fight in his professional career?",
+  "ta":"Rocky Marciano",
+  "entropy":0.13739565099770304
+ },
+ {
+  "id":634,
+  "q":"In which sport could a half nelson be used",
+  "ta":"Wrestling",
+  "entropy":0.37159516604620135
+ },
+ {
+  "id":635,
+  "q":"Who wrote the plays The Rose Tattoo' and The Night of The Iguana'?",
+  "ta":"Tennessee Williams",
+  "entropy":0.014666772173104333
+ },
+ {
+  "id":636,
+  "q":"The Port of Hambantota, for which construction began in January 2008 to provide bunkering, ship repair, ship building and crew change facilities, is in which country?",
+  "ta":"Sri Lanka",
+  "entropy":0.03059339435848008
+ },
+ {
+  "id":637,
+  "q":"What type of loans does Sallie Mae primarily deal with?",
+  "ta":"Student Loans",
+  "entropy":0.37455310748204296
+ },
+ {
+  "id":638,
+  "q":"Butoh, a ritualistic emotional dance involving extreme movement and stillness is from which country?",
+  "ta":"Japan",
+  "entropy":0.07957538997988363
+ },
+ {
+  "id":639,
+  "q":"Known as The Hawkeye State, what was the 29th state to join the Union on December 28, 1848?",
+  "ta":"Iowa",
+  "entropy":0.135951696066092
+ },
+ {
+  "id":640,
+  "q":"What name is given to a song or poem of lament, especially for the dead?",
+  "ta":"Elegy",
+  "entropy":0.18495292916167802
+ },
+ {
+  "id":641,
+  "q":"Which Yorkshire fishing/seaside town features in the 1897 novel, Dracula?",
+  "ta":"Whitby",
+  "entropy":0.008227980733924785
+ },
+ {
+  "id":642,
+  "q":"In which British city was Guy Fawkes born and Dick Turpin killed?",
+  "ta":"York",
+  "entropy":0.6598919596833254
+ },
+ {
+  "id":643,
+  "q":"What communist led his forces on the Long March?",
+  "ta":"Mao Zedong",
+  "entropy":0.041892879000133214
+ },
+ {
+  "id":644,
+  "q":"What was the last mission to take a man to the moon?",
+  "ta":"APOLLO 17",
+  "entropy":0.18644690830547092
+ },
+ {
+  "id":645,
+  "q":"Danny O'Donoghue was a judge on the TV show 'The Voice'; he is the singer with which group?",
+  "ta":"The Script",
+  "entropy":0.1337285900136079
+ },
+ {
+  "id":646,
+  "q":"What word describes the rate of change of a body's velocity",
+  "ta":"Acceleration",
+  "entropy":0.2200809878781336
+ },
+ {
+  "id":647,
+  "q":"In the Harry Potter series of books, what is the name of Hermoine Granger\u2019s cat?",
+  "ta":"Crookshanks",
+  "entropy":0.04707016391917207
+ },
+ {
+  "id":648,
+  "q":"Kingsford Smith airport serves which major city?",
+  "ta":"Sydney",
+  "entropy":0.11247811209391152
+ },
+ {
+  "id":649,
+  "q":"Mechanics Bay Airport serves which New Zealand city?",
+  "ta":"Auckland",
+  "entropy":0.38087545329493633
+ },
+ {
+  "id":650,
+  "q":"Which singer had a number one hit in April 2010 with 'OMG'?",
+  "ta":"USHER",
+  "entropy":0.15316919375383173
+ },
+ {
+  "id":651,
+  "q":"Nuits-Saint-Georges comes from which wine-making region in France?",
+  "ta":"BURGUNDY",
+  "entropy":0.16638806331306433
+ },
+ {
+  "id":652,
+  "q":"What was the name of the computer that beat Gary Kasparov at chess in 1997?",
+  "ta":"Deep Blue",
+  "entropy":0.1897134992302732
+ },
+ {
+  "id":653,
+  "q":"Which character sings the song \u201dAs long as he needs me\u201d in the musical Oliver?",
+  "ta":"NANCY",
+  "entropy":0.24503479633330655
+ },
+ {
+  "id":654,
+  "q":"\"Who launched a career with the book \"\"Kitchen Confidential: Adventures in the Culinary Underbelly\"\"?\"",
+  "ta":"Anthony Bourdain",
+  "entropy":0.03562314376260945
+ },
+ {
+  "id":655,
+  "q":"In what year did the first Rugby World Cup take place?",
+  "ta":"1987",
+  "entropy":0.0009460248319945334
+ },
+ {
+  "id":656,
+  "q":"What character was created by Bram Stoker?",
+  "ta":"Dracula",
+  "entropy":0.14699488466176866
+ },
+ {
+  "id":657,
+  "q":"Manuel Zelaya was ousted by military coup as leader of what Central American country?",
+  "ta":"Honduras",
+  "entropy":0.0827874750834272
+ },
+ {
+  "id":658,
+  "q":"The Poet's Percy Shelley and John Keats are both buried in which European capital's Protestant cemetery?",
+  "ta":"ROME",
+  "entropy":0.20343968509710106
+ },
+ {
+  "id":659,
+  "q":"Name the ancient civilised region bordered by the two rivers, Tigris and Euphrates?",
+  "ta":"Mesopotamia",
+  "entropy":0.021080904299729617
+ },
+ {
+  "id":660,
+  "q":"Which crime writer\u2019s first published novel is entitled \u2018The Mysterious Affair at Styles\u2019?",
+  "ta":"Agatha Christie",
+  "entropy":0.048179338680293525
+ },
+ {
+  "id":661,
+  "q":"Blepharoplasty refers to a common cosmetic surgery on?",
+  "ta":"Eyelids",
+  "entropy":0.2646003545238967
+ },
+ {
+  "id":662,
+  "q":"\"A \"\"prickly pear\"\" is a type of what?\"",
+  "ta":"Cactus",
+  "entropy":0.1846940543790472
+ },
+ {
+  "id":663,
+  "q":"Cheyenne is the capital of which US state?",
+  "ta":"WYOMING",
+  "entropy":0.45165555076201014
+ },
+ {
+  "id":664,
+  "q":"Which alcoholic drink would you need to make the cocktail Tom Collins? Vodka, Whiskey or Gin?",
+  "ta":"Gin",
+  "entropy":0.2782329778101357
+ },
+ {
+  "id":665,
+  "q":"Between 2002 and 2008, where were Simon Cowell, Randy Jackson and Paula Abdul the judges?",
+  "ta":"American Idol",
+  "entropy":0.1790955584786769
+ },
+ {
+  "id":666,
+  "q":"What name is given to the sound hole on a violin?",
+  "ta":"F-Hole",
+  "entropy":0.39847126078921424
+ },
+ {
+  "id":667,
+  "q":"According to English folklore, and William Shakespeare in A Midsummer Night's Dream, what is the elf called Robin Goodfellow better known as?",
+  "ta":"Puck",
+  "entropy":0.03206834162857242
+ },
+ {
+  "id":668,
+  "q":"April 8, 1891 saw the birth of Ole Kirk Christiansen who founded a company whose name means either play well in Danish or I put together in Latin. What company are we talking about?",
+  "ta":"Lego",
+  "entropy":0.3629737894182299
+ },
+ {
+  "id":669,
+  "q":"Naples is the capital of which Italian region?",
+  "ta":"CAMPANIA",
+  "entropy":0.1555648335177954
+ },
+ {
+  "id":670,
+  "q":"What is the cube root of 343?",
+  "ta":"7",
+  "entropy":0.00013684445730918112
+ },
+ {
+  "id":671,
+  "q":"May 25th is the anniversary of the release of the epic space opera, Star Wars. In what year was it released?",
+  "ta":"1977",
+  "entropy":0.002541021381509239
+ },
+ {
+  "id":672,
+  "q":"\"What type of building in the Roman forum, the largest of its type there, was called \"\"Julia\"\"?\"",
+  "ta":"Basilica",
+  "entropy":0.2632516435682199
+ },
+ {
+  "id":673,
+  "q":"What is the symbol for the chemical element copper?",
+  "ta":"Cu",
+  "entropy":0.43819728503646305
+ },
+ {
+  "id":674,
+  "q":"According to Greek mythology, who is the god of war?",
+  "ta":"Ares",
+  "entropy":0.08711843323297457
+ },
+ {
+  "id":675,
+  "q":"What nation borders with the south of Syria and the west of Iraq?",
+  "ta":"Jordan",
+  "entropy":0.3096267615024205
+ },
+ {
+  "id":676,
+  "q":"On which TV show did the band Electric Mayhem feature?",
+  "ta":"The Muppet Show",
+  "entropy":0.04624509227267735
+ },
+ {
+  "id":677,
+  "q":"\"Who wrote the national march of the USA, \"\"The Stars and Stripes Forever\"\"?\"",
+  "ta":"John Philip Sousa",
+  "entropy":0.049993016396250284
+ },
+ {
+  "id":678,
+  "q":"What is Japan's second-largest island",
+  "ta":"Hokkaido",
+  "entropy":0.13382883921065652
+ },
+ {
+  "id":679,
+  "q":"\"Which metallic element, number 77 in the periodic table, takes its name from the Latin for \"\"rainbow\"\"?\"",
+  "ta":"Iridium",
+  "entropy":0.1526792245736581
+ },
+ {
+  "id":680,
+  "q":"\"Which American author wrote \"\"The Call Of The Wild\"\", \"\"White Fang\"\", \"\"The Sea Wolf\"\" and \"\"The Game\"\"?\"",
+  "ta":"Jack London",
+  "entropy":0.04078262152098926
+ },
+ {
+  "id":681,
+  "q":"How many men have walked on the Moon?",
+  "ta":"12",
+  "entropy":0.016883264213019018
+ },
+ {
+  "id":682,
+  "q":"What is the name of Prospero's daughter in Shakespeare's 'The Tempest'?",
+  "ta":"MIRANDA",
+  "entropy":0.2079125979697112
+ },
+ {
+  "id":683,
+  "q":"Tony Stark is the real name of which super-hero featured in Marvel comics and later films?",
+  "ta":"Iron Man",
+  "entropy":0.09225866743082664
+ },
+ {
+  "id":684,
+  "q":"In which Canadian state is Montreal",
+  "ta":"Quebec",
+  "entropy":0.3363729332659011
+ },
+ {
+  "id":685,
+  "q":"In which American state is the majority of Yellowstone National Park?",
+  "ta":"WYOMING",
+  "entropy":0.8293555934280176
+ },
+ {
+  "id":686,
+  "q":"Where did Britain surrender to the USA in 1781?",
+  "ta":"YORKTOWN",
+  "entropy":0.16750856739910922
+ },
+ {
+  "id":687,
+  "q":"Bankstown Airport is in which Australian state?",
+  "ta":"New South Wales",
+  "entropy":0.10812757051066324
+ },
+ {
+  "id":688,
+  "q":"The Kalahari Desert is on which continent?",
+  "ta":"Africa",
+  "entropy":0.11853005835689771
+ },
+ {
+  "id":689,
+  "q":"In Feb 2012 British cruise ships Adonia and Star Princess were refused entry to Ushuaia port in the southern tip of which country?",
+  "ta":"Argentina",
+  "entropy":0.0969379070350698
+ },
+ {
+  "id":690,
+  "q":"\"What film, sub-titled \"\"The Story of Christy Brown\"\", is a 1989 drama directed by Jim Sheridan and starring Daniel Day-Lewis, Ray McAnally, Brenda Fricker, Fiona Shaw, Julie Hale, Alison Whelan, Kirsten Sheridan, Declan Croghan, Eanna MacLiam, Marie Conmee and Cyril Cusack, that tells the true story of an Irishman born with cerebral palsy?\"",
+  "ta":"My Left Foot",
+  "entropy":0.0178564298627661
+ },
+ {
+  "id":691,
+  "q":"What is the name of the Dutch-speaking region of Belgium?",
+  "ta":"Flanders",
+  "entropy":0.14482181785171747
+ },
+ {
+  "id":692,
+  "q":"Who played Han Solo in the \u2018Star Wars\u2019 series of films?",
+  "ta":"Harrison Ford",
+  "entropy":0.02013026613198808
+ },
+ {
+  "id":693,
+  "q":"Mwai Kibaki became President of which African country in 2002?",
+  "ta":"Kenya",
+  "entropy":0.1637461749511389
+ },
+ {
+  "id":694,
+  "q":"The city of Qom is in which country?",
+  "ta":"Iran",
+  "entropy":0.06038010832381177
+ },
+ {
+  "id":695,
+  "q":"What Latin warning phrase attempts to transfer risk to users or customers, meaning 'Buyer Beware'?",
+  "ta":"Caveat Emptor",
+  "entropy":0.09854005598414986
+ },
+ {
+  "id":696,
+  "q":"Thomas the Tank Engine lives at a big station on which island?",
+  "ta":"Sodor",
+  "entropy":0.23359027812683503
+ },
+ {
+  "id":697,
+  "q":"What is the English name for the Japanese Parliament?",
+  "ta":"Diet",
+  "entropy":0.696166922369298
+ },
+ {
+  "id":698,
+  "q":"Which house did Harry Potter belong to in Hogwarts School?",
+  "ta":"GRYFFINDOR",
+  "entropy":0.020640049871485017
+ },
+ {
+  "id":699,
+  "q":"Which US vice president had a family dog named Checkers?",
+  "ta":"Richard Nixon",
+  "entropy":0.16335710643812013
+ },
+ {
+  "id":700,
+  "q":"What was the Christian name of the Spanish painter Goya?",
+  "ta":"FRANCISCO",
+  "entropy":0.295596572378296
+ },
+ {
+  "id":701,
+  "q":"The jewellery company 'Pandora' is based in which country?",
+  "ta":"Denmark",
+  "entropy":0.09034526076652571
+ },
+ {
+  "id":702,
+  "q":"What is the study of fungi called?",
+  "ta":"Mycology",
+  "entropy":0.018294925260336055
+ },
+ {
+  "id":703,
+  "q":"Which Poet Laureate lived at Dove Cottage?",
+  "ta":"William Wordsworth",
+  "entropy":0.026079475290823717
+ },
+ {
+  "id":704,
+  "q":"In which Australian State is Fremantle?",
+  "ta":"WESTERN AUSTRALIA",
+  "entropy":0.032646730069781624
+ },
+ {
+  "id":705,
+  "q":"Who portrays the character Mr. Bean?",
+  "ta":"Rowan Atkinson",
+  "entropy":0.00645440431778149
+ },
+ {
+  "id":706,
+  "q":"By what name is singer Vera Margaret Welch better known?",
+  "ta":"VERA LYNN",
+  "entropy":0.2976157497347705
+ },
+ {
+  "id":707,
+  "q":"Great Slave Lake is in which country?",
+  "ta":"Canada",
+  "entropy":0.09225201666564048
+ },
+ {
+  "id":708,
+  "q":"Which name is given to the heart chamber which receives blood?",
+  "ta":"Atrium",
+  "entropy":0.32234364249055225
+ },
+ {
+  "id":709,
+  "q":"Where is the United Kingdom's National Space Centre?",
+  "ta":"Leicester",
+  "entropy":0.3350778334038386
+ },
+ {
+  "id":710,
+  "q":"Carl XVI Gustav became king of which European country in September 1973?",
+  "ta":"Sweden",
+  "entropy":0.03858623416795308
+ },
+ {
+  "id":711,
+  "q":"What was the name of the Space Shuttle which exploded after take-off in January 1986?",
+  "ta":"Challenger",
+  "entropy":0.5480190779662035
+ },
+ {
+  "id":712,
+  "q":"Which mountain to the east of Jerusalem has the Garden of Gethsemane at its foot?",
+  "ta":"Mount of Olives",
+  "entropy":0.12445821251108549
+ },
+ {
+  "id":713,
+  "q":"Whose book, \u2018Dreams From My Father\u2019, was published in 1995?",
+  "ta":"BARACK OBAMA",
+  "entropy":0.020163969026282386
+ },
+ {
+  "id":714,
+  "q":"Which 18th Century author wrote \u2018Clarissa\u2019 (or \u2018The History of a Young Lady), said to be the longest novel in the English language?",
+  "ta":"Samuel Richardson",
+  "entropy":0.05253100501110307
+ },
+ {
+  "id":715,
+  "q":"Incirlik Air Base is located in which European country?",
+  "ta":"Turkey",
+  "entropy":0.061912599880258656
+ },
+ {
+  "id":716,
+  "q":"What is the name of the test cricket venue in Leeds, England?",
+  "ta":"Headingley",
+  "entropy":0.10591515826773512
+ },
+ {
+  "id":717,
+  "q":"What is a seismometer used to measure?",
+  "ta":"Earthquakes",
+  "entropy":0.2786276691380025
+ },
+ {
+  "id":718,
+  "q":"The port of Ullapool, in the Scottish highlands, lies on which loch?",
+  "ta":"LOCH BROOM",
+  "entropy":0.05341131383121491
+ },
+ {
+  "id":719,
+  "q":"The day in 1896 that he was executed is now a national holiday. Jose Rizal was a nationalist and polymath and a national hero of which country?",
+  "ta":"PHILIPPINES",
+  "entropy":0.329929179785818
+ },
+ {
+  "id":720,
+  "q":"By what name is South West Africa now known",
+  "ta":"Namibia",
+  "entropy":0.09736383841430594
+ },
+ {
+  "id":721,
+  "q":"The city of Dubrovnik is in which European country?",
+  "ta":"Croatia",
+  "entropy":0.030730774058691592
+ },
+ {
+  "id":722,
+  "q":"1981 film set in Russia, produced, directed and starring Warren Beatty. Also starring Dianne Keaton",
+  "ta":"Reds",
+  "entropy":0.3230475988640398
+ },
+ {
+  "id":723,
+  "q":"What is the name for what is basically an induction coil whereby the voltage of an alternating current can be increased or decreased without changing the frequency?",
+  "ta":"Transformer",
+  "entropy":0.9220434997172302
+ },
+ {
+  "id":724,
+  "q":"Who wrote the 2006 best seller 'The Book Thief' set in Munich during World War II?",
+  "ta":"MARKUS ZUSAK",
+  "entropy":0.02575666821200324
+ },
+ {
+  "id":725,
+  "q":"What is the name of the Israeli Intelligence Service",
+  "ta":"Mossad",
+  "entropy":0.05450568941745618
+ },
+ {
+  "id":726,
+  "q":"What were the Commonwealth Games previously called",
+  "ta":"British Empire Games",
+  "entropy":0.3095580977709593
+ },
+ {
+  "id":727,
+  "q":"Who created the framework for the Virginia Plan, that structured the US Government into three branches?",
+  "ta":"James Madison",
+  "entropy":0.1723596842137447
+ },
+ {
+  "id":728,
+  "q":"The Beaverton, Or sporting goods company Nike takes their name from a Greek Goddess. What was Nike the Goddess of?",
+  "ta":"Victory",
+  "entropy":0.4808030551661389
+ },
+ {
+  "id":729,
+  "q":"In which country did the 'Orange\u2019 Revolution take place between 2004 and 2005?",
+  "ta":"Ukraine",
+  "entropy":0.028613823459221525
+ },
+ {
+  "id":730,
+  "q":"Who first stated the three laws of planetary motion?",
+  "ta":"Johannes Kepler",
+  "entropy":0.3059102862131714
+ },
+ {
+  "id":731,
+  "q":"What is the Christian festival, meaning 'fiftieth day', celebrated on Whit Sunday?",
+  "ta":"Pentecost",
+  "entropy":0.19376763769794988
+ },
+ {
+  "id":732,
+  "q":"From the Latin for flints, what element, with the atomic number 14, uses the symbol SI?",
+  "ta":"Silicon",
+  "entropy":0.27890812837305995
+ },
+ {
+  "id":733,
+  "q":"In which continent was the 'Songhai Empire', one of the largest empires in history?",
+  "ta":"AFRICA",
+  "entropy":0.1361392576027786
+ },
+ {
+  "id":734,
+  "q":"In which language was the book Babar The Elephant originally written?",
+  "ta":"FRENCH",
+  "entropy":0.2681971641376834
+ },
+ {
+  "id":735,
+  "q":"Which band sang the 1982 theme tune to Rocky III, 'Eye of the Tiger'?",
+  "ta":"Survivor",
+  "entropy":0.28973480871393026
+ },
+ {
+  "id":736,
+  "q":"In which part of the human body is the Eustachian Tube?",
+  "ta":"Ear",
+  "entropy":0.7173506045776856
+ },
+ {
+  "id":737,
+  "q":"Which group of the 1970\u2019s featured Tony Iommi on guitar, \u201cGeezer\u201d Butler on bass and Bill Ward on drums?",
+  "ta":"Black Sabbath",
+  "entropy":0.06626594353815944
+ },
+ {
+  "id":738,
+  "q":"With which English county do you most associate stargazy pie?",
+  "ta":"CORNWALL",
+  "entropy":0.5479864918430016
+ },
+ {
+  "id":739,
+  "q":"In which English county are the Medway Towns?",
+  "ta":"Kent",
+  "entropy":0.8381261378192613
+ },
+ {
+  "id":740,
+  "q":"From the Greek for color, what element, with an atomic number of 24, uses the symbol Cr?",
+  "ta":"Chromium",
+  "entropy":0.45962201527290714
+ },
+ {
+  "id":741,
+  "q":"\u201cWish You Were Here\u201d are a tribute band for which group?",
+  "ta":"Pink Floyd",
+  "entropy":0.06680364889702585
+ },
+ {
+  "id":742,
+  "q":"Baltimore is the largest city of which US state?",
+  "ta":"Maryland",
+  "entropy":0.3667898747678849
+ },
+ {
+  "id":743,
+  "q":"In 1825 Simon Bolivar was president of 3 South American countries. Columbia and Bolivia were two of the countries. What was the third?",
+  "ta":"PERU",
+  "entropy":0.5872510408560744
+ },
+ {
+  "id":744,
+  "q":"What TV series was created by Gene Roddenberry?",
+  "ta":"Star Trek",
+  "entropy":0.02543978158887394
+ },
+ {
+  "id":745,
+  "q":"Comic book artist Bob Kane created which superhero in 1939?",
+  "ta":"Batman",
+  "entropy":0.2730990943533919
+ },
+ {
+  "id":746,
+  "q":"The US television series \u2018Joey\u2019 is a spin-off from which other television series?",
+  "ta":"Friends",
+  "entropy":0.3807113956086193
+ },
+ {
+  "id":747,
+  "q":"In mythology , which bird can be reborn from its own ashes ?",
+  "ta":"PHOENIX",
+  "entropy":0.12308778901482763
+ },
+ {
+  "id":748,
+  "q":"In which European capital city would you find the Chrisriansborg and Amalienborg Palaces?",
+  "ta":"COPENHAGEN",
+  "entropy":0.08821151644557046
+ },
+ {
+  "id":749,
+  "q":"How many hurdles are there in a men's 110m race?",
+  "ta":"10",
+  "entropy":0.2108309890897597
+ },
+ {
+  "id":750,
+  "q":"The Straits Times Index is the main index on the stock market in which Asian country?",
+  "ta":"SINGAPORE",
+  "entropy":0.03604409244172395
+ },
+ {
+  "id":751,
+  "q":"\"Which vocalist and fim star is associated with the famous last words \"\"That was a great game of golf fellers\"\"?\"",
+  "ta":"BING CROSBY",
+  "entropy":0.4611842518814602
+ },
+ {
+  "id":752,
+  "q":"What was the Monkees best selling single",
+  "ta":"I'm a Believer",
+  "entropy":0.1425197547056594
+ },
+ {
+  "id":753,
+  "q":"Who would work in a workshop called a forge?",
+  "ta":"Blacksmith",
+  "entropy":0.26159424035808637
+ },
+ {
+  "id":754,
+  "q":"Echoing its Scottish equivalent, what new name did English Heritage adopt in April 2015?",
+  "ta":"Historic England",
+  "entropy":0.5355431932075483
+ },
+ {
+  "id":755,
+  "q":"Which African county has its capital in Lusaka?",
+  "ta":"ZAMBIA",
+  "entropy":0.11306025807976885
+ },
+ {
+  "id":756,
+  "q":"What first name name features prominently among Russian rulers from 1332-1547, ending with '(Who?) the Terrible'?",
+  "ta":"Ivan",
+  "entropy":0.30470935550260136
+ },
+ {
+  "id":757,
+  "q":"What is the boiling point of water in degrees Farenheit?",
+  "ta":"212",
+  "entropy":0.0032749530752555897
+ },
+ {
+  "id":758,
+  "q":"In which country is the town of Gorgonzola?",
+  "ta":"Italy",
+  "entropy":0.058539526533672476
+ },
+ {
+  "id":759,
+  "q":"What was the name of France's longest serving King who died in September 1715?",
+  "ta":"Louis XIV",
+  "entropy":0.05329275452646526
+ },
+ {
+  "id":760,
+  "q":"What is the science of accurate time measurement called?",
+  "ta":"Chronometry",
+  "entropy":0.3912569395972121
+ },
+ {
+  "id":761,
+  "q":"Born in 1978, what is the name of the UK's first \"test tube baby\"?",
+  "ta":"Louise Brown",
+  "entropy":0.22276125287953358
+ },
+ {
+  "id":762,
+  "q":"'This could be the start of a beautiful friendship' is the last line of which film?",
+  "ta":"CASABLANCA",
+  "entropy":0.19104847087621704
+ },
+ {
+  "id":763,
+  "q":"In which year was Marie Antoinette, queen of France, executed?",
+  "ta":"1793",
+  "entropy":0.0006156586846917517
+ },
+ {
+  "id":764,
+  "q":"Throughout most of the series, who was the headmaster at Hogwarts?",
+  "ta":"Albus Dumbledore",
+  "entropy":0.15596793474355838
+ },
+ {
+  "id":765,
+  "q":"Which Nobel prize-winning British playwright died in December 2008?",
+  "ta":"Harold Pinter",
+  "entropy":0.13298514973614542
+ },
+ {
+  "id":766,
+  "q":"Quercus is the Latin name for which tree?",
+  "ta":"Oak",
+  "entropy":0.17450397015231262
+ },
+ {
+  "id":767,
+  "q":"What is the closest relative of the damselfly?",
+  "ta":"Dragonfly",
+  "entropy":0.2613057643816289
+ },
+ {
+  "id":768,
+  "q":"Who is the long-time judo sparring partner of Arkady Rotenberg?",
+  "ta":"Vladimir PUTIN",
+  "entropy":0.48440119245067603
+ },
+ {
+  "id":769,
+  "q":"What is a seismometer used to measure?",
+  "ta":"Earthquakes",
+  "entropy":0.2786276691380025
+ },
+ {
+  "id":770,
+  "q":"To within a year either way, when did the R101 crash in France, with the loss of 48 lives?",
+  "ta":"1930",
+  "entropy":0.1667582311412792
+ },
+ {
+  "id":771,
+  "q":"Which geologic period is between Triassic and Cretaceous?",
+  "ta":"Jurassic",
+  "entropy":0.14947778134369857
+ },
+ {
+  "id":772,
+  "q":"Mickey Mantle was a star of which sport?",
+  "ta":"Baseball",
+  "entropy":0.06173297685439906
+ },
+ {
+  "id":773,
+  "q":"Named by Captain Cook for a Lord Commissioner of the Royal Navy, what name is given to the inlet of the Tasman Sea that forms a large natural harbour and includes Sydney Harbour and its environs?",
+  "ta":"Port Jackson",
+  "entropy":0.49808500824599167
+ },
+ {
+  "id":774,
+  "q":"The President of France and the Bishop of Urgell are the joint rulers of which country?",
+  "ta":"ANDORRA",
+  "entropy":0.13823499018899296
+ },
+ {
+  "id":775,
+  "q":"Lusitania was the Roman name for which country?",
+  "ta":"Portugal",
+  "entropy":0.4128178078246013
+ },
+ {
+  "id":776,
+  "q":"Olfactory refers to which of the senses?",
+  "ta":"Smell",
+  "entropy":0.29288509641236693
+ },
+ {
+  "id":777,
+  "q":"What causes the deposit of rocks and other matter called moraine on the earth's surface?",
+  "ta":"Glaciers",
+  "entropy":0.23471998530396665
+ },
+ {
+  "id":778,
+  "q":"The mojito is a traditional cocktail that originated in which country",
+  "ta":"Cuba",
+  "entropy":0.04481111165761231
+ },
+ {
+  "id":779,
+  "q":"What, besides water and barley, was the only ingredient that was allowed in Bavarian beer?",
+  "ta":"Hops",
+  "entropy":0.36432631012938904
+ },
+ {
+  "id":780,
+  "q":"The 'Reign of Terror', 1793-94, was a particularly violent political period in which country?",
+  "ta":"France",
+  "entropy":0.0765791392119973
+ },
+ {
+  "id":781,
+  "q":"Which two countries jointly hosted the 2002 FIFA World Cup?",
+  "ta":"South Korea and Japan",
+  "entropy":0.1538296521336642
+ },
+ {
+  "id":782,
+  "q":"Who played Mike Young in the Australian tv soap \u2018Neighbours\u2019?",
+  "ta":"Guy Pearce",
+  "entropy":0.46432089975217705
+ },
+ {
+  "id":783,
+  "q":"In June 1867 who performed the first operation under antiseptic conditions on his sister Isabella?",
+  "ta":"Joseph Lister",
+  "entropy":0.07953902333580713
+ },
+ {
+  "id":784,
+  "q":"In which country is 'Romansh' and official language?",
+  "ta":"SWITZERLAND",
+  "entropy":0.17001888493167436
+ },
+ {
+  "id":785,
+  "q":"George Fox was the founder of which religious grouping?",
+  "ta":"Quakers",
+  "entropy":0.3256166976234087
+ },
+ {
+  "id":786,
+  "q":"Who wrote the play 'The Cherry Orchard' in 1904?",
+  "ta":"Anton Chekhov",
+  "entropy":0.03125708259026409
+ },
+ {
+  "id":787,
+  "q":"Which Australian state capital lies on the Swan River?",
+  "ta":"PERTH",
+  "entropy":0.019571500057262284
+ },
+ {
+  "id":788,
+  "q":"From what English port does the Hispaniola set sail in \u2018Treasure Island\u2019?",
+  "ta":"BRISTOL",
+  "entropy":0.314507927311873
+ },
+ {
+  "id":789,
+  "q":"What does the name of the terrorist group Al-Qaida translate as in English? The Base, The Book or The Beads?",
+  "ta":"The Base",
+  "entropy":0.3560321676117696
+ },
+ {
+  "id":790,
+  "q":"Which musical term is used when the music should be played quickly?",
+  "ta":"PRESTO",
+  "entropy":0.345068734462467
+ },
+ {
+  "id":791,
+  "q":"In which African country is the city of Port Harcourt?",
+  "ta":"Nigeria",
+  "entropy":0.08513182358028272
+ },
+ {
+  "id":792,
+  "q":"How many square inches are there in one square foot?",
+  "ta":"144",
+  "entropy":0.04431597163048559
+ },
+ {
+  "id":793,
+  "q":"Which WWI battle occurred on a peninsular south of Istanbul in Turkey?",
+  "ta":"Gallipoli",
+  "entropy":0.18855366598223636
+ },
+ {
+  "id":794,
+  "q":"Known as The Badger State or America's Dairyland, what was the 30th state to join the Union on May 29, 1848?",
+  "ta":"Wisconsin",
+  "entropy":0.06064580284191913
+ },
+ {
+  "id":795,
+  "q":"\"\"\"Peptic\"\" refers to which activity of the human body?\"",
+  "ta":"Digestion",
+  "entropy":0.13313270325828896
+ },
+ {
+  "id":796,
+  "q":"Durum, Spelt, and Einkorn are all types of what?",
+  "ta":"Wheat",
+  "entropy":0.27516000645580047
+ },
+ {
+  "id":797,
+  "q":"\"In the 1960-68 TV series, what was the character name of \"\"Danger Man\"\"?\"",
+  "ta":"JOHN DRAKE",
+  "entropy":0.16167495076570712
+ },
+ {
+  "id":798,
+  "q":"Who plays Rachel in Friends",
+  "ta":"Jennifer Aniston",
+  "entropy":0.0437447633426822
+ },
+ {
+  "id":799,
+  "q":"Assam and Ceylon are types of what?",
+  "ta":"Tea",
+  "entropy":0.5781875668026035
+ },
+ {
+  "id":800,
+  "q":"Clifford's Tower is all that remains of the castle in which British town or city?",
+  "ta":"York",
+  "entropy":0.3282108778177992
+ },
+ {
+  "id":801,
+  "q":"Who succeeded Lyndon Johnson as president of the USA on 20 January 1969?",
+  "ta":"Richard Nixon",
+  "entropy":0.058499940995382506
+ },
+ {
+  "id":802,
+  "q":"Actor Arnold Schwarzenegger was a protege of which body-building guru who died in March 2013, aged 93?",
+  "ta":"Joe Weider",
+  "entropy":0.19158853350624097
+ },
+ {
+  "id":803,
+  "q":"The city previously known as Byzantium and Constantinople is in what modern day country?",
+  "ta":"Turkey",
+  "entropy":0.15622362970386272
+ },
+ {
+  "id":804,
+  "q":"In which country is Lake Como",
+  "ta":"Italy",
+  "entropy":0.04273155382952444
+ },
+ {
+  "id":805,
+  "q":"Convection, conduction, and radiation are three of the ways what type of energy can be transferred?",
+  "ta":"Heat",
+  "entropy":0.661541258623515
+ },
+ {
+  "id":806,
+  "q":"Which famous actor of his day, played the Hunchback of Notre Dame in the 1923 silent film?",
+  "ta":"LON CHANEY",
+  "entropy":0.06306135015036073
+ },
+ {
+  "id":807,
+  "q":"What was the Christian name of the founder of the Birdseye frozen food company?",
+  "ta":"Clarence",
+  "entropy":0.38666545255466783
+ },
+ {
+  "id":808,
+  "q":"Which British male athlete won an olympic gold medal in London 2012, at age 24 winning the Triathlon event ?",
+  "ta":"ALISTAIR BROWNLEE",
+  "entropy":0.1716417312305522
+ },
+ {
+  "id":809,
+  "q":"December 20, 1860 saw which state secede from the Union, the first of 11?",
+  "ta":"South Carolina",
+  "entropy":0.15975038338764602
+ },
+ {
+  "id":810,
+  "q":"What is the capital of Qatar?",
+  "ta":"DOHA",
+  "entropy":0.1188731721440343
+ },
+ {
+  "id":811,
+  "q":"Who directed the 2009 film \u2018Avatar\u2019?",
+  "ta":"James Cameron",
+  "entropy":0.05259484531025379
+ },
+ {
+  "id":812,
+  "q":"Which body of water is nicknamed \u2018The Blue Eye Of Siberia\u2019?",
+  "ta":"Lake Baikal",
+  "entropy":0.24965450079499493
+ },
+ {
+  "id":813,
+  "q":"Who succeeded Michael Foot as leader of the Labour Party in the UK?",
+  "ta":"Neil Kinnock",
+  "entropy":0.1744333598643379
+ },
+ {
+  "id":814,
+  "q":"The US Civil War was in which century?",
+  "ta":"19th",
+  "entropy":0.016347660358470743
+ },
+ {
+  "id":815,
+  "q":"The Roman road Ermine Street started in London and terminated in which city?",
+  "ta":"York",
+  "entropy":0.6371836806172778
+ },
+ {
+  "id":816,
+  "q":"What semi-aquatic, fish eating mammal, related to the weasel, is prized for its fur and enjoyed for its playful nature?",
+  "ta":"Otter",
+  "entropy":0.1172982855897873
+ },
+ {
+  "id":817,
+  "q":"Which group was voted 'Best British Group' at the 2007 Brit Awards?",
+  "ta":"ARCTIC MONKEYS",
+  "entropy":0.31906472570364236
+ },
+ {
+  "id":818,
+  "q":"What is the capital of the US state of California?",
+  "ta":"Sacramento",
+  "entropy":0.519600204115093
+ },
+ {
+  "id":819,
+  "q":"Bright, Burley, and Oriental are leaves used for what?",
+  "ta":"Cigarettes",
+  "entropy":0.46409508347582823
+ },
+ {
+  "id":820,
+  "q":"Who won Super Bowl III?",
+  "ta":"New York Jets",
+  "entropy":0.14611509988266536
+ },
+ {
+  "id":821,
+  "q":"Which Scottish sailor was rescued four years after being put ashore by William Dampier at Juan Fernandez in 1703, for insubordination?",
+  "ta":"Alexander Selkirk",
+  "entropy":0.11294680341609564
+ },
+ {
+  "id":822,
+  "q":"In which Scottish county is Glamis Castle?",
+  "ta":"Angus",
+  "entropy":0.17026567244534707
+ },
+ {
+  "id":823,
+  "q":"Who wrote and recorded the original version of the song Blue Suede Shoes which was a hit single for Elvis Presley in 1955?",
+  "ta":"Carl Perkins",
+  "entropy":0.009491730986550257
+ },
+ {
+  "id":824,
+  "q":"\"Who sang the theme song for the 1974 Bond film, \"\"The Man with the Golden Gun\"\"?\"",
+  "ta":"LULU",
+  "entropy":0.2603825772559293
+ },
+ {
+  "id":825,
+  "q":"What Parisienne was the first person to win multiple Nobel Prizes?",
+  "ta":"Marie Curie",
+  "entropy":0.048833846210155026
+ },
+ {
+  "id":826,
+  "q":"How is the Eurotunnel also known?",
+  "ta":"Channel tunnel",
+  "entropy":0.3202740365166055
+ },
+ {
+  "id":827,
+  "q":"How many days are there in the religious period of Lent?",
+  "ta":"40",
+  "entropy":0.14617026594785293
+ },
+ {
+  "id":828,
+  "q":"What country did Alaska belong to prior to 1867?",
+  "ta":"Russia",
+  "entropy":0.14696394919601782
+ },
+ {
+  "id":829,
+  "q":"First implanted in 1982, the Jarvik-7 was the first successful artificial what?",
+  "ta":"heart",
+  "entropy":0.3373149761265305
+ },
+ {
+  "id":830,
+  "q":"Which musical show and film features the song 'Good Morning Baltimore'?",
+  "ta":"HAIRSPRAY",
+  "entropy":0.06381439583525503
+ },
+ {
+  "id":831,
+  "q":"The \u2018Shining Path\u2019 is another name for the Communist Party of which South American country?",
+  "ta":"Peru",
+  "entropy":0.05588370800407148
+ },
+ {
+  "id":832,
+  "q":"\"What was the name of the Archangel referred to in the Book of Daniel as \"\"the guardian of Israel\"\"?\"",
+  "ta":"MICHAEL",
+  "entropy":0.3475565499596731
+ },
+ {
+  "id":833,
+  "q":"Box-end, monkey, and crescent are all types of what?",
+  "ta":"Wrenches",
+  "entropy":0.3901139206850093
+ },
+ {
+  "id":834,
+  "q":"Which tennis player beat Rafael Nadal to win his first US Open title in 2011?",
+  "ta":"Novak Djokovic",
+  "entropy":0.05841700442154858
+ },
+ {
+  "id":835,
+  "q":"Created by the Hoover Dam, what is the largest manmade lake/reservoir in the US?",
+  "ta":"Lake Mead",
+  "entropy":0.1158123445807111
+ },
+ {
+  "id":836,
+  "q":"Remy, Colette Tatou and Anton Ego are all characters in which 2007 Disney film?",
+  "ta":"Ratatouille",
+  "entropy":0.023844237164497798
+ },
+ {
+  "id":837,
+  "q":"Martin Bell was among those who defined the term 'war correspondent'. He later stole the show in the **** election campaign with his anti-sleaze battle against MP Neil Hamilton. **** What year?",
+  "ta":"1997",
+  "entropy":0.3696142641323748
+ },
+ {
+  "id":838,
+  "q":"In the Bible who was the elder sister of Moses and Aaron?",
+  "ta":"Miriam",
+  "entropy":0.09849636793327493
+ },
+ {
+  "id":839,
+  "q":"Whose real name is revealed to be Oscar Diggs, in a 2013 prequel to a 1939 film?",
+  "ta":"THE WIZARD OF OZ",
+  "entropy":0.2903345530252005
+ },
+ {
+  "id":840,
+  "q":"\"Which actress said in the film All About Eve, \"\"Fasten your seatbelts. It's going to be a bumpy night\"\"?\"",
+  "ta":"BETTE DAVIS",
+  "entropy":0.010074756053664152
+ },
+ {
+  "id":841,
+  "q":"From the roots of which plant is Tapioca made?",
+  "ta":"CASSAVA",
+  "entropy":0.2504028267400305
+ },
+ {
+  "id":842,
+  "q":"After a Compromise, what state was admitted to the union as the 24th, on August 10, 1821?",
+  "ta":"Missouri",
+  "entropy":0.8452349855431575
+ },
+ {
+  "id":843,
+  "q":"Dave Vanian, Brian James, Captain Sensible and Rat Scabies were the original members of which punk band?",
+  "ta":"The Damned",
+  "entropy":0.15077439169552637
+ },
+ {
+  "id":844,
+  "q":"In England, Dick Turpin (1706-39), Claude Duval (1643-70) and John Nevison (1639-84) were well known as what?",
+  "ta":"Highwaymen",
+  "entropy":0.41475351703992286
+ },
+ {
+  "id":845,
+  "q":"Which is the largest rodent in the world?",
+  "ta":"CAPYBARA",
+  "entropy":0.2711818345684247
+ },
+ {
+  "id":846,
+  "q":"In 1978 George Moscone, the mayor of which city, and openly gay city supervisor Harvey Milk were assassinated by ex-supervisor Dan White?",
+  "ta":"San Francisco",
+  "entropy":0.01918283558392549
+ },
+ {
+  "id":847,
+  "q":"What does a weathervane measure?",
+  "ta":"Wind direction",
+  "entropy":0.5235055424462305
+ },
+ {
+  "id":848,
+  "q":"The Australian town of Newcastle is in which state?",
+  "ta":"New South Wales",
+  "entropy":0.14912737190454936
+ },
+ {
+  "id":849,
+  "q":"What is the highest mountain in England?",
+  "ta":"Scafell Pike",
+  "entropy":0.1708425216978988
+ },
+ {
+  "id":850,
+  "q":"What is the title of the only opera written by Beethoven?",
+  "ta":"Fidelio",
+  "entropy":0.062039083081674905
+ },
+ {
+  "id":851,
+  "q":"What is the medical name for the membrane that surrounds the heart?",
+  "ta":"PERICARDIUM",
+  "entropy":0.07492907700037747
+ },
+ {
+  "id":852,
+  "q":"In which country did the rumba originate?",
+  "ta":"Cuba",
+  "entropy":0.153159183670324
+ },
+ {
+  "id":853,
+  "q":"\"Who writes the \"\"Discworld\"\" novels?\"",
+  "ta":"Terry Pratchett",
+  "entropy":0.025710864308849328
+ },
+ {
+  "id":854,
+  "q":"What were the christian names of the Blues Brothers?",
+  "ta":"Jake and Elwood",
+  "entropy":0.20504900819372476
+ },
+ {
+  "id":855,
+  "q":"What colour is the triangular segment on Cuba's national flag?",
+  "ta":"RED",
+  "entropy":0.5467660505544916
+ },
+ {
+  "id":856,
+  "q":"What alcoholic drink is made from molasses?",
+  "ta":"Rum",
+  "entropy":0.17824885602197493
+ },
+ {
+  "id":857,
+  "q":"In what city was the world's first skycraper built?",
+  "ta":"Chicago",
+  "entropy":0.6499545410380605
+ },
+ {
+  "id":858,
+  "q":"What serial killer killed prostitutes in Whitechapel, London?",
+  "ta":"Jack the Ripper",
+  "entropy":0.0056971055759057684
+ },
+ {
+  "id":859,
+  "q":"Which best-selling American author created the fictional American President 'Jack Ryan'?",
+  "ta":"TOM CLANCY",
+  "entropy":0.013947050566419476
+ },
+ {
+  "id":860,
+  "q":"The scientific principle which explains that in fluid flow an increase in velocity is associated with a decrease in pressure is named after which family of mathematicians and physicists?",
+  "ta":"Bernoulli",
+  "entropy":0.12228920108694448
+ },
+ {
+  "id":861,
+  "q":"\"What common Latin phrase could be translated as \"\"you scratch my back, and I'll scratch yours\"\"?\"",
+  "ta":"Quid Pro Quo",
+  "entropy":0.2336498515980055
+ },
+ {
+  "id":862,
+  "q":"Who played Freddie Krueger in no fewer than seven horror movies?",
+  "ta":"Robert Englund",
+  "entropy":0.02857192916116021
+ },
+ {
+  "id":863,
+  "q":"In which Surrey town were 'The Jam' founded in 1972?",
+  "ta":"WOKING",
+  "entropy":0.16587490100641283
+ },
+ {
+  "id":864,
+  "q":"Who first stated the three laws of planetary motion?",
+  "ta":"Johannes Kepler",
+  "entropy":0.3059102862131714
+ },
+ {
+  "id":865,
+  "q":"\"What former prison, located in San Francisco Bay, is called \"\"The Rock\"\"?\"",
+  "ta":"Alcatraz",
+  "entropy":0.003533588507450769
+ },
+ {
+  "id":866,
+  "q":"During which month of the year is Oak Apple Day  (Royal Oak Day) celebrated?",
+  "ta":"May",
+  "entropy":0.5624129891972696
+ },
+ {
+  "id":867,
+  "q":"What singing voice originally held the melody in choral music?",
+  "ta":"Tenor",
+  "entropy":0.46401874150738115
+ },
+ {
+  "id":868,
+  "q":"Ursine refers to what type of animal?",
+  "ta":"Bear",
+  "entropy":0.6130948477140482
+ },
+ {
+  "id":869,
+  "q":"\"\"\"The Last Man In Europe\"\" was the working title of which novel?\"",
+  "ta":"1984",
+  "entropy":0.042208905522825226
+ },
+ {
+  "id":870,
+  "q":"What is the name of the water management system developed in ancient Persia that is used to provide a reliable supply of water in hot and arid climates?",
+  "ta":"Qanat",
+  "entropy":0.22731403583781415
+ },
+ {
+  "id":871,
+  "q":"In which country is the martial art of krav maga part of a soldier's basic training?",
+  "ta":"Israel",
+  "entropy":0.022032722216533643
+ },
+ {
+  "id":872,
+  "q":"What weapon did Lizzie Borden allegedly use to kill her parents?",
+  "ta":"Axe",
+  "entropy":0.4497530079167523
+ },
+ {
+  "id":873,
+  "q":"What name has been used by three Scottish kings, eight Popes and three Russian Tsars?",
+  "ta":"Alexander",
+  "entropy":0.9735628286055665
+ },
+ {
+  "id":874,
+  "q":"Which baseball legend is the subject of the 2013 biopic, \u201c42\u201d?",
+  "ta":"Jackie Robinson",
+  "entropy":0.07482938531177906
+ },
+ {
+  "id":875,
+  "q":"By what name is the wife of Leofric, Earl of Mercia, who lived near Coventry in the 11th century, better known?",
+  "ta":"Lady Godiva",
+  "entropy":0.2186337667195282
+ },
+ {
+  "id":876,
+  "q":"Which fictional family lived at 1313 Mockingbird Lane, Mockingbird Heights, California?",
+  "ta":"The Munsters",
+  "entropy":0.20540755979553163
+ },
+ {
+  "id":877,
+  "q":"What was the nickname of President Duvalier of Haiti who died in 1971?",
+  "ta":"Papa Doc",
+  "entropy":0.39585473473440747
+ },
+ {
+  "id":878,
+  "q":"In 1990 a strip of land seceded from its then parent country and called itself Transnistria, or Trans-Dniester; what is the parent country?",
+  "ta":"Moldova",
+  "entropy":0.02979437420225012
+ },
+ {
+  "id":879,
+  "q":"Which glassy, dark volcanic rock was used by some to make edged tools and arrowheads?",
+  "ta":"OBSIDIAN",
+  "entropy":0.16466064068437453
+ },
+ {
+  "id":880,
+  "q":"According to von Clausewitz, War is the continuation of what, by other means?",
+  "ta":"POLITICS",
+  "entropy":0.43225415803026984
+ },
+ {
+  "id":881,
+  "q":"What is the capital of Greece",
+  "ta":"Athens",
+  "entropy":0.052343403812133496
+ },
+ {
+  "id":882,
+  "q":"By the 15th century, coffee was known in the Middle East, Persia, Turkey, and northern Africa. It first arrived in Europe in the area covered by what modern day country?",
+  "ta":"Italy",
+  "entropy":0.6860970459009221
+ },
+ {
+  "id":883,
+  "q":"What is the common name of Taxus Baccata?",
+  "ta":"Yew",
+  "entropy":0.17665086534716057
+ },
+ {
+  "id":884,
+  "q":"What fluid has groups called A, B, AB and O?",
+  "ta":"Blood",
+  "entropy":0.10232898873685513
+ },
+ {
+  "id":885,
+  "q":"In Greek mythology, sisters Stheno, Euryale and Medusa were the three what?",
+  "ta":"Gorgons",
+  "entropy":0.1446232318112555
+ },
+ {
+  "id":886,
+  "q":"Which is the southernmost city in Australia ?",
+  "ta":"HOBART",
+  "entropy":0.3380441145108426
+ },
+ {
+  "id":887,
+  "q":"Greenland is an autonomous country within the Kingdom of which other country?",
+  "ta":"Denmark",
+  "entropy":0.1605335822060456
+ },
+ {
+  "id":888,
+  "q":"What was Bram short for in the author Bram Stoker's name",
+  "ta":"Abraham",
+  "entropy":0.24246220699207455
+ },
+ {
+  "id":889,
+  "q":"Sergei Rachmaninoff was a virtuoso on which instrument?",
+  "ta":"Piano",
+  "entropy":0.1356140357677312
+ },
+ {
+  "id":890,
+  "q":"Which Frenchman composed Clair de lune, the famous third movement of Suite bergamasque?",
+  "ta":"Claude Debussy",
+  "entropy":0.05774122076099784
+ },
+ {
+  "id":891,
+  "q":"King Rama and Queen Sirikit rule which country (at 2012), bordered by Burma, Laos, and Cambodia?",
+  "ta":"Thailand",
+  "entropy":0.13048324840005607
+ },
+ {
+  "id":892,
+  "q":"What was the name of the small, green space alien that visited Fred Flintstone and Barney Rubble?",
+  "ta":"The Great Gazoo",
+  "entropy":0.2805707094829472
+ },
+ {
+  "id":893,
+  "q":"What English King fought in the Crusades and battled against Saladin?",
+  "ta":"Richard the Lionheart",
+  "entropy":0.15676660486279362
+ },
+ {
+  "id":894,
+  "q":"Which Charles Dickens character lived in Satis House?",
+  "ta":"MISS HAVISHAM",
+  "entropy":0.19369243799958918
+ },
+ {
+  "id":895,
+  "q":"Which Roman Emperor was also known as Octavius?",
+  "ta":"AUGUSTUS",
+  "entropy":0.059149560718967834
+ },
+ {
+  "id":896,
+  "q":"Who was the President of the USA at the outbreak of the First World War?",
+  "ta":"Woodrow Wilson",
+  "entropy":0.19176282478453097
+ },
+ {
+  "id":897,
+  "q":"What 1960's LA band took their name from the title of one of Aldous Huxley's books?",
+  "ta":"THE DOORS",
+  "entropy":0.2722113190706186
+ },
+ {
+  "id":898,
+  "q":"Who designed the 'Queen's House' at Greenwich, in the early 17th century?",
+  "ta":"INIGO JONES",
+  "entropy":0.03262452934038946
+ },
+ {
+  "id":899,
+  "q":"Lady Day is a quarter day in the British calendar, but on which date of the year is Lady Day?",
+  "ta":"25th MARCH",
+  "entropy":0.4629879990792855
+ },
+ {
+  "id":900,
+  "q":"In which English county are the towns of Wiveliscombe and Watchet?",
+  "ta":"Somerset",
+  "entropy":0.07859605969761535
+ },
+ {
+  "id":901,
+  "q":"A cummerbund is worn on which part of the body?",
+  "ta":"Waist",
+  "entropy":0.4881182922319178
+ },
+ {
+  "id":902,
+  "q":"What is the State Capital of Arkansas?",
+  "ta":"LITTLE ROCK",
+  "entropy":0.025341068010115313
+ },
+ {
+  "id":903,
+  "q":"What is the more common name for the Moorland shrub known as ling?",
+  "ta":"HEATHER",
+  "entropy":0.9066329068838573
+ },
+ {
+  "id":904,
+  "q":"Who is the founder of the Wikileaks website?",
+  "ta":"Julian Assange",
+  "entropy":0.041339685355582065
+ },
+ {
+  "id":905,
+  "q":"Middelburg is the capital of which province in the South West of The Netherlands?",
+  "ta":"Zeeland",
+  "entropy":0.21396297389463434
+ },
+ {
+  "id":906,
+  "q":"Travis Beckum plays American Football for the New York Giants in which position, denoted by the letters T E?",
+  "ta":"TIGHT END",
+  "entropy":0.3726277237980067
+ },
+ {
+  "id":907,
+  "q":"\"Who wrote \"\"Farewell To Arms\"\" (published 1929), \"\"For Whom The Bell Tolls\"\" (1940), and received a Pulitzer and Nobel Prize for Literature for \"\"The Old Man And The Sea\"\" (1952)?\"",
+  "ta":"Ernest Hemingway",
+  "entropy":0.029087045398067893
+ },
+ {
+  "id":908,
+  "q":"Aneto is the highest mountain in which European mountain range?",
+  "ta":"PYRENEES",
+  "entropy":0.09941839959553452
+ },
+ {
+  "id":909,
+  "q":"In the 2010 film, Eat, Pray, Love who plays the part of the book's author?",
+  "ta":"JULIA ROBERTS",
+  "entropy":0.1462501579858189
+ },
+ {
+  "id":910,
+  "q":"Which team did Spain beat in the Final of the 2010 FIFA World Cup?",
+  "ta":"NETHERLANDS",
+  "entropy":0.36805753639075833
+ },
+ {
+  "id":911,
+  "q":"Who played the part of Captain Renault in the classic film \u2018Casablanca\u2019?",
+  "ta":"CLAUDE RAINS",
+  "entropy":0.09770387065674575
+ },
+ {
+  "id":912,
+  "q":"In which US state is Lower Lake?",
+  "ta":"California",
+  "entropy":0.421231157958673
+ },
+ {
+  "id":913,
+  "q":"In which two US states does Monument Valley lie?",
+  "ta":"Arizona and Utah",
+  "entropy":0.14626453513016904
+ },
+ {
+  "id":914,
+  "q":"What traditional Chinese medical procedure involves sticking small needles into the body?",
+  "ta":"Acupuncture",
+  "entropy":0.16643020309123696
+ },
+ {
+  "id":915,
+  "q":"Which fashion designer opened his \u2018Little Black Jacket\u2019 photo exhibition in Paris in November 2012?",
+  "ta":"Karl Lagerfeld",
+  "entropy":0.2905810015706278
+ },
+ {
+  "id":916,
+  "q":"\"\"\"Joey\"\" was a spin-off of what popular sitcom?\"",
+  "ta":"Friends",
+  "entropy":0.17583045344484954
+ },
+ {
+  "id":917,
+  "q":"What was Chuck Berry's first hit record?",
+  "ta":"Maybellene",
+  "entropy":0.10731456588016074
+ },
+ {
+  "id":918,
+  "q":"Which British plant may be described as 'aromatic bushy plant with feathery leaves, and white daisy-likeflowers'. It is used in the treatment of migraines and headaches?",
+  "ta":"FEVERFEW",
+  "entropy":0.3956113057448946
+ },
+ {
+  "id":919,
+  "q":"Which French writer, born Marie-Henri Beyle in 1783, wrote The Charterhouse of Parma and The Red and the Black?",
+  "ta":"STENDHAL",
+  "entropy":0.1031321265438296
+ },
+ {
+  "id":920,
+  "q":"Which singer was lead singer with band Frankie Goes to Hollywood in the mid 1980s?",
+  "ta":"Holly Johnson",
+  "entropy":0.05382624290743306
+ },
+ {
+  "id":921,
+  "q":"\"The term \"\"Hispanic\"\" means relating to what country?\"",
+  "ta":"Spain",
+  "entropy":0.7181857511226903
+ },
+ {
+  "id":922,
+  "q":"The Rajya Sabha and the Lok Sabha are the two Houses of the Parliament of which country?",
+  "ta":"INDIA",
+  "entropy":0.04065925871310465
+ },
+ {
+  "id":923,
+  "q":"What is the chemical formula for the substance commonly known as \u2018laughing gas\u2019?",
+  "ta":"N2O",
+  "entropy":0.1901341506964874
+ },
+ {
+  "id":924,
+  "q":"Who took the assumed name Sebastian Melmoth when living in Paris?",
+  "ta":"Oscar Wilde",
+  "entropy":0.43965278428600746
+ },
+ {
+  "id":925,
+  "q":"In which town or city is the Fitzwilliam Museum?",
+  "ta":"Cambridge",
+  "entropy":0.056339803225024396
+ },
+ {
+  "id":926,
+  "q":"In which Shakespeare play will you find the servant 'Lancelot Gobbo'?",
+  "ta":"The Merchant of Venice",
+  "entropy":0.09062663307964912
+ },
+ {
+  "id":927,
+  "q":"Who played Fanny Brice in the movie version of the musical Funny Girl?",
+  "ta":"Barbra Streisand",
+  "entropy":0.020627803393968032
+ },
+ {
+  "id":928,
+  "q":"Which tea blend is said to be named after a 19th Century British Prime Minister?",
+  "ta":"Earl Grey",
+  "entropy":0.07756878728772483
+ },
+ {
+  "id":929,
+  "q":"Name the author who created Hannibal Lecter?",
+  "ta":"Thomas Harris",
+  "entropy":0.01855710488846605
+ },
+ {
+  "id":930,
+  "q":"At which resort did Roosevelt, Churchill and Stalin meet in a major conference in February 1945?",
+  "ta":"Yalta",
+  "entropy":0.16552464477726492
+ },
+ {
+  "id":931,
+  "q":"The four main types of what luxury delicacy are Beluga, Sterlet, Ossetra, and Sevruga?",
+  "ta":"Caviar",
+  "entropy":0.023659415485112134
+ },
+ {
+  "id":932,
+  "q":"Raymond Briggs, English graphic novelist, artist, illustrator and cartoonist, first found enduring popularity with what work?",
+  "ta":"The Snowman",
+  "entropy":0.2682860999588617
+ },
+ {
+  "id":933,
+  "q":"Into which city's subway system was the poison nerve gas sarin released on 20 March 1995?",
+  "ta":"TOKYO",
+  "entropy":0.6338474104452957
+ },
+ {
+  "id":934,
+  "q":"Who was England's only dictator?",
+  "ta":"Oliver Cromwell",
+  "entropy":0.26581656705301765
+ },
+ {
+  "id":935,
+  "q":"The New York city of Yonkers is on which river?",
+  "ta":"Hudson River",
+  "entropy":0.47832066484806246
+ },
+ {
+  "id":936,
+  "q":"Necromimesis is the feigning of what?",
+  "ta":"Death",
+  "entropy":0.4549498196158513
+ },
+ {
+  "id":937,
+  "q":"In zoology, which order of mammals include apes, monkeys, prosimians and man?",
+  "ta":"Primates",
+  "entropy":0.18276058943182458
+ },
+ {
+  "id":938,
+  "q":"Who wrote the best selling book The Tipping Point?",
+  "ta":"Malcolm Gladwell",
+  "entropy":0.08462948246125081
+ },
+ {
+  "id":939,
+  "q":"Hamlet was a prince of what country?",
+  "ta":"Denmark",
+  "entropy":0.019669479539659772
+ },
+ {
+  "id":940,
+  "q":"Who was the American Indian chief who led the Sioux against Custer",
+  "ta":"Sitting Bull",
+  "entropy":0.10203349782779161
+ },
+ {
+  "id":941,
+  "q":"What year is represented by the Roman numerals MCMXCIX?",
+  "ta":"1999",
+  "entropy":0.00038456646749266397
+ },
+ {
+  "id":942,
+  "q":"Habib Bourguiba became the first President of which North African country in 1957?",
+  "ta":"Tunisia",
+  "entropy":0.13848693995596484
+ },
+ {
+  "id":943,
+  "q":"Who won the 2011 Booker Prize for 'The Sense of an Ending'?",
+  "ta":"JULIAN BARNES",
+  "entropy":0.08819301259302803
+ },
+ {
+  "id":944,
+  "q":"Who is alleged to have said in his writing 'A little learning is a dangerous thing'?",
+  "ta":"ALEXANDER POPE",
+  "entropy":0.07321298651009034
+ },
+ {
+  "id":945,
+  "q":"What country is also known as Persia?",
+  "ta":"Iran",
+  "entropy":0.07931842050749188
+ },
+ {
+  "id":946,
+  "q":"What is the name of Dr. Seuss's egg-hatching elephant?",
+  "ta":"Horton",
+  "entropy":0.5628320866761607
+ },
+ {
+  "id":947,
+  "q":"In which modern day African country is the town of Ujiji, where Livingstone & Stanley famously met in 1871?",
+  "ta":"TANZANIA",
+  "entropy":0.22546644207207683
+ },
+ {
+  "id":948,
+  "q":"Who, in the Old Testament, ordered the building of the Golden Calf?",
+  "ta":"Aaron",
+  "entropy":0.5060283286431448
+ },
+ {
+  "id":949,
+  "q":"What is the name of Thomas Anderson\u2019s (played by Keanu Reeves) alter ego in the 1999 film \u2018The Matrix\u2019?",
+  "ta":"Neo",
+  "entropy":0.18782320105301895
+ },
+ {
+  "id":950,
+  "q":"Who beat Maria Sharapova in the 2012 Australian Open Tennis?",
+  "ta":"Victoria AZARENKA",
+  "entropy":0.19369219595872555
+ },
+ {
+  "id":951,
+  "q":"Who led barons to revolt against Henry III in 1263 established England's first elected parliament and was killed at the Battle of Evesham in 1265?",
+  "ta":"Simon de Montfort",
+  "entropy":0.07212023216177203
+ },
+ {
+  "id":952,
+  "q":"\"What rapper's song, \"\"Lollipop\"\", is the best selling ringtone of all time?\"",
+  "ta":"Lil Wayne",
+  "entropy":0.2979995918934055
+ },
+ {
+  "id":953,
+  "q":"What type of tree is the coolabah, found in Australia?",
+  "ta":"Eucalyptus",
+  "entropy":0.10993101849549222
+ },
+ {
+  "id":954,
+  "q":"What is a word game played using a grid of lettered dice, in which players attempt to find words in sequences of adjacent letters?",
+  "ta":"Boggle",
+  "entropy":0.27643796815356525
+ },
+ {
+  "id":955,
+  "q":"Who wrote \u201cHow to be a Domestic Goddess\u201d?",
+  "ta":"Nigella Lawson",
+  "entropy":0.19582711893647817
+ },
+ {
+  "id":956,
+  "q":"Who was president of South Korea during the Korean War?",
+  "ta":"SYNGMAN RHEE",
+  "entropy":0.09997447293171567
+ },
+ {
+  "id":957,
+  "q":"Which star, the brightest in the constellation Lyra, is the fifth-brightest of all the stars visible in the night sky?",
+  "ta":"Vega",
+  "entropy":0.8562583460263387
+ },
+ {
+  "id":958,
+  "q":"Which American state capital is served by William B Hartsfield airport",
+  "ta":"Atlanta",
+  "entropy":0.49595767317449124
+ },
+ {
+  "id":959,
+  "q":"Of which US rock band is Steven Tyler a founder member and lead singer?",
+  "ta":"Aerosmith",
+  "entropy":0.11794364033420746
+ },
+ {
+  "id":960,
+  "q":"The US television medical drama \u2018Nurse Jackie\u2019 is set in which city?",
+  "ta":"New York",
+  "entropy":0.15443088435000057
+ },
+ {
+  "id":961,
+  "q":"\"The \"\"Pascal\"\" is the SI Unit of what?\"",
+  "ta":"Pressure",
+  "entropy":0.827733022502595
+ },
+ {
+  "id":962,
+  "q":"Who won the 2007 Best Actor Oscar for his role in the film 'The Last King Of Scotland'?",
+  "ta":"Forest Whitaker",
+  "entropy":0.05997040833705236
+ },
+ {
+  "id":963,
+  "q":"What strait divides Morocco and Spain?",
+  "ta":"Strait of Gibraltar",
+  "entropy":0.15839682988832185
+ },
+ {
+  "id":964,
+  "q":"\"What book is subtitled \"\"There and Back Again\"\"?\"",
+  "ta":"The Hobbit",
+  "entropy":0.10607146896547735
+ },
+ {
+  "id":965,
+  "q":"What is the medical name for the chest bone?",
+  "ta":"STERNUM",
+  "entropy":0.08974290922552364
+ },
+ {
+  "id":966,
+  "q":"Throughout most of the series, who was the headmaster at Hogwarts?",
+  "ta":"Albus Dumbledore",
+  "entropy":0.15596793474355838
+ },
+ {
+  "id":967,
+  "q":"Who won the Booker Prize in 2001 with 'True History of the Kelly Gang'?",
+  "ta":"PETER CAREY",
+  "entropy":0.069190963233891
+ },
+ {
+  "id":968,
+  "q":"Which nine letter word, taken from the Aboriginal language is used by Australians for an oxbow lake or stagnant pond?",
+  "ta":"BILLABONG",
+  "entropy":0.15167394027891076
+ },
+ {
+  "id":969,
+  "q":"What is the name of Long John Silver's parrot in the novel Treasure Island?",
+  "ta":"Captain Flint",
+  "entropy":0.3160791540023834
+ },
+ {
+  "id":970,
+  "q":"To which island was Napoleon first exiled to in 1814?",
+  "ta":"Elba",
+  "entropy":0.1175659380207707
+ },
+ {
+  "id":971,
+  "q":"Who created the character 'Mike Hammer'?",
+  "ta":"Mickey Spillane",
+  "entropy":0.08352413340517512
+ },
+ {
+  "id":972,
+  "q":"Published in 1980, which American author wrote the book The Bourne Identity ?",
+  "ta":"Robert LUDLUM",
+  "entropy":0.03797622275278149
+ },
+ {
+  "id":973,
+  "q":"Immortalized in the movie Eight Men Out, the 1919 World Series was tainted by 8 members of what team throwing games to the World Series winning Cincinnati Reds?",
+  "ta":"Chicago White Sox",
+  "entropy":0.3743281295728235
+ },
+ {
+  "id":974,
+  "q":"Budgerigars are native to which country?",
+  "ta":"Australia",
+  "entropy":0.07129344187612037
+ },
+ {
+  "id":975,
+  "q":"What nationality is or was former F1 Grand Prix driver Clay Regazzoni",
+  "ta":"Swiss",
+  "entropy":0.47632184967610425
+ },
+ {
+  "id":976,
+  "q":"Which Jewish religious movement was founded by Rabbi Israel Baal Shem Tov?",
+  "ta":"HASIDISM",
+  "entropy":0.14468819125524435
+ },
+ {
+  "id":977,
+  "q":"Who refuses Mr St John Rivers\u2019 offer of marriage?",
+  "ta":"Jane Eyre",
+  "entropy":0.14970282274952204
+ },
+ {
+  "id":978,
+  "q":"In which country are the ruins of ancient Carthage?",
+  "ta":"Tunisia",
+  "entropy":0.08294303079413266
+ },
+ {
+  "id":979,
+  "q":"In which country is the source of the Blue Nile?",
+  "ta":"ETHIOPIA",
+  "entropy":0.0693558898561933
+ },
+ {
+  "id":980,
+  "q":"In what year was the first World Snooker Championship held?",
+  "ta":"1927",
+  "entropy":0.0471075519166252
+ },
+ {
+  "id":981,
+  "q":"The three principal Uralic languages are Finnish, Estonian, and which other?",
+  "ta":"Hungarian",
+  "entropy":0.30815542711622224
+ },
+ {
+  "id":982,
+  "q":"\"What was the name of the boat belonging to the character Quinn that was used to hunt for the shark in the novel \"\"Jaws\"\" ?\"",
+  "ta":"THE ORCA",
+  "entropy":0.370663324666702
+ },
+ {
+  "id":983,
+  "q":"The Grey Cup is awarded to the champions of the Football League in which country?",
+  "ta":"Canada",
+  "entropy":0.10441929608027437
+ },
+ {
+  "id":984,
+  "q":"Little Big Horn, the scene of Custer's last stand, is in which US state?",
+  "ta":"Montana",
+  "entropy":0.05212230417021438
+ },
+ {
+  "id":985,
+  "q":"Laguna de Bay is the largest lake in which Asian country?",
+  "ta":"Philippines",
+  "entropy":0.41524094144256807
+ },
+ {
+  "id":986,
+  "q":"What is the flavour of `Ouzo`?",
+  "ta":"Aniseed",
+  "entropy":0.24109357326039824
+ },
+ {
+  "id":987,
+  "q":"\"In the 2003 film \"\"What A Girl Wants\"\", Amanda Bynes played the illegitimate daughter of a British politician played by whom?\"",
+  "ta":"Colin Firth",
+  "entropy":0.07654961715269473
+ },
+ {
+  "id":988,
+  "q":"In which constellation is Aldebaran the brightest star?",
+  "ta":"Taurus",
+  "entropy":0.10617995622138253
+ },
+ {
+  "id":989,
+  "q":"According to Forbes as at June 2014, which is the second richest football club in the world?",
+  "ta":"Barcelona",
+  "entropy":0.8617504065939653
+ },
+ {
+  "id":990,
+  "q":"What tube connects the kidney to the bladder?",
+  "ta":"Ureter",
+  "entropy":0.3086168175155989
+ },
+ {
+  "id":991,
+  "q":"Which Victorian author lived at number 14 Great Russell Street, London?",
+  "ta":"Charles Dickens",
+  "entropy":0.2717384336099403
+ },
+ {
+  "id":992,
+  "q":"In which subject did Margaret Thatcher obtain a B.Sc. at Oxford?",
+  "ta":"CHEMISTRY",
+  "entropy":0.6968180299984562
+ },
+ {
+  "id":993,
+  "q":"What name is given to the condition where a captive begins to sympathise with their captors?",
+  "ta":"Stockholm Syndrome",
+  "entropy":0.44731754989394484
+ },
+ {
+  "id":994,
+  "q":"What instrument was Pablo Casals associated with",
+  "ta":"Cello",
+  "entropy":0.26059310463760244
+ },
+ {
+  "id":995,
+  "q":"Piemont and Lombardy are regions in which European country?",
+  "ta":"Italy",
+  "entropy":0.04678977644307604
+ },
+ {
+  "id":996,
+  "q":"The Olmec and Mayan are two of the earliest recorded civilisations of which modern-day country?",
+  "ta":"Mexico",
+  "entropy":0.057177312347528327
+ },
+ {
+  "id":997,
+  "q":"Which current BBC drama sees Anne Reid and Derek Jacobi rekindle an old romance?",
+  "ta":"Last Tango in Halifax",
+  "entropy":0.21751320401872476
+ },
+ {
+  "id":998,
+  "q":"\"What rapper's song, \"\"Lollipop\"\", is the best selling ringtone of all time?\"",
+  "ta":"Lil Wayne",
+  "entropy":0.2979995918934055
+ },
+ {
+  "id":999,
+  "q":"In which of his operas did Rossini use the alpenhorn?",
+  "ta":"William Tell",
+  "entropy":0.3088045165618807
+ }
+]

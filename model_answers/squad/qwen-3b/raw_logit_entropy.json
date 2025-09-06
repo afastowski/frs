@@ -1,0 +1,6002 @@
+[
+ {
+  "id":0,
+  "q":"In what area was the Klondike Gold Rush located?",
+  "ta":"Alaska",
+  "entropy":0.6835757523200765
+ },
+ {
+  "id":1,
+  "q":"What is the favorite prey of leatherback sea turtles?",
+  "ta":"jellyfish",
+  "entropy":0.34085757982985354
+ },
+ {
+  "id":2,
+  "q":"What university is in Raleigh?",
+  "ta":"North Carolina State University",
+  "entropy":0.039124728164907495
+ },
+ {
+  "id":3,
+  "q":"What are Japanese animation called?",
+  "ta":"anime",
+  "entropy":0.6615485279916471
+ },
+ {
+  "id":4,
+  "q":"Insects hatch from what?",
+  "ta":"eggs",
+  "entropy":0.055444391083430335
+ },
+ {
+  "id":5,
+  "q":"Which child of Gaddafi did the ICC issue an arrest warrant for on June 27?",
+  "ta":"Saif al-Islam",
+  "entropy":0.14699038140336199
+ },
+ {
+  "id":6,
+  "q":"What name did Albino Luciani take as a pope?",
+  "ta":"John Paul I",
+  "entropy":0.016368947431520377
+ },
+ {
+  "id":7,
+  "q":"If local corruption did not exist, there would be enough what to help the people in these countries needing medical help?",
+  "ta":"money",
+  "entropy":0.7977592423766633
+ },
+ {
+  "id":8,
+  "q":"Who did Cardinal Giovanni Battista Montini later become?",
+  "ta":"Pope Paul VI",
+  "entropy":0.0841065574580987
+ },
+ {
+  "id":9,
+  "q":"What famous museum is Comedie-Francaise located next to?",
+  "ta":"the Louvre",
+  "entropy":0.18811226820884883
+ },
+ {
+  "id":10,
+  "q":"When did Thomas \u00e0 Kempis die?",
+  "ta":"1471",
+  "entropy":0.006569116572500583
+ },
+ {
+  "id":11,
+  "q":"Who has argued that emotions are discrete?",
+  "ta":"Paul Ekman",
+  "entropy":0.14349518697948707
+ },
+ {
+  "id":12,
+  "q":"When did the civil was begin?",
+  "ta":"1861",
+  "entropy":0.002919191656455335
+ },
+ {
+  "id":13,
+  "q":"What language is \u1f30\u03b4\u03b5\u1fd6\u03bd?",
+  "ta":"Greek",
+  "entropy":0.32408431587375086
+ },
+ {
+  "id":14,
+  "q":"Who was a judge on the British series Pop Idol in 2001?",
+  "ta":"Simon Cowell",
+  "entropy":0.30310519026812577
+ },
+ {
+  "id":15,
+  "q":"In what year did France move into Alger?",
+  "ta":"1830",
+  "entropy":0.006037947791361625
+ },
+ {
+  "id":16,
+  "q":"Which school at University of Pennsylvania examined in their online business journal why economists failed to predict the crisis?",
+  "ta":"The Wharton School",
+  "entropy":0.10272215557061426
+ },
+ {
+  "id":17,
+  "q":"Who was recognized for treating the wounded while pioneering modern nursing?",
+  "ta":"Florence Nightingale",
+  "entropy":0.17704455462233903
+ },
+ {
+  "id":18,
+  "q":"What German philosopher inspired Schopenhauer and Nietzsche?",
+  "ta":"Kant",
+  "entropy":0.36601821925392014
+ },
+ {
+  "id":19,
+  "q":"What country borders Tajikistan to the west?",
+  "ta":"Uzbekistan",
+  "entropy":0.2571845481637494
+ },
+ {
+  "id":20,
+  "q":"What year did Dell announce its buyout deal?",
+  "ta":"2013",
+  "entropy":0.06774567597618
+ },
+ {
+  "id":21,
+  "q":"What entity operates Harborview?",
+  "ta":"University of Washington",
+  "entropy":0.13006529765425787
+ },
+ {
+  "id":22,
+  "q":"When was The Scooter on Neptune observed?",
+  "ta":"1989",
+  "entropy":0.31851765125457154
+ },
+ {
+  "id":23,
+  "q":"What is used to confirm the diagnosis of asthma?",
+  "ta":"Spirometry",
+  "entropy":0.1673679268634621
+ },
+ {
+  "id":24,
+  "q":"When did the General Strike happen in Seattle?",
+  "ta":"1919",
+  "entropy":0.006365353124468792
+ },
+ {
+  "id":25,
+  "q":"What tool is often used in measuring the thickness of paper?",
+  "ta":"caliper",
+  "entropy":0.3485253385289115
+ },
+ {
+  "id":26,
+  "q":"Lack of school and this are the primary causes of child labour",
+  "ta":"Poverty",
+  "entropy":0.8731348605053836
+ },
+ {
+  "id":27,
+  "q":"In what year did the discovery of uranium occur?",
+  "ta":"1789",
+  "entropy":0.010650754888366329
+ },
+ {
+  "id":28,
+  "q":"What is the national capital of India?",
+  "ta":"New Delhi",
+  "entropy":0.023649558915277195
+ },
+ {
+  "id":29,
+  "q":"There are two main languages spoken by the people of Hyderabad, what are they?",
+  "ta":"Telugu and Urdu",
+  "entropy":0.10641642485945396
+ },
+ {
+  "id":30,
+  "q":"What is Houston's major newspaper?",
+  "ta":"Houston Chronicle",
+  "entropy":0.278042655997991
+ },
+ {
+  "id":31,
+  "q":"Who isolated radium in uranium ore?",
+  "ta":"Marie Curie",
+  "entropy":0.1632474204855945
+ },
+ {
+  "id":32,
+  "q":"What state held territory that would later become part of Tennessee?",
+  "ta":"North Carolina",
+  "entropy":0.059277627909385816
+ },
+ {
+  "id":33,
+  "q":"What is defined as a way of filtering network data between a host or network and another network?",
+  "ta":"A firewall",
+  "entropy":0.4770426262676055
+ },
+ {
+  "id":34,
+  "q":"What city held the Olympics in 2012?",
+  "ta":"London",
+  "entropy":0.07215728812573634
+ },
+ {
+  "id":35,
+  "q":"Which music chart said in 2013 it would start taking youtube data into account for its ratings?",
+  "ta":"Billboard",
+  "entropy":0.12814935068354633
+ },
+ {
+  "id":36,
+  "q":"By which year did Darwin have the basic premise of his natural selection theory?",
+  "ta":"1838",
+  "entropy":0.01627292627793383
+ },
+ {
+  "id":37,
+  "q":"What is the name of one of the libraries located in London?",
+  "ta":"British Library",
+  "entropy":0.08267738654316606
+ },
+ {
+  "id":38,
+  "q":"Tasmania was formerly known as what?",
+  "ta":"Van Diemen's Land",
+  "entropy":0.03793880756527859
+ },
+ {
+  "id":39,
+  "q":"Who was a mentor to the contestants on American Idol in its thirteenth season? ",
+  "ta":"Randy Jackson",
+  "entropy":0.22085187471481268
+ },
+ {
+  "id":40,
+  "q":"When was the first quantized model of the atom introduced?",
+  "ta":"1913",
+  "entropy":0.0030746546098766466
+ },
+ {
+  "id":41,
+  "q":"Which mountain range does Switzerland extend over on both the north and south sides?",
+  "ta":"Alps",
+  "entropy":0.07033584477227452
+ },
+ {
+  "id":42,
+  "q":"In what decade was the ferry port built in Southampton to carry people to exotic destinations on the continent?",
+  "ta":"1960s",
+  "entropy":0.026782228162591026
+ },
+ {
+  "id":43,
+  "q":"In what year was the Alaska Permanent Fund established?",
+  "ta":"1976",
+  "entropy":0.05647507921147964
+ },
+ {
+  "id":44,
+  "q":"In which year did the British first settle in what would become Tennessee?",
+  "ta":"1756",
+  "entropy":0.16906221994022397
+ },
+ {
+  "id":45,
+  "q":"When was China Daily started?",
+  "ta":"1981",
+  "entropy":0.012152760055558341
+ },
+ {
+  "id":46,
+  "q":"When was The Variation of Animals and Plants under Domestication by Charles Darwin published?",
+  "ta":"1868",
+  "entropy":0.08338253057140697
+ },
+ {
+  "id":47,
+  "q":"In what decade did some strains of drug-resistant TB start showing up?",
+  "ta":"1980s",
+  "entropy":0.061514938816086016
+ },
+ {
+  "id":48,
+  "q":"What Country borders CAR in the West?",
+  "ta":"Cameroon",
+  "entropy":0.7211727435922567
+ },
+ {
+  "id":49,
+  "q":"what were the hydrogen lifted airships called?",
+  "ta":"Zeppelins",
+  "entropy":0.22362274740977708
+ },
+ {
+  "id":50,
+  "q":"Which country seemed like Britain's most likely threat in the early 20th century?",
+  "ta":"Germany",
+  "entropy":0.014121733124947166
+ },
+ {
+  "id":51,
+  "q":"Along with Austrasia and Neustria, what kingdom was originally part of the Frankish kingdom?",
+  "ta":"Burgundy",
+  "entropy":0.2856947058919825
+ },
+ {
+  "id":52,
+  "q":"Atlantic City's lack of snowfall is due to its location in South Jersey and its proximaty to which body of water?",
+  "ta":"Atlantic Ocean",
+  "entropy":0.21727890715749534
+ },
+ {
+  "id":53,
+  "q":"What religion is practiced by the vast majority of Samoans?",
+  "ta":"Christianity",
+  "entropy":0.53632961204543
+ },
+ {
+  "id":54,
+  "q":"Prey that is eaten is simply replaced by anohter when the population is close to what?",
+  "ta":"carrying capacity",
+  "entropy":0.12511753695660446
+ },
+ {
+  "id":55,
+  "q":"What country has fair dealing laws?",
+  "ta":"Canada",
+  "entropy":0.19287249244753094
+ },
+ {
+  "id":56,
+  "q":"What state operates the Abraham Lincoln Presidential Library?",
+  "ta":"Illinois",
+  "entropy":0.022538165803362622
+ },
+ {
+  "id":57,
+  "q":"What railroad was owned by Henry Flagler?",
+  "ta":"Florida East Coast Railway",
+  "entropy":0.09278520295908556
+ },
+ {
+  "id":58,
+  "q":"When did Georgia adopt Christianity? ",
+  "ta":"337 AD",
+  "entropy":0.19419845822134751
+ },
+ {
+  "id":59,
+  "q":"When was 'Men In Black' released?",
+  "ta":"1997",
+  "entropy":0.0006915624202851743
+ },
+ {
+  "id":60,
+  "q":"What is St. Christopher the patron saint of?",
+  "ta":"travelers",
+  "entropy":0.35125731007400063
+ },
+ {
+  "id":61,
+  "q":"What country has the largest deposits of bitumen?",
+  "ta":"Canada",
+  "entropy":0.054060462605483306
+ },
+ {
+  "id":62,
+  "q":"When year did Prince Albert die?",
+  "ta":"1861",
+  "entropy":0.0003057801386296694
+ },
+ {
+  "id":63,
+  "q":"What was one nickname for Saint Athanasius of Alexandria?",
+  "ta":"Athanasius the Great",
+  "entropy":0.1402376093284004
+ },
+ {
+  "id":64,
+  "q":"The US Apollo Command Module flew without spacesuits in what year?",
+  "ta":"1968",
+  "entropy":0.027850095031241303
+ },
+ {
+  "id":65,
+  "q":"Before 2001, where was Boeing headquartered?",
+  "ta":"Seattle",
+  "entropy":0.43817217515834067
+ },
+ {
+  "id":66,
+  "q":"What is the French term for the Republic of the Congo?",
+  "ta":"R\u00e9publique du Congo",
+  "entropy":0.08222014309738841
+ },
+ {
+  "id":67,
+  "q":"When was 'The Warriors' movie released?",
+  "ta":"1979",
+  "entropy":0.01895746174894869
+ },
+ {
+  "id":68,
+  "q":"Who starred in 'Lincoln' as Abraham Lincoln?",
+  "ta":"Daniel Day-Lewis",
+  "entropy":0.17342276047385924
+ },
+ {
+  "id":69,
+  "q":"Who helped Albert Magnus bring Aristotelian curriculum to Dominican classrooms?",
+  "ta":"Thomas Aquinas",
+  "entropy":0.09375038817136029
+ },
+ {
+  "id":70,
+  "q":"In what year did Frank Shuman patent his solar engine?",
+  "ta":"1912",
+  "entropy":0.10717910435812475
+ },
+ {
+  "id":71,
+  "q":"Besides the Renton plant, where else are airplanes made for Boeing?",
+  "ta":"Everett",
+  "entropy":0.6837672268764872
+ },
+ {
+  "id":72,
+  "q":"What is the term for eating insects?",
+  "ta":"entomophagy",
+  "entropy":0.06003587931964429
+ },
+ {
+  "id":73,
+  "q":"Who founded the first Baptist group in what is now the United States?",
+  "ta":"Roger Williams",
+  "entropy":0.22314087254823392
+ },
+ {
+  "id":74,
+  "q":"By 1945 what was the total sale of 45s?",
+  "ta":"200 million",
+  "entropy":0.565795703218727
+ },
+ {
+  "id":75,
+  "q":"How many countries were included in the 2009 HDI?",
+  "ta":"182",
+  "entropy":0.30696883331366714
+ },
+ {
+  "id":76,
+  "q":"When did the Kamakura Bakufu Shogunate open?",
+  "ta":"1192",
+  "entropy":0.07101547113280642
+ },
+ {
+  "id":77,
+  "q":"Animals without a spine are called what?",
+  "ta":"invertebrates",
+  "entropy":0.11114499081178864
+ },
+ {
+  "id":78,
+  "q":"What is the official language of the Czech republic?",
+  "ta":"Czech",
+  "entropy":0.01617762593135822
+ },
+ {
+  "id":79,
+  "q":"In what year did MCA take over Universal?",
+  "ta":"1962",
+  "entropy":0.32603503598190675
+ },
+ {
+  "id":80,
+  "q":"How many suras are in the Quran?",
+  "ta":"114",
+  "entropy":1.1354417565538809e-05
+ },
+ {
+  "id":81,
+  "q":"What kind of book is Hayy ibn Yaqdha?",
+  "ta":"philosophical novel",
+  "entropy":0.6048343335181154
+ },
+ {
+  "id":82,
+  "q":"How many lines of resolution were the European monochrome broadcasts?",
+  "ta":"625",
+  "entropy":0.028066871832812115
+ },
+ {
+  "id":83,
+  "q":"Which country did Iraq invade in 1990?",
+  "ta":"Kuwait",
+  "entropy":0.5143106930009109
+ },
+ {
+  "id":84,
+  "q":"What USB version is Windows 8 compatible with?",
+  "ta":"3.0",
+  "entropy":0.007819870116437493
+ },
+ {
+  "id":85,
+  "q":"What commodity was Houston known for in 1860? ",
+  "ta":"cotton",
+  "entropy":0.3009993666097112
+ },
+ {
+  "id":86,
+  "q":"Incomplete metamorphosis insects are called?",
+  "ta":"Hemimetabolous",
+  "entropy":0.2282640443427012
+ },
+ {
+  "id":87,
+  "q":"What is a group with a common evolutionary ancestor population called?",
+  "ta":"a clade",
+  "entropy":0.38287551421806487
+ },
+ {
+  "id":88,
+  "q":"From the time of the Ming dynasty, what city was the capital of China?",
+  "ta":"Beijing",
+  "entropy":0.11171488984864422
+ },
+ {
+  "id":89,
+  "q":"The winners of World War II along with France were allotted permanent seats for what organization?",
+  "ta":"United Nations Security Council",
+  "entropy":0.10476598596870365
+ },
+ {
+  "id":90,
+  "q":"Into what language did Martin Luther translate the Bible?",
+  "ta":"German",
+  "entropy":0.02558172896717475
+ },
+ {
+  "id":91,
+  "q":"What network is ITV's affiliate in northern and central Scotland?",
+  "ta":"STV",
+  "entropy":0.29629295792485494
+ },
+ {
+  "id":92,
+  "q":"What is phonology a branch of?",
+  "ta":"linguistics",
+  "entropy":0.0917689877392613
+ },
+ {
+  "id":93,
+  "q":"What mode must mobile phones be put into?",
+  "ta":"airplane mode",
+  "entropy":0.23339121191170098
+ },
+ {
+  "id":94,
+  "q":"What is the estimated weight of the total amount of related DNA base pairs on Earth?",
+  "ta":"50 billion tonnes",
+  "entropy":0.4922790196930431
+ },
+ {
+  "id":95,
+  "q":"Which state received Kerry's yacht's sales tax?",
+  "ta":"Massachusetts",
+  "entropy":0.7585091593784234
+ },
+ {
+  "id":96,
+  "q":"What year did Congress pass the Federal Food, Drug, and Cosmetic Act?",
+  "ta":"1938",
+  "entropy":2.497976177359256e-06
+ },
+ {
+  "id":97,
+  "q":"What's the abbreviation for medium-density fiberboard?",
+  "ta":"MDF",
+  "entropy":0.007518145573917514
+ },
+ {
+  "id":98,
+  "q":"By 2015, how much did Dell slate to reduce its emissions?",
+  "ta":"40%",
+  "entropy":0.5637425739199028
+ },
+ {
+  "id":99,
+  "q":"According to myth, what god's temple did Romulus found?",
+  "ta":"Jupiter",
+  "entropy":0.3935091159621021
+ },
+ {
+  "id":100,
+  "q":"What is the unofficial name for Iran?",
+  "ta":"Persia",
+  "entropy":0.4056046656602902
+ },
+ {
+  "id":101,
+  "q":"When did the Pilgrim Fathers depart Plymouth for the Americas?",
+  "ta":"1620",
+  "entropy":0.0005080847183870711
+ },
+ {
+  "id":102,
+  "q":"What does IRC stand for?",
+  "ta":"Internet Relay Chat",
+  "entropy":0.14098928024354687
+ },
+ {
+  "id":103,
+  "q":"How many members are on the NYC city council?",
+  "ta":"51",
+  "entropy":0.003418359567604763
+ },
+ {
+  "id":104,
+  "q":"What is the HMMWV also known as?",
+  "ta":"Humvee",
+  "entropy":0.03619259991584923
+ },
+ {
+  "id":105,
+  "q":"When was Kurt Godel's incompleteness theorem?",
+  "ta":"1931",
+  "entropy":1.1028483524925441e-05
+ },
+ {
+  "id":106,
+  "q":"In what year did the General Slocum disaster occur?",
+  "ta":"1904",
+  "entropy":0.00024981463494660647
+ },
+ {
+  "id":107,
+  "q":"What are Japanese comics called?",
+  "ta":"manga",
+  "entropy":0.16911141253704345
+ },
+ {
+  "id":108,
+  "q":"The notation of music on a what began to take shape at this time?",
+  "ta":"staff",
+  "entropy":0.4279135009361325
+ },
+ {
+  "id":109,
+  "q":"A small number of people declare themselves Bosniak but are not necessarily Muslim by faith within what regions?",
+  "ta":"Bosnia and Herzegovina",
+  "entropy":0.06765361030148896
+ },
+ {
+  "id":110,
+  "q":"In which type of organism do the smallest genomes occur?",
+  "ta":"viruses",
+  "entropy":0.2570574612382613
+ },
+ {
+  "id":111,
+  "q":"When was SWAPO designated as the representative of Namibian people?",
+  "ta":"1973",
+  "entropy":0.1096672316632324
+ },
+ {
+  "id":112,
+  "q":"When did Microsoft release Internet Explorer?",
+  "ta":"1995",
+  "entropy":0.001397731742132438
+ },
+ {
+  "id":113,
+  "q":"What famous research university is located in Houston?",
+  "ta":"Rice University",
+  "entropy":0.029137024480358674
+ },
+ {
+  "id":114,
+  "q":"in what year was the original iPod released?",
+  "ta":"2001",
+  "entropy":0.00016530645275086896
+ },
+ {
+  "id":115,
+  "q":"What character in The Great Gatsby wrote editorials for the Yale News?",
+  "ta":"Nick Carraway",
+  "entropy":0.06786875927929498
+ },
+ {
+  "id":116,
+  "q":"Another of UNFPA's goals is to make all childbirths what?",
+  "ta":"safe",
+  "entropy":0.36085221163838377
+ },
+ {
+  "id":117,
+  "q":"What two applications came bundled with Macs 2 days after \"1984\" was aired?",
+  "ta":"MacWrite and MacPaint",
+  "entropy":0.07490623567466263
+ },
+ {
+  "id":118,
+  "q":"When was the earliest church labeled \"Baptist\" traced to?",
+  "ta":"1609",
+  "entropy":0.024130005939262872
+ },
+ {
+  "id":119,
+  "q":"Who manages the water storage and supply for Melbourne?",
+  "ta":"Melbourne Water",
+  "entropy":0.3273879045341003
+ },
+ {
+  "id":120,
+  "q":"When did Cyrus the Great found the Achaemenid Empire?",
+  "ta":"550 BC",
+  "entropy":0.08470543790032935
+ },
+ {
+  "id":121,
+  "q":"When was Yale founded?",
+  "ta":"1701",
+  "entropy":0.0014454236132203711
+ },
+ {
+  "id":122,
+  "q":"In computer terms, when a computer is switching rapidly between running each program in turn, is called what?",
+  "ta":"multitasking",
+  "entropy":0.17837853576335144
+ },
+ {
+  "id":123,
+  "q":"Who was responsible for the invention of the seismometer?",
+  "ta":"Zhang Heng",
+  "entropy":0.2709214710983967
+ },
+ {
+  "id":124,
+  "q":"What is the maximum uranium-235 isotope concentration for uranium to be considered depleted?",
+  "ta":"0.3%",
+  "entropy":0.1674370533666196
+ },
+ {
+  "id":125,
+  "q":"What wooden utensil could you stir a pot of soup with?",
+  "ta":"wooden spoon",
+  "entropy":0.05015235526252767
+ },
+ {
+  "id":126,
+  "q":"Which scientist noticed the relationship between the speed and distance of galaxies?",
+  "ta":"Edwin Hubble",
+  "entropy":0.025796389942062497
+ },
+ {
+  "id":127,
+  "q":"Which travel and tourism website's user activity has indicated that London is the number one travel destination?",
+  "ta":"TripAdvisor",
+  "entropy":0.32208141588398426
+ },
+ {
+  "id":128,
+  "q":"When did Japan take over Taiwan?",
+  "ta":"1895",
+  "entropy":0.003508646795463034
+ },
+ {
+  "id":129,
+  "q":"With what company did Turner Broadcasting Systems merge in 1996?",
+  "ta":"Time Warner",
+  "entropy":0.22051765841411755
+ },
+ {
+  "id":130,
+  "q":"What brand of cruise ships has a special importance to Southampton?",
+  "ta":"Cunard Line",
+  "entropy":0.28880207875869984
+ },
+ {
+  "id":131,
+  "q":"In what year Did James Dewar first liquidize hydrogen?",
+  "ta":"1898",
+  "entropy":0.0014728916647288163
+ },
+ {
+  "id":132,
+  "q":"In what year did Thomas Edison invent the phonograph?",
+  "ta":"1877",
+  "entropy":0.0007000287497007782
+ },
+ {
+  "id":133,
+  "q":"What property of wood varies according to species?",
+  "ta":"density",
+  "entropy":0.5197965334540264
+ },
+ {
+  "id":134,
+  "q":"When did Jurassic Park come out?",
+  "ta":"1993",
+  "entropy":0.009404148590112862
+ },
+ {
+  "id":135,
+  "q":"How many Portugese speakers are there today?",
+  "ta":"250 million",
+  "entropy":0.2882805518621625
+ },
+ {
+  "id":136,
+  "q":"When did the last king of the Roman Kingdom lose his seat of power?",
+  "ta":"509 BC",
+  "entropy":0.031123711845971826
+ },
+ {
+  "id":137,
+  "q":"When was Alvaro Obregon killed? ",
+  "ta":"1928",
+  "entropy":0.11513765958172817
+ },
+ {
+  "id":138,
+  "q":"In what year was Margaret Thatcher elected Prime Minister?",
+  "ta":"1979",
+  "entropy":0.007589031951717669
+ },
+ {
+  "id":139,
+  "q":"What leader tried to unite all people considered themselves \"German\"",
+  "ta":"Adolf Hitler",
+  "entropy":0.2738160569928366
+ },
+ {
+  "id":140,
+  "q":"Queen performed several sold out shows at what US venue?",
+  "ta":"Madison Square Garden",
+  "entropy":0.3294165438474988
+ },
+ {
+  "id":141,
+  "q":"Where were the first pipe organs confined to?",
+  "ta":"churches",
+  "entropy":0.8619458574444514
+ },
+ {
+  "id":142,
+  "q":"In what year did Huo Guang die?",
+  "ta":"68 BC",
+  "entropy":0.10134825367155874
+ },
+ {
+  "id":143,
+  "q":"What is the name of the cultural revival associated with Charlemagne?",
+  "ta":"Carolingian Renaissance",
+  "entropy":0.0015920698625589973
+ },
+ {
+  "id":144,
+  "q":"In neutering, what is removed in female dogs?",
+  "ta":"ovaries and uterus",
+  "entropy":0.20366199850205438
+ },
+ {
+  "id":145,
+  "q":"All of the diadochi painted themselves to look like what leader?",
+  "ta":"Alexander the Great",
+  "entropy":0.02079667983520631
+ },
+ {
+  "id":146,
+  "q":"What claimed that inflation and economic growth were linked?",
+  "ta":"the Phillips curve",
+  "entropy":0.5361866698791488
+ },
+ {
+  "id":147,
+  "q":"When did Prussia stop torture?",
+  "ta":"1740",
+  "entropy":0.24973152997084191
+ },
+ {
+  "id":148,
+  "q":"Along with Downtown and Edgewater, what area of Miami has notably seen increasing population densities?",
+  "ta":"Brickell",
+  "entropy":0.27964464020946966
+ },
+ {
+  "id":149,
+  "q":"What language does Czech form a dialect continuum with?",
+  "ta":"Slovak",
+  "entropy":0.23785647418333122
+ },
+ {
+  "id":150,
+  "q":"When did Max Planck first recognize the value of the Planck constant?",
+  "ta":"1900",
+  "entropy":2.035731785784078e-05
+ },
+ {
+  "id":151,
+  "q":"In what year did Freddie Mercury die?",
+  "ta":"1991",
+  "entropy":0.00032521519033357443
+ },
+ {
+  "id":152,
+  "q":"Who created the office of Minister of Defence?",
+  "ta":"Winston Churchill",
+  "entropy":0.20296480687049412
+ },
+ {
+  "id":153,
+  "q":"What country uses simplified Chinese characters?",
+  "ta":"China",
+  "entropy":0.2956481573181717
+ },
+ {
+  "id":154,
+  "q":"What language did most of Upper Canada speak?",
+  "ta":"English",
+  "entropy":0.5101676799877619
+ },
+ {
+  "id":155,
+  "q":"What did Feynman produce that help in understanding calculations between particles in space and time?",
+  "ta":"Feynman diagrams",
+  "entropy":0.1341380274594039
+ },
+ {
+  "id":156,
+  "q":"What metal is made by combining tin and copper?",
+  "ta":"bronze",
+  "entropy":0.07019221129142439
+ },
+ {
+  "id":157,
+  "q":"When investigating gene expression, what type of genes are used as a control for experiments?",
+  "ta":"housekeeping genes",
+  "entropy":0.33046818893116914
+ },
+ {
+  "id":158,
+  "q":"What term is used for an adaptation that enables species to blend into the background?",
+  "ta":"camouflage",
+  "entropy":0.22876796884653788
+ },
+ {
+  "id":159,
+  "q":"The Erie Canal was finished being built in what year?",
+  "ta":"1825",
+  "entropy":0.0005207295012549289
+ },
+ {
+  "id":160,
+  "q":"Who was known as China's greatest poet and lived in Chengdu?",
+  "ta":"Du Fu",
+  "entropy":0.16825136617249214
+ },
+ {
+  "id":161,
+  "q":"Who wrote the 'Jaws' book?",
+  "ta":"Peter Benchley",
+  "entropy":0.27303791894139934
+ },
+ {
+  "id":162,
+  "q":"When India was split into Hindu and Muslim areas, what country did the Muslim area become?",
+  "ta":"Pakistan",
+  "entropy":0.28929904686167585
+ },
+ {
+  "id":163,
+  "q":"What year was the Peace of Westphalia signed?",
+  "ta":"1648",
+  "entropy":4.577405208781354e-07
+ },
+ {
+  "id":164,
+  "q":"Which Secretary of State did President Truman hold discussions about how the US would respond to the invasion of South Korea?",
+  "ta":"Dean Acheson",
+  "entropy":0.14088189721004488
+ },
+ {
+  "id":165,
+  "q":"What is the major farming production crop in Burma? ",
+  "ta":"rice",
+  "entropy":0.44530582512733236
+ },
+ {
+  "id":166,
+  "q":"What year did the Black Death arrive in England for the first time?",
+  "ta":"1348",
+  "entropy":2.1597413155379995e-05
+ },
+ {
+  "id":167,
+  "q":"What land does Link serve to protect?",
+  "ta":"Hyrule",
+  "entropy":0.35115994962665154
+ },
+ {
+  "id":168,
+  "q":"In Southern Africa, Dutch has developed over many years into what daughter language?",
+  "ta":"Afrikaans",
+  "entropy":0.009978042034133059
+ },
+ {
+  "id":169,
+  "q":"What is the name of the aircraft circling the globe in 2015 via solar power?",
+  "ta":"Solar Impulse",
+  "entropy":0.14229067325978353
+ },
+ {
+  "id":170,
+  "q":"When was KU's engineering school established?",
+  "ta":"1891",
+  "entropy":0.15543731359605434
+ },
+ {
+  "id":171,
+  "q":"What is Chopin's older sister's name?",
+  "ta":"Ludwika",
+  "entropy":0.1718890954800523
+ },
+ {
+  "id":172,
+  "q":"When did Tito first visit India?",
+  "ta":"1954",
+  "entropy":0.17540348392172742
+ },
+ {
+  "id":173,
+  "q":"What year did Cixi die?",
+  "ta":"1908",
+  "entropy":0.06613432767987902
+ },
+ {
+  "id":174,
+  "q":"What year was the National Archives Establishment established in?",
+  "ta":"1934",
+  "entropy":0.02003759524959109
+ },
+ {
+  "id":175,
+  "q":"How many of Greece's islands are inhabited?",
+  "ta":"227",
+  "entropy":0.019693896532974778
+ },
+ {
+  "id":176,
+  "q":"What is the largest school system in North Carolina?",
+  "ta":"Wake County Public School System",
+  "entropy":0.16118692051590972
+ },
+ {
+  "id":177,
+  "q":"What is the nickname for a World Series where two New York teams play against each other?",
+  "ta":"Subway Series",
+  "entropy":0.26978756465226494
+ },
+ {
+  "id":178,
+  "q":"What year did DST rules change in North America?",
+  "ta":"2007",
+  "entropy":0.009147057333396566
+ },
+ {
+  "id":179,
+  "q":"What year did Switzerland join the United Nations?",
+  "ta":"2002",
+  "entropy":0.0021630721659150003
+ },
+ {
+  "id":180,
+  "q":"Who was responsible for acquiring BYU's first building?",
+  "ta":"Brigham Young",
+  "entropy":0.2880526435062389
+ },
+ {
+  "id":181,
+  "q":"Who do the Shia believe are possessed of divine knowledge and authority?",
+  "ta":"Imams",
+  "entropy":0.13792200765881635
+ },
+ {
+  "id":182,
+  "q":"Whic British city was nicknamed \"Cottonopolis\" because of its cotton production?",
+  "ta":"Manchester",
+  "entropy":0.6088778881254192
+ },
+ {
+  "id":183,
+  "q":"What letter represents the index of refraction?",
+  "ta":"n",
+  "entropy":0.456597122893867
+ },
+ {
+  "id":184,
+  "q":"What are state constitutional amendments relating to separation of church and state known as?",
+  "ta":"Blaine Amendments",
+  "entropy":0.3566382687197405
+ },
+ {
+  "id":185,
+  "q":"What is the Mexican name for the historic center?",
+  "ta":"Centro Hist\u00f3rico",
+  "entropy":0.23223685619550127
+ },
+ {
+  "id":186,
+  "q":"What states that any differentiable symmetry of the action of a physical system has a corresponding conservation law?",
+  "ta":"Noether's theorem",
+  "entropy":0.1469343861995947
+ },
+ {
+  "id":187,
+  "q":"Mutual funds and insurance are what type of industry?",
+  "ta":"financial services",
+  "entropy":0.4556760378379451
+ },
+ {
+  "id":188,
+  "q":"What chemical causes emeralds to be green?",
+  "ta":"chromium",
+  "entropy":0.09168617402221257
+ },
+ {
+  "id":189,
+  "q":"What is hydrogens chemical symbol?",
+  "ta":"H",
+  "entropy":0.1577831884471526
+ },
+ {
+  "id":190,
+  "q":"By what name was Muammar Muhammad Abu Minyar al-Gaddafi typically known?",
+  "ta":"Colonel Gaddafi",
+  "entropy":0.2146210185365158
+ },
+ {
+  "id":191,
+  "q":"The ethnic groups Malays & Chinese are predominant in which country?",
+  "ta":"Malaysia",
+  "entropy":0.27607230509720077
+ },
+ {
+  "id":192,
+  "q":"Capitalization of significant words refers to which family of typographic conventions?",
+  "ta":"title case",
+  "entropy":0.5702733984716217
+ },
+ {
+  "id":193,
+  "q":"In what year was John Locke born?",
+  "ta":"1632",
+  "entropy":1.1353225481123947e-06
+ },
+ {
+  "id":194,
+  "q":"Who promoted settlement in Montana in the early 1900s",
+  "ta":"James J. Hill",
+  "entropy":0.2672970450965828
+ },
+ {
+  "id":195,
+  "q":"What designation did the EPA give to the site of GE's Hudson River pollution",
+  "ta":"superfund",
+  "entropy":0.04895170329565482
+ },
+ {
+  "id":196,
+  "q":"How many people can attend an American Idol finale at the Dolby Theatre?",
+  "ta":"3,400",
+  "entropy":0.3028893342968074
+ },
+ {
+  "id":197,
+  "q":"What is the most widely known madrasah?",
+  "ta":"al-Azhar University",
+  "entropy":0.20471010302098872
+ },
+ {
+  "id":198,
+  "q":"Who was the Prime Minister of South Africa in 1947?",
+  "ta":"Jan Smuts",
+  "entropy":0.291013995439138
+ },
+ {
+  "id":199,
+  "q":"How many Sustainable Development Goals are there?",
+  "ta":"17",
+  "entropy":3.078457478353621e-07
+ },
+ {
+  "id":200,
+  "q":"In what decade did pubs tend to cease selling alcohol for off-premises drinking?",
+  "ta":"1970s",
+  "entropy":0.049492941740788304
+ },
+ {
+  "id":201,
+  "q":"In what country is the BBC headquartered?",
+  "ta":"United Kingdom",
+  "entropy":0.11700690477593412
+ },
+ {
+  "id":202,
+  "q":"In what New Jersey city does the Holland Tunnel terminate?",
+  "ta":"Jersey City",
+  "entropy":0.2997629210326005
+ },
+ {
+  "id":203,
+  "q":"Who thought the senses were less important, Aristotle or Plato?",
+  "ta":"Plato",
+  "entropy":0.024087511622166838
+ },
+ {
+  "id":204,
+  "q":"What was the primary base of the Royal navy during World War I?",
+  "ta":"Scapa Flow",
+  "entropy":0.08150842156901308
+ },
+ {
+  "id":205,
+  "q":"In what year did U.S. funding of UNFPA resume?",
+  "ta":"2009",
+  "entropy":0.21358244111015817
+ },
+ {
+  "id":206,
+  "q":"Of which Washington county is Seattle the center?",
+  "ta":"King County",
+  "entropy":0.36081449444172764
+ },
+ {
+  "id":207,
+  "q":"Who thought the senses were more important, Aristotle or Plato?",
+  "ta":"Aristotle",
+  "entropy":0.1953411546799004
+ },
+ {
+  "id":208,
+  "q":"Along with Johannes Tauler, who was a prominent German mystic of this period?",
+  "ta":"Meister Eckhart",
+  "entropy":0.2630658576429364
+ },
+ {
+  "id":209,
+  "q":"What resource traditionally comprised Somali wealth?",
+  "ta":"livestock",
+  "entropy":0.28807506090995844
+ },
+ {
+  "id":210,
+  "q":"What type of symbiotic relationship helps one organism and doesn't have a major affect on the other?",
+  "ta":"Commensalism",
+  "entropy":0.18421599977768252
+ },
+ {
+  "id":211,
+  "q":"What is a term that can be used for someone who does not show their homosexuality openly? ",
+  "ta":"closeted",
+  "entropy":0.03283928865175812
+ },
+ {
+  "id":212,
+  "q":"What governor did Schwarzenegger replace?",
+  "ta":"Gray Davis",
+  "entropy":0.26912163777472986
+ },
+ {
+  "id":213,
+  "q":"Who was responsible for an expedition against the Parthian Kingdom?",
+  "ta":"Crassus",
+  "entropy":0.29418371302154855
+ },
+ {
+  "id":214,
+  "q":"What year did Kelly Clarkson win?",
+  "ta":"2002",
+  "entropy":0.04429538825861
+ },
+ {
+  "id":215,
+  "q":"In what year did Michel Foucalt publish The History Of Sexuality?",
+  "ta":"1976",
+  "entropy":0.0006377789746076838
+ },
+ {
+  "id":216,
+  "q":"What is the new name of University College at Highfield?",
+  "ta":"University of Southampton",
+  "entropy":0.06141011325618223
+ },
+ {
+  "id":217,
+  "q":"What famous team defeated Arsenal for the League Cup in 2007?",
+  "ta":"Chelsea",
+  "entropy":0.7914172121565903
+ },
+ {
+  "id":218,
+  "q":"When was a smoking ban passed in the United Kingdom?",
+  "ta":"2007",
+  "entropy":0.15842287167377664
+ },
+ {
+  "id":219,
+  "q":"What television network originally aired the show House? ",
+  "ta":"Fox",
+  "entropy":0.7006152082811842
+ },
+ {
+  "id":220,
+  "q":"What is the name of the newspaper with the most varied political support in British history?",
+  "ta":"The Times",
+  "entropy":0.5332419302081928
+ },
+ {
+  "id":221,
+  "q":"In what year was Sam Houston elected President of Texas?",
+  "ta":"1836",
+  "entropy":0.18013440858560226
+ },
+ {
+  "id":222,
+  "q":"Who was thought to have founded Cork?",
+  "ta":"Saint Finbarr",
+  "entropy":0.30529251379479383
+ },
+ {
+  "id":223,
+  "q":"In what year was the University of Plymouth established?",
+  "ta":"1992",
+  "entropy":0.07641589821033684
+ },
+ {
+  "id":224,
+  "q":"What is the Judaeo-Spanish language developed by Sephardic Jews who migrated to the Iberian peninsula?",
+  "ta":"Ladino",
+  "entropy":0.009206559839567774
+ },
+ {
+  "id":225,
+  "q":"In what year did Feynman win his Nobel Prize?",
+  "ta":"1965",
+  "entropy":6.110817020168392e-05
+ },
+ {
+  "id":226,
+  "q":"When did Beyonc\u00e9 release her first solo album?",
+  "ta":"2003",
+  "entropy":0.04230017300127086
+ },
+ {
+  "id":227,
+  "q":"In what year was Gregg v. Georgia decided?",
+  "ta":"1976",
+  "entropy":0.0006946762232389826
+ },
+ {
+  "id":228,
+  "q":"When was Napoleon finally defeated?",
+  "ta":"1815",
+  "entropy":0.00999729316165749
+ },
+ {
+  "id":229,
+  "q":"Which state did Harper Lee spend her childhood?",
+  "ta":"Alabama",
+  "entropy":0.09353146493049727
+ },
+ {
+  "id":230,
+  "q":"The amount of red in mandrill males is directly related to levels of what?",
+  "ta":"testosterone",
+  "entropy":0.16627474169791076
+ },
+ {
+  "id":231,
+  "q":"Who designed the City of Arts and Sciences?",
+  "ta":"Santiago Calatrava",
+  "entropy":0.1504897200577052
+ },
+ {
+  "id":232,
+  "q":"Which American Enlightenment sympathiser was known for his political activism and advances in physics?",
+  "ta":"Benjamin Franklin",
+  "entropy":0.02292518008178639
+ },
+ {
+  "id":233,
+  "q":"How many records has she sold with Destiny's Child?",
+  "ta":"60 million",
+  "entropy":0.3721480072220524
+ },
+ {
+  "id":234,
+  "q":"Who was Treasury Secretary at time of first congress?",
+  "ta":"Alexander Hamilton",
+  "entropy":0.23746695802612947
+ },
+ {
+  "id":235,
+  "q":"What base pairs with thymine?",
+  "ta":"adenine",
+  "entropy":0.17489561368341325
+ },
+ {
+  "id":236,
+  "q":"Who wrote 'The Color Purple'?",
+  "ta":"Alice Walker",
+  "entropy":0.07458102629975545
+ },
+ {
+  "id":237,
+  "q":"In what year did Edward VII ascend to the throne?",
+  "ta":"1901",
+  "entropy":0.0005737093871838251
+ },
+ {
+  "id":238,
+  "q":"When does the dry season in Guam typical run?",
+  "ta":"December to June",
+  "entropy":0.41777202621865284
+ },
+ {
+  "id":239,
+  "q":"Who wrote the novel To Kill a Mockingbird?",
+  "ta":"Harper Lee",
+  "entropy":0.1513885604447762
+ },
+ {
+  "id":240,
+  "q":"Along with artillery and infantry, what was the third division of Umayyad troops under Marwan II?",
+  "ta":"cavalry",
+  "entropy":0.37148565044855464
+ },
+ {
+  "id":241,
+  "q":"When it is burned what does hydrogen make?",
+  "ta":"water",
+  "entropy":0.14241057518269173
+ },
+ {
+  "id":242,
+  "q":"What year was Napoleon Bonaparte taken to the island?",
+  "ta":"1815",
+  "entropy":0.0020027892410676845
+ },
+ {
+  "id":243,
+  "q":"When was the Treaty of Union?",
+  "ta":"1707",
+  "entropy":0.04446412131127036
+ },
+ {
+  "id":244,
+  "q":"Which type of school requires students to live at the school?",
+  "ta":"boarding school",
+  "entropy":0.22823120947655204
+ },
+ {
+  "id":245,
+  "q":"Giving government jobs to supporters is called what?",
+  "ta":"Patronage",
+  "entropy":0.449178312995228
+ },
+ {
+  "id":246,
+  "q":"What Greek volleyball club is the most successful in the country?",
+  "ta":"Olympiacos",
+  "entropy":0.1334299079259783
+ },
+ {
+  "id":247,
+  "q":"What part of a polychaete can be everted?",
+  "ta":"pharynx",
+  "entropy":0.29602139848097186
+ },
+ {
+  "id":248,
+  "q":"What composer has Steven Spielberg been associated with since 1974?",
+  "ta":"John Williams",
+  "entropy":0.02800786848637345
+ },
+ {
+  "id":249,
+  "q":"In the time of the Ming Dynasty one would find what color used during sacrificial offerings?",
+  "ta":"Red",
+  "entropy":0.413252255160201
+ },
+ {
+  "id":250,
+  "q":"What year did hernando de Soto arrive in Joara?",
+  "ta":"1540",
+  "entropy":0.07791155696323519
+ },
+ {
+  "id":251,
+  "q":"When was the War Powers Resolution passed?",
+  "ta":"1973",
+  "entropy":0.00011117390525856485
+ },
+ {
+  "id":252,
+  "q":"What are Russian astronauts called?",
+  "ta":"cosmonauts",
+  "entropy":0.14304603319525677
+ },
+ {
+  "id":253,
+  "q":"What does copper and zinc form to make?",
+  "ta":"brass",
+  "entropy":0.30391138933151174
+ },
+ {
+  "id":254,
+  "q":"On which date is the annual Republic Day parade held in New Delhi?",
+  "ta":"26 January",
+  "entropy":0.002273532524397163
+ },
+ {
+  "id":255,
+  "q":"How many overseas territories does Britain still have?",
+  "ta":"14",
+  "entropy":0.058314364042063915
+ },
+ {
+  "id":256,
+  "q":"Who wrote the Divine Comedy?",
+  "ta":"Dante Alighieri",
+  "entropy":0.01580420728649227
+ },
+ {
+  "id":257,
+  "q":"What is another name for the Community Charge?",
+  "ta":"Poll tax",
+  "entropy":0.14667047195297522
+ },
+ {
+  "id":258,
+  "q":"The release of Internet Explorer started the first what?",
+  "ta":"browser war",
+  "entropy":0.3118755536870983
+ },
+ {
+  "id":259,
+  "q":"What country did Noriega rule?",
+  "ta":"Panama",
+  "entropy":0.05836640485582768
+ },
+ {
+  "id":260,
+  "q":"What is Canada's only surface bitumen mine?",
+  "ta":"Athabasca oil sands",
+  "entropy":0.3110383534087185
+ },
+ {
+  "id":261,
+  "q":"In what year was Paris' last annexation of outlying territories?",
+  "ta":"1860",
+  "entropy":0.0011409598787769251
+ },
+ {
+  "id":262,
+  "q":"In 1916, MIT moved across the river to what city?",
+  "ta":"Cambridge",
+  "entropy":0.35539016801843537
+ },
+ {
+  "id":263,
+  "q":"Who played guitar in The Who?",
+  "ta":"Pete Townshend",
+  "entropy":0.12562153355864716
+ },
+ {
+  "id":264,
+  "q":"What is IMAP?",
+  "ta":"Internet Message Access Protocol",
+  "entropy":0.10707734446308458
+ },
+ {
+  "id":265,
+  "q":"What year was Chopin born?",
+  "ta":"1810",
+  "entropy":4.299100324428714e-06
+ },
+ {
+  "id":266,
+  "q":"What year did the Homestead Act provide land to settlers?",
+  "ta":"1862",
+  "entropy":3.1232577518558395e-06
+ },
+ {
+  "id":267,
+  "q":"What does RDBMS refer to?",
+  "ta":"relational database management system",
+  "entropy":0.024922167809164515
+ },
+ {
+  "id":268,
+  "q":"Which city was Gavin Newsom mayor of when he said Schwarzenegger was turning Democrat?",
+  "ta":"San Francisco",
+  "entropy":0.06677117239048146
+ },
+ {
+  "id":269,
+  "q":"In what year did Suleiman die?",
+  "ta":"1566",
+  "entropy":0.08018933977167432
+ },
+ {
+  "id":270,
+  "q":"What is the contemporary name of the religion which Avesta was part of?",
+  "ta":"Zoroastrianism",
+  "entropy":0.00629118209473645
+ },
+ {
+  "id":271,
+  "q":"Chopin's Polish dance music was developed for what type of hall?",
+  "ta":"concert hall",
+  "entropy":0.5296448065384624
+ },
+ {
+  "id":272,
+  "q":"What famous philosopher did Ibn Sina criticize heavily?",
+  "ta":"Aristotle",
+  "entropy":0.7260089833149063
+ },
+ {
+  "id":273,
+  "q":"With which airline did Continental Airlines merge?",
+  "ta":"United Airlines",
+  "entropy":0.21946517768485527
+ },
+ {
+  "id":274,
+  "q":"What was another term for forms in Plato's theory of forms?",
+  "ta":"ideas",
+  "entropy":0.5218956891353441
+ },
+ {
+  "id":275,
+  "q":"What was Nigeria's first satellite called?",
+  "ta":"Nigeriasat-1",
+  "entropy":0.11537187684519565
+ },
+ {
+  "id":276,
+  "q":"Chopin is a native of what country?",
+  "ta":"Poland",
+  "entropy":0.024818655664621908
+ },
+ {
+  "id":277,
+  "q":"What is not adjustable when it comes to a transformer?",
+  "ta":"turns ratio",
+  "entropy":0.48013043413998324
+ },
+ {
+  "id":278,
+  "q":"When was Canada's Supreme Court first established?",
+  "ta":"1875",
+  "entropy":0.06645184539554855
+ },
+ {
+  "id":279,
+  "q":"In what year did Alcuin die?",
+  "ta":"804",
+  "entropy":0.012406541947795674
+ },
+ {
+  "id":280,
+  "q":"Of what discipline is affective computing a branch?",
+  "ta":"computer science",
+  "entropy":0.20923200246277343
+ },
+ {
+  "id":281,
+  "q":"What nationality was santiago Ramon y Cajal?",
+  "ta":"Spanish",
+  "entropy":0.04746833878778897
+ },
+ {
+  "id":282,
+  "q":"What grain is a staple for residents in the interior of Guinea-Bissau?",
+  "ta":"millet",
+  "entropy":0.37626892876296625
+ },
+ {
+  "id":283,
+  "q":"How did Jan Hus die?",
+  "ta":"burned at the stake",
+  "entropy":0.16559742338590888
+ },
+ {
+  "id":284,
+  "q":"Who narrated a short Spielberg bio at the Kennedy Center?",
+  "ta":"Tom Hanks",
+  "entropy":0.16995565904416787
+ },
+ {
+  "id":285,
+  "q":"In what year did Kanye West's mother pass away?",
+  "ta":"2007",
+  "entropy":0.07268369063068876
+ },
+ {
+  "id":286,
+  "q":"Who was the drummer for The Who?",
+  "ta":"Keith Moon",
+  "entropy":0.29131771427116204
+ },
+ {
+  "id":287,
+  "q":"In what year was Columbus' expedition to the Americas?",
+  "ta":"1492",
+  "entropy":1.2803571267600256e-05
+ },
+ {
+  "id":288,
+  "q":"How many people speak Czech?",
+  "ta":"10 million",
+  "entropy":0.013964595660069544
+ },
+ {
+  "id":289,
+  "q":"When was Johan Cruyff first crowned footballer of the year while playing for Barcelona?",
+  "ta":"1973",
+  "entropy":0.06135205625828916
+ },
+ {
+  "id":290,
+  "q":"In which country is Czech the official language?",
+  "ta":"Czech Republic",
+  "entropy":0.07053408618981814
+ },
+ {
+  "id":291,
+  "q":"In what year did Vasco da Gama sail around India and Africa?",
+  "ta":"1498",
+  "entropy":0.050178645840441634
+ },
+ {
+  "id":292,
+  "q":"In what year was the Battle of Kosovo?",
+  "ta":"1389",
+  "entropy":5.29924925386188e-05
+ },
+ {
+  "id":293,
+  "q":"What city is the North Carolina Zoo in?",
+  "ta":"Asheboro",
+  "entropy":0.2249148985701092
+ },
+ {
+  "id":294,
+  "q":"Who led the Nazis?",
+  "ta":"Adolf Hitler",
+  "entropy":0.13040367859782281
+ },
+ {
+  "id":295,
+  "q":"What authority did Gaddafi have over the Libyan armed forces?",
+  "ta":"commander-in-chief",
+  "entropy":0.22662693097957157
+ },
+ {
+  "id":296,
+  "q":"Who is the investment bank that was feared to collapse in March 2008 and was sold in a fire-sale to JP Morgan Chase?",
+  "ta":"Bear Stearns",
+  "entropy":0.2124910518073414
+ },
+ {
+  "id":297,
+  "q":"Who was elected the first female president of Africa?",
+  "ta":"Ellen Johnson Sirleaf",
+  "entropy":0.17314598765703398
+ },
+ {
+  "id":298,
+  "q":"What year did Bell get the patent for his telephone?",
+  "ta":"1876",
+  "entropy":1.9363479241353074e-05
+ },
+ {
+  "id":299,
+  "q":"What site in Talheim suggests violent warfare in the Neolithic era?",
+  "ta":"the Talheim Death Pit",
+  "entropy":0.20116866081296428
+ },
+ {
+  "id":300,
+  "q":"The Londre Centre for Nanotechnology was a joint effort between UCL and which college?",
+  "ta":"Imperial College London",
+  "entropy":0.03547451637383644
+ },
+ {
+  "id":301,
+  "q":"What business that sells cheap alcohol has sometimes been held to have resulted in the decline of pubs?",
+  "ta":"supermarkets",
+  "entropy":0.524383779940293
+ },
+ {
+  "id":302,
+  "q":"What town did Gaddafi's family move to after they left Sirte?",
+  "ta":"Sabha",
+  "entropy":0.901937608734541
+ },
+ {
+  "id":303,
+  "q":"When was the peak of Philadelphia's population?",
+  "ta":"1950",
+  "entropy":0.01601314580749631
+ },
+ {
+  "id":304,
+  "q":"How much of Earth's ice is in Antarctica?",
+  "ta":"90%",
+  "entropy":0.056032742391851555
+ },
+ {
+  "id":305,
+  "q":"Corruption can lower what with environmental regulations?",
+  "ta":"compliance",
+  "entropy":0.6607490466486234
+ },
+ {
+  "id":306,
+  "q":"What common drug can reduce antibiotic effectiveness?",
+  "ta":"alcohol",
+  "entropy":0.5158487054134092
+ },
+ {
+  "id":307,
+  "q":"Who is the protagonist of the Aeneid?",
+  "ta":"Aeneas",
+  "entropy":0.02580875506218426
+ },
+ {
+  "id":308,
+  "q":"What company was Dell behind in profits in 2012?",
+  "ta":"Apple Inc.",
+  "entropy":0.4609557865402969
+ },
+ {
+  "id":309,
+  "q":"What are Islamic schools also known as?",
+  "ta":"madrasahs",
+  "entropy":0.29302620136739654
+ },
+ {
+  "id":310,
+  "q":"Who created the relay computer, the Z2?",
+  "ta":"Konrad Zuse",
+  "entropy":0.056340258523631656
+ },
+ {
+  "id":311,
+  "q":"What body of water is Valencia located on?",
+  "ta":"the Mediterranean Sea",
+  "entropy":0.3651839670805211
+ },
+ {
+  "id":312,
+  "q":"In what year was the Academie royale de peinture et de sculpture founded?",
+  "ta":"1648",
+  "entropy":0.00014055242923846926
+ },
+ {
+  "id":313,
+  "q":"The Western Armenian voiced /d/ compares to the Eastern Armenian voiceless what?",
+  "ta":"/t/",
+  "entropy":0.18860647245568138
+ },
+ {
+  "id":314,
+  "q":"When did Arsenal move to Arsenal Stadium in Highbury?",
+  "ta":"1913",
+  "entropy":0.1208160710098176
+ },
+ {
+  "id":315,
+  "q":"In what year was ministerial government started in the Gilbert and Ellice islands?",
+  "ta":"1974",
+  "entropy":0.03375618171387245
+ },
+ {
+  "id":316,
+  "q":"In what year decade did the pursuit of enosis become a part of national Greek policy?",
+  "ta":"1950s",
+  "entropy":0.0034044913467392137
+ },
+ {
+  "id":317,
+  "q":"What field studies human's past through material remains?",
+  "ta":"Archaeology",
+  "entropy":0.019861993963622572
+ },
+ {
+  "id":318,
+  "q":"What larger group does political science belong to?",
+  "ta":"social sciences",
+  "entropy":0.05996524407716794
+ },
+ {
+  "id":319,
+  "q":"What's another word for glued laminated timber?",
+  "ta":"glulam",
+  "entropy":0.17971514456207174
+ },
+ {
+  "id":320,
+  "q":"Bostons rich history attracts many what each year?",
+  "ta":"tourists",
+  "entropy":0.138466272155308
+ },
+ {
+  "id":321,
+  "q":"When was Prince Hall Freemasonry formed?",
+  "ta":"1775",
+  "entropy":0.006198104583224463
+ },
+ {
+  "id":322,
+  "q":"When was the first known use of the word \"computer\"?",
+  "ta":"1613",
+  "entropy":0.039872214605772144
+ },
+ {
+  "id":323,
+  "q":"Arsphenamine became the first treatment for what previously incurable disease?",
+  "ta":"syphilis",
+  "entropy":0.12275230159441873
+ },
+ {
+  "id":324,
+  "q":"Who was the United States' first President?",
+  "ta":"George Washington",
+  "entropy":0.11461561841641821
+ },
+ {
+  "id":325,
+  "q":"What year did the First Opium War end?",
+  "ta":"1842",
+  "entropy":4.1954383561912536e-05
+ },
+ {
+  "id":326,
+  "q":"Upright meisporangia allowed what to be dispersed to new habitats?",
+  "ta":"spores",
+  "entropy":0.27553000032810765
+ },
+ {
+  "id":327,
+  "q":"What does DIA stand for?",
+  "ta":"Defense Intelligence Agency",
+  "entropy":0.13462594089056348
+ },
+ {
+  "id":328,
+  "q":"What computing structure is named after John von Neumann?",
+  "ta":"Von Neumann architecture",
+  "entropy":0.05821192691934335
+ },
+ {
+  "id":329,
+  "q":"What is the maximum length of the runway gymnasts sprint down before hurdling onto a spring board?",
+  "ta":"25 meters",
+  "entropy":0.17405031294035622
+ },
+ {
+  "id":330,
+  "q":"What was Van Halen's 1986 album called?",
+  "ta":"5150",
+  "entropy":0.01923359195430817
+ },
+ {
+  "id":331,
+  "q":"Chemicals called neurotransmitters are released at what part of the brain?",
+  "ta":"synapses",
+  "entropy":0.3440351252153593
+ },
+ {
+  "id":332,
+  "q":"When was the Treaty of Versailles signed?",
+  "ta":"1919",
+  "entropy":0.0759279692593868
+ },
+ {
+  "id":333,
+  "q":"What North Carolina city hosts the NASCAR Hall of Fame?",
+  "ta":"Charlotte",
+  "entropy":0.29583720791864626
+ },
+ {
+  "id":334,
+  "q":"What form of water played a part in Bell's home cooling system?",
+  "ta":"ice",
+  "entropy":0.3293180740420438
+ },
+ {
+  "id":335,
+  "q":"What does DARPA stand for?",
+  "ta":"Defense Advanced Research Projects Agency",
+  "entropy":0.01766206543944773
+ },
+ {
+  "id":336,
+  "q":"What do people speak in Bulgaria?",
+  "ta":"Bulgarian",
+  "entropy":0.09693801714498601
+ },
+ {
+  "id":337,
+  "q":"Which of the United States is Boston located in?",
+  "ta":"Massachusetts",
+  "entropy":0.026295925408091822
+ },
+ {
+  "id":338,
+  "q":"What is the name of Beyonc\u00e9's fourth studio album?",
+  "ta":"4",
+  "entropy":0.24962052587811068
+ },
+ {
+  "id":339,
+  "q":"When was announcement for the classification of finite simple groups?",
+  "ta":"1983",
+  "entropy":0.03737680512429845
+ },
+ {
+  "id":340,
+  "q":"What rock music group led by Gavin Rossdale got its start in London's music scene?",
+  "ta":"Bush",
+  "entropy":0.5858617114968352
+ },
+ {
+  "id":341,
+  "q":"What country was Jo\u00e3o da Nova doing service for?",
+  "ta":"Portugal",
+  "entropy":0.33351516973696327
+ },
+ {
+  "id":342,
+  "q":"In a multi-layer board, what metal would a ground plane be mostly made out of?",
+  "ta":"copper",
+  "entropy":0.06284751578781674
+ },
+ {
+  "id":343,
+  "q":"How many grams were in the livre du roi?",
+  "ta":"489.5",
+  "entropy":0.16919769742566387
+ },
+ {
+  "id":344,
+  "q":"Israeli literature is primarily written in what?",
+  "ta":"Hebrew",
+  "entropy":0.059722409174304596
+ },
+ {
+  "id":345,
+  "q":"What type of bear does Montana have the highest population of?",
+  "ta":"grizzly bear",
+  "entropy":0.2652569296379556
+ },
+ {
+  "id":346,
+  "q":"What does the Italian term for their winter time, ora solare, translate to in English?",
+  "ta":"solar time",
+  "entropy":0.45659530552388594
+ },
+ {
+  "id":347,
+  "q":"What was the name of the police force established in London in 1750?",
+  "ta":"the Bow Street Runners",
+  "entropy":0.17785600845058316
+ },
+ {
+  "id":348,
+  "q":"What do birds sometimes use to assess and assert social dominance?",
+  "ta":"plumage",
+  "entropy":0.3363692021061433
+ },
+ {
+  "id":349,
+  "q":"Who was defeated by Henry Vll at the battle of Bosworth?",
+  "ta":"Richard III",
+  "entropy":0.03158470282530906
+ },
+ {
+  "id":350,
+  "q":"What was the most valued type of building craft called?",
+  "ta":"architecture",
+  "entropy":0.6183794852177557
+ },
+ {
+  "id":351,
+  "q":"Who founded Domino's pizza?",
+  "ta":"Tom Monaghan",
+  "entropy":0.3778755232277766
+ },
+ {
+  "id":352,
+  "q":"In what year did The wall Street crash occur?",
+  "ta":"1929",
+  "entropy":8.316420596343823e-06
+ },
+ {
+  "id":353,
+  "q":"What file is utilized to exercise the rights promoted by the Robots Exclusion Standard?",
+  "ta":"Robots.txt",
+  "entropy":0.08413520877694676
+ },
+ {
+  "id":354,
+  "q":"Besides serving Washington, Idaho, and Montana, what northern state uses Seattle Children's?",
+  "ta":"Alaska",
+  "entropy":0.8038548640859065
+ },
+ {
+  "id":355,
+  "q":"What are the two languages of the Babylonian Talmud?",
+  "ta":"Hebrew and Aramaic",
+  "entropy":0.0655055235196778
+ },
+ {
+  "id":356,
+  "q":"What was the given name of Chopin's father?",
+  "ta":"Nicolas",
+  "entropy":0.5647135314423689
+ },
+ {
+  "id":357,
+  "q":"What can the population of Boston rech during special events?",
+  "ta":"2 million",
+  "entropy":0.3288989127665658
+ },
+ {
+  "id":358,
+  "q":"What Arkansas city's metro area extends into Oklahoma?",
+  "ta":"Fort Smith",
+  "entropy":0.226180559947916
+ },
+ {
+  "id":359,
+  "q":"When did Lord North take office?",
+  "ta":"1770",
+  "entropy":0.08527299067714068
+ },
+ {
+  "id":360,
+  "q":"What popular Swedish company opened a new store in the West Quay site in 2009?",
+  "ta":"IKEA",
+  "entropy":0.100637657968786
+ },
+ {
+  "id":361,
+  "q":"When did King Richard I begin his reign?",
+  "ta":"1189",
+  "entropy":0.04015093421973701
+ },
+ {
+  "id":362,
+  "q":"Who was Secretary of State before Kerry?",
+  "ta":"Hillary Clinton",
+  "entropy":0.2985539719264959
+ },
+ {
+  "id":363,
+  "q":"What has been a traditional occupation for centuries?",
+  "ta":"Farming",
+  "entropy":0.12739871367512184
+ },
+ {
+  "id":364,
+  "q":"What is the current name of the company that was called Matsushita Electric in 1990?",
+  "ta":"Panasonic",
+  "entropy":0.016112428735824257
+ },
+ {
+  "id":365,
+  "q":"What was economist Roubini called by the New York Times for predicting a collapse of the housing market?",
+  "ta":"\"Dr. Doom\"",
+  "entropy":0.18160138736210785
+ },
+ {
+  "id":366,
+  "q":"What channel is EastEnders broadcast on?",
+  "ta":"BBC One",
+  "entropy":0.29628638007484764
+ },
+ {
+  "id":367,
+  "q":"Other than the Roman Catholic Church, which church holds the doctrine of the Assumption to be true?",
+  "ta":"Eastern Orthodox Church",
+  "entropy":0.14908085174936817
+ },
+ {
+  "id":368,
+  "q":"What measurement is expressed in mass per unit substance?",
+  "ta":"density",
+  "entropy":0.3218770667309109
+ },
+ {
+  "id":369,
+  "q":"In what decade was Gaddafi first accompanied by his female bodyguard?",
+  "ta":"1980s",
+  "entropy":0.08327721463918576
+ },
+ {
+  "id":370,
+  "q":"What year did Napoleon end of the War of the Fourth Coalition?",
+  "ta":"1807",
+  "entropy":0.0927249514441735
+ },
+ {
+  "id":371,
+  "q":"What year did the Prague Spring take place?",
+  "ta":"1968",
+  "entropy":4.2134198034884866e-06
+ },
+ {
+  "id":372,
+  "q":"The encounter with Arabic knowledge put Renaissance thinkers back in touch with the teachings of which ancient civilizations?",
+  "ta":"Greek and Roman",
+  "entropy":0.17028454025872877
+ },
+ {
+  "id":373,
+  "q":"What does IPA stand for?",
+  "ta":"International Phonetic Alphabet",
+  "entropy":0.08758051707712937
+ },
+ {
+  "id":374,
+  "q":"When did the Geneva Declaration of the Right of Children Act pass?",
+  "ta":"1924",
+  "entropy":0.004074342122466191
+ },
+ {
+  "id":375,
+  "q":"What year was the movie Frozen released?",
+  "ta":"2013",
+  "entropy":4.333668204067764e-06
+ },
+ {
+  "id":376,
+  "q":"Which two Japanese cities were hit with atomic bombs?",
+  "ta":"Hiroshima and Nagasaki",
+  "entropy":0.08027361178965652
+ },
+ {
+  "id":377,
+  "q":"When did Vincenzo Galilei die?",
+  "ta":"1591",
+  "entropy":0.03889460900256217
+ },
+ {
+  "id":378,
+  "q":"What do hunters of protected species require in all states?",
+  "ta":"a hunting license",
+  "entropy":0.15215906222793854
+ },
+ {
+  "id":379,
+  "q":"In what year did Baden, W\u00fcrttemberg-Baden, and W\u00fcrttemberg-Hohenzollern merge?",
+  "ta":"1952",
+  "entropy":0.0054822837472400295
+ },
+ {
+  "id":380,
+  "q":"What year did Armenia begin competiting in the Olympics seperate from the USSR?",
+  "ta":"1992",
+  "entropy":0.022462640283035986
+ },
+ {
+  "id":381,
+  "q":"What unique dairy cheese is produced in the Swiss valleys of Gruyeres?",
+  "ta":"Gruy\u00e8re",
+  "entropy":0.047379109866402536
+ },
+ {
+  "id":382,
+  "q":"What does Link transform into when he enters the Twilight Realm?",
+  "ta":"Wolf",
+  "entropy":0.5661837595949344
+ },
+ {
+  "id":383,
+  "q":"What special wooden utensils do many people use to eat Chinese takeout?",
+  "ta":"chopsticks",
+  "entropy":0.2417148641403418
+ },
+ {
+  "id":384,
+  "q":"The officials in Mexico reduced the price of what food from six cents to two cents per pound?",
+  "ta":"corn",
+  "entropy":0.3664385742794359
+ },
+ {
+  "id":385,
+  "q":"What are apps after the introduction of Windows 8 called?",
+  "ta":"Metro-style apps",
+  "entropy":0.5547362219985802
+ },
+ {
+  "id":386,
+  "q":"What year did the Crimean War begin?",
+  "ta":"1853",
+  "entropy":0.00017921724933217753
+ },
+ {
+  "id":387,
+  "q":"What non-English language influences the Miami dialect?",
+  "ta":"Spanish",
+  "entropy":0.30655519050112484
+ },
+ {
+  "id":388,
+  "q":"Phonology is generally considered a part of the theoretical side of what discipline?",
+  "ta":"linguistics",
+  "entropy":0.08546992976371887
+ },
+ {
+  "id":389,
+  "q":"What did the Satavahanas issue embossed with their king's head?",
+  "ta":"coins",
+  "entropy":0.4056146183105398
+ },
+ {
+  "id":390,
+  "q":"Of what nationality was John Wycliffe?",
+  "ta":"English",
+  "entropy":0.2726098192105394
+ },
+ {
+  "id":391,
+  "q":"What is caused by using or selling a patented invention without permission?",
+  "ta":"Patent infringement",
+  "entropy":0.21507307800328604
+ },
+ {
+  "id":392,
+  "q":"In which year did the Carnation Revolution take place?",
+  "ta":"1974",
+  "entropy":0.0010698359291949813
+ },
+ {
+  "id":393,
+  "q":"Who runs the public busses in Cork?",
+  "ta":"Bus \u00c9ireann",
+  "entropy":0.12697364033668518
+ },
+ {
+  "id":394,
+  "q":"In what year did the Erie Canal finish building?",
+  "ta":"1825",
+  "entropy":0.00019548331646949355
+ },
+ {
+  "id":395,
+  "q":"In which year did the Medieval Muslim scholar al-Baqillani die?",
+  "ta":"1013",
+  "entropy":0.255468916862268
+ },
+ {
+  "id":396,
+  "q":"The second Famicom controller lacked START and what other button?",
+  "ta":"SELECT",
+  "entropy":0.2182738374664938
+ },
+ {
+  "id":397,
+  "q":"when was the Federal Aviation Act passed?",
+  "ta":"1958",
+  "entropy":0.01102208136206952
+ },
+ {
+  "id":398,
+  "q":"When did New York City annex part of Pelham?",
+  "ta":"1895",
+  "entropy":0.11530145512526604
+ },
+ {
+  "id":399,
+  "q":"What is the only country where Sony has no rights to the Columbia label?",
+  "ta":"Japan",
+  "entropy":0.6507966947981666
+ },
+ {
+  "id":400,
+  "q":"Which country along with France contested England's claim to the Charleston region?",
+  "ta":"Spain",
+  "entropy":0.478218826194361
+ },
+ {
+  "id":401,
+  "q":"On what date was the original vernal equinox set?",
+  "ta":"21 March",
+  "entropy":0.0928934710685713
+ },
+ {
+  "id":402,
+  "q":"Who remarked about Alexander Pope playing Homer on a flageolet?",
+  "ta":"Samuel Johnson",
+  "entropy":0.2837934433212478
+ },
+ {
+  "id":403,
+  "q":"In which year did Alexander III die?",
+  "ta":"323 BC",
+  "entropy":0.12064166523929507
+ },
+ {
+  "id":404,
+  "q":"Predator and prey relationships that improve fitness for both species are classified as this type of relationship.",
+  "ta":"mutualism",
+  "entropy":0.18819484804181275
+ },
+ {
+  "id":405,
+  "q":"What other religion has history as being part of Presbyterian?",
+  "ta":"Christianity",
+  "entropy":0.6298146561351134
+ },
+ {
+  "id":406,
+  "q":"How many members are in the Knesset?",
+  "ta":"120",
+  "entropy":0.00010373412165958495
+ },
+ {
+  "id":407,
+  "q":"What kind of cultures were the Hemudu and Liangzhu?",
+  "ta":"Neolithic",
+  "entropy":0.25484433609484214
+ },
+ {
+  "id":408,
+  "q":"Water striders are part of what insect family?",
+  "ta":"Gerridae",
+  "entropy":0.028280226218062723
+ },
+ {
+  "id":409,
+  "q":"What does ATSC stand for?",
+  "ta":"Advanced Television Systems Committee",
+  "entropy":0.06912553353789345
+ },
+ {
+  "id":410,
+  "q":"What organization has said that there is no historical connection to association football with any other game outside of Europe?",
+  "ta":"FIFA",
+  "entropy":0.8671528930398003
+ },
+ {
+  "id":411,
+  "q":"In what year did Von Neumann become a naturalized citizen of US?",
+  "ta":"1937",
+  "entropy":0.126188876852253
+ },
+ {
+  "id":412,
+  "q":"Pinochet ruled what country?",
+  "ta":"Chile",
+  "entropy":0.0012012963200578868
+ },
+ {
+  "id":413,
+  "q":"When was the University of Berlin founded?",
+  "ta":"1810",
+  "entropy":0.015764648766468888
+ },
+ {
+  "id":414,
+  "q":"Which of Tuvalu's atolls is largest?",
+  "ta":"Funafuti",
+  "entropy":0.04497503801858919
+ },
+ {
+  "id":415,
+  "q":"What is the acronym for an organization that serves as an accreditation body for engineering schools?",
+  "ta":"ABET",
+  "entropy":0.016105791325990597
+ },
+ {
+  "id":416,
+  "q":"What region was the center of the Odrysian Kingdom?",
+  "ta":"Thrace",
+  "entropy":0.03890912547051589
+ },
+ {
+  "id":417,
+  "q":"What year did the Arthur Ravenel Jr. Bridge open?",
+  "ta":"2005",
+  "entropy":0.07521646007770276
+ },
+ {
+  "id":418,
+  "q":"What is the abbreviation for the United Nations' Advisory Committee on Administrative and Budgetary Questions?",
+  "ta":"ACABQ",
+  "entropy":0.12590479842784313
+ },
+ {
+  "id":419,
+  "q":"What is the name of the city formerly known as Calcutta?",
+  "ta":"Kolkata",
+  "entropy":0.06730760826253615
+ },
+ {
+  "id":420,
+  "q":"What city's blues style produced hard rock precursors in electric blues?",
+  "ta":"Memphis",
+  "entropy":0.6946576482809612
+ },
+ {
+  "id":421,
+  "q":"Insect's wings fold flat over their what?",
+  "ta":"abdomen",
+  "entropy":0.32201947419992344
+ },
+ {
+  "id":422,
+  "q":"Who is the main character in Taxi Driver?",
+  "ta":"Travis Bickle",
+  "entropy":0.1382105617613292
+ },
+ {
+  "id":423,
+  "q":"Which major political figure condemned The Times in 1944 for not supporting the British Army?",
+  "ta":"Winston Churchill",
+  "entropy":0.23415803813279662
+ },
+ {
+  "id":424,
+  "q":"What counterpart of earlywood are scientists still trying to explain the formation of?",
+  "ta":"latewood",
+  "entropy":0.2752861707378663
+ },
+ {
+  "id":425,
+  "q":"In what year did the most polled American support capital punishment?",
+  "ta":"1994",
+  "entropy":0.06409438323265754
+ },
+ {
+  "id":426,
+  "q":"What style of architecture did Gothic architecture evolve from?",
+  "ta":"Romanesque architecture",
+  "entropy":0.06780147063028287
+ },
+ {
+  "id":427,
+  "q":"What is the phenomenon that shows that the French have less heart disease, even though they eat more animal fat?",
+  "ta":"the French paradox",
+  "entropy":0.3164457769814368
+ },
+ {
+  "id":428,
+  "q":"What is the Dutch language officially called in the Netherlands?",
+  "ta":"Nederlands",
+  "entropy":0.14282751443486127
+ },
+ {
+  "id":429,
+  "q":"What company bought RapidMind in 2009?",
+  "ta":"Intel",
+  "entropy":0.6194781579751824
+ },
+ {
+  "id":430,
+  "q":"What is another name for the Eastern Roman Empire?",
+  "ta":"Byzantine Empire",
+  "entropy":0.12709842259771825
+ },
+ {
+  "id":431,
+  "q":"According to a school examiner, Napoleon was best at which academic subject?",
+  "ta":"mathematics",
+  "entropy":0.6980204057608209
+ },
+ {
+  "id":432,
+  "q":"When did UNESCO make Boudhanath a World Heritage Site?",
+  "ta":"1979",
+  "entropy":0.08470257163691346
+ },
+ {
+  "id":433,
+  "q":"What search engine company giant has Sony sent requests to regarding content on a website?",
+  "ta":"Google",
+  "entropy":0.2991552451311963
+ },
+ {
+  "id":434,
+  "q":"In the 2014 Press Freedom Index, what organization ranked the media environment in Eritrea as the worse of 178 countries?",
+  "ta":"Reporters Without Borders",
+  "entropy":0.08377076000300088
+ },
+ {
+  "id":435,
+  "q":"What language began to supersede Catalan?",
+  "ta":"Spanish",
+  "entropy":0.36700304510466325
+ },
+ {
+  "id":436,
+  "q":"When was the Treaty of Kyakhta written?",
+  "ta":"1727",
+  "entropy":0.07878577252005509
+ },
+ {
+  "id":437,
+  "q":"What is the common name for William of Ockham's principle of parsimony?",
+  "ta":"Occam's razor",
+  "entropy":0.012159047686952862
+ },
+ {
+  "id":438,
+  "q":"When did Weiss and Cropanzano publish their work?",
+  "ta":"1996",
+  "entropy":0.016305542756246467
+ },
+ {
+  "id":439,
+  "q":"What handwriting art form was taught in the early madaris?",
+  "ta":"calligraphy",
+  "entropy":0.3441120861171488
+ },
+ {
+  "id":440,
+  "q":"What kind of metamorphosis do hemimetabolous insects undergo?",
+  "ta":"incomplete",
+  "entropy":0.4790400233799417
+ },
+ {
+  "id":441,
+  "q":"What is the most common green chemical found in nature?",
+  "ta":"Chlorophyll",
+  "entropy":0.13082784535249717
+ },
+ {
+  "id":442,
+  "q":"What decade saw the birth of the soft adult contemporary format?",
+  "ta":"1970s",
+  "entropy":0.04096605826760327
+ },
+ {
+  "id":443,
+  "q":"Drosophila has helped develop principles in what kind of linkage?",
+  "ta":"genetic",
+  "entropy":0.480179638838471
+ },
+ {
+  "id":444,
+  "q":"What year was Albert Edward, Queen Victoria's first born son born? ",
+  "ta":"1841",
+  "entropy":0.00855257560132339
+ },
+ {
+  "id":445,
+  "q":"Who introduced the first quantized model of the atom?",
+  "ta":"Niels Bohr",
+  "entropy":0.02527396342898469
+ },
+ {
+  "id":446,
+  "q":"Who was the guitarist for the band Cream?",
+  "ta":"Eric Clapton",
+  "entropy":0.008673491433986576
+ },
+ {
+  "id":447,
+  "q":"In what year did Universal make a film version of Dracula?",
+  "ta":"1931",
+  "entropy":0.0336099452171696
+ },
+ {
+  "id":448,
+  "q":"What shows that the conservation of energy is a mathematical consequence of translational symmetry of time?",
+  "ta":"Noether's theorem",
+  "entropy":0.2099733220507883
+ },
+ {
+  "id":449,
+  "q":"Which town is Sicily's primary industrial and commercial center?",
+  "ta":"Palermo",
+  "entropy":0.07780491342999991
+ },
+ {
+  "id":450,
+  "q":"What is the theological study of Mary called ?",
+  "ta":"Mariology",
+  "entropy":0.15050227641517822
+ },
+ {
+  "id":451,
+  "q":"Who was the first women to serve on the Australian Cabinet?",
+  "ta":"Dame Enid Lyons",
+  "entropy":0.3112243749084791
+ },
+ {
+  "id":452,
+  "q":"Where did British writer Lawrence Durrell reside from 1952-1956?",
+  "ta":"Cyprus",
+  "entropy":0.6774560543057674
+ },
+ {
+  "id":453,
+  "q":"What state is Raleigh the capital of?",
+  "ta":"North Carolina",
+  "entropy":0.0004438259197562072
+ },
+ {
+  "id":454,
+  "q":"Who is Beyonc\u00e9's alter ego?",
+  "ta":"Sasha Fierce",
+  "entropy":0.05141660275426351
+ },
+ {
+  "id":455,
+  "q":"What is the maximum number of players able to be registered to a Premier League team?",
+  "ta":"25",
+  "entropy":0.13358775327364608
+ },
+ {
+  "id":456,
+  "q":"Up until 2011, who manufactured sodium thiopental?",
+  "ta":"Hospira",
+  "entropy":0.39992880707774847
+ },
+ {
+  "id":457,
+  "q":"In what year did the Brooklyn Bridge cease to be the world's longest suspension bridge?",
+  "ta":"1903",
+  "entropy":0.09421263928662658
+ },
+ {
+  "id":458,
+  "q":"On which river is the Three Gorges Dam built?",
+  "ta":"Yangtze River",
+  "entropy":0.06074185823420262
+ },
+ {
+  "id":459,
+  "q":"What Univesity located outside of Boston still holds a large presence in the city?",
+  "ta":"Harvard University",
+  "entropy":0.09289574964913402
+ },
+ {
+  "id":460,
+  "q":"When did Barcelona become the first Spanish team to win the treble competitions?",
+  "ta":"2009",
+  "entropy":0.047290862655560886
+ },
+ {
+  "id":461,
+  "q":"When were the 3 new cemeteries open?",
+  "ta":"1804",
+  "entropy":0.5548988254728418
+ },
+ {
+  "id":462,
+  "q":"Which item that poachers kill elephants for can be obtained in CAR?",
+  "ta":"ivory",
+  "entropy":0.24326726474402213
+ },
+ {
+  "id":463,
+  "q":"How many atolls are part of the Marshall Islands?",
+  "ta":"29",
+  "entropy":0.09807151400427452
+ },
+ {
+  "id":464,
+  "q":"Konrad Zuse was an engineer with what nationality?",
+  "ta":"German",
+  "entropy":0.023171729203588502
+ },
+ {
+  "id":465,
+  "q":"What religious group was exempt from sacrifices?",
+  "ta":"Jews",
+  "entropy":0.7994239464656413
+ },
+ {
+  "id":466,
+  "q":"In which Indian city is the Siri Fort Sports Complex located?",
+  "ta":"New Delhi",
+  "entropy":0.1787927688253743
+ },
+ {
+  "id":467,
+  "q":"What chemical weapon did Libya start making in 1987?",
+  "ta":"mustard gas",
+  "entropy":0.08367000201693843
+ },
+ {
+  "id":468,
+  "q":"What year did the Saint Helena Constitution officially take effect?",
+  "ta":"1989",
+  "entropy":0.07342077372329307
+ },
+ {
+  "id":469,
+  "q":"What is the most famous mineral that is artificially added that prevents goiter?",
+  "ta":"iodine",
+  "entropy":0.030268767441267764
+ },
+ {
+  "id":470,
+  "q":"What is the name of a former Asian Portuguese colony?",
+  "ta":"Macau",
+  "entropy":0.01504600776034845
+ },
+ {
+  "id":471,
+  "q":"What is knon as when you are  unable to eat unfermented milk-based foods?",
+  "ta":"lactose intolerance",
+  "entropy":0.10930080159823208
+ },
+ {
+  "id":472,
+  "q":"The Scorpions hailed from what country?",
+  "ta":"Germany",
+  "entropy":0.006100030520742144
+ },
+ {
+  "id":473,
+  "q":"In what borough is Fort Hamilton located?",
+  "ta":"Brooklyn",
+  "entropy":0.46327075630984627
+ },
+ {
+  "id":474,
+  "q":"Which country had successful public analog HDTV broadcasting?",
+  "ta":"Japan",
+  "entropy":0.21526455223514293
+ },
+ {
+  "id":475,
+  "q":"What property of copper increases the efficiency of electrical motors?",
+  "ta":"conductivity",
+  "entropy":0.21887021425811268
+ },
+ {
+  "id":476,
+  "q":"In what year was Charles Burney's A General History of Music: From the Earliest Ages to the Present Period published?",
+  "ta":"1776",
+  "entropy":0.08756920803342794
+ },
+ {
+  "id":477,
+  "q":"Who was the main character of 'Bonfire of the Vanities'?",
+  "ta":"Sherman McCoy",
+  "entropy":0.026476435375587186
+ },
+ {
+  "id":478,
+  "q":"Who founded Philadelphia?",
+  "ta":"William Penn",
+  "entropy":0.16285223428478565
+ },
+ {
+  "id":479,
+  "q":"One form of corruption involves the hiring of family members, which is called what?",
+  "ta":"nepotism",
+  "entropy":0.01627195860736495
+ },
+ {
+  "id":480,
+  "q":"What was the capital of the Nabatean Kingdom?",
+  "ta":"Petra",
+  "entropy":0.038737599431649776
+ },
+ {
+  "id":481,
+  "q":"When was Liverpool and Manchester removed from Lancashire boundaries?",
+  "ta":"1974",
+  "entropy":0.000543854391535667
+ },
+ {
+  "id":482,
+  "q":"To what world organization does Tuvalu belong?",
+  "ta":"United Nations",
+  "entropy":0.12538549479890393
+ },
+ {
+  "id":483,
+  "q":"What country is Valencia in?",
+  "ta":"Spain",
+  "entropy":0.26932324852726997
+ },
+ {
+  "id":484,
+  "q":"What sector has expanded radiply by selling outsourcing services to North America and Europe?",
+  "ta":"information technology (IT)",
+  "entropy":0.2791445805108648
+ },
+ {
+  "id":485,
+  "q":"What year was the Federal Civil Rights Act?",
+  "ta":"1964",
+  "entropy":0.005217500147125231
+ },
+ {
+  "id":486,
+  "q":"What is the term for checks and balances in a political system?",
+  "ta":"separation of powers",
+  "entropy":0.19032705784619172
+ },
+ {
+  "id":487,
+  "q":"In addition to Polish and French, what other language has numerous biogrpahies of Chopin?",
+  "ta":"English",
+  "entropy":0.46005586382242053
+ },
+ {
+  "id":488,
+  "q":"When did Brunei get its independence?",
+  "ta":"1984",
+  "entropy":0.17951874092100356
+ },
+ {
+  "id":489,
+  "q":"In what year was the Catholic-Orthodox joint declaration read?",
+  "ta":"1965",
+  "entropy":0.024835103803828477
+ },
+ {
+  "id":490,
+  "q":"What year was Spielberg hired to direct one of the segments for \"Night Gallery\"?",
+  "ta":"1969",
+  "entropy":0.028765490290473743
+ },
+ {
+  "id":491,
+  "q":"In what year did the English Peasants' Revolt occur?",
+  "ta":"1381",
+  "entropy":1.1155639135452019e-05
+ },
+ {
+  "id":492,
+  "q":"In what year was Broz born?",
+  "ta":"1892",
+  "entropy":0.0011457566926837898
+ },
+ {
+  "id":493,
+  "q":"What sport do the Miami Heat play?",
+  "ta":"Basketball",
+  "entropy":0.05032411954840791
+ },
+ {
+  "id":494,
+  "q":"In which state is Dell the sixth largest company?",
+  "ta":"Texas",
+  "entropy":0.01280868203114101
+ },
+ {
+  "id":495,
+  "q":"In what year were the Australian Democrats founded?",
+  "ta":"1977",
+  "entropy":0.059235080689879926
+ },
+ {
+  "id":496,
+  "q":"What year was the very first publication of The Times?",
+  "ta":"1785",
+  "entropy":0.00889940428781551
+ },
+ {
+  "id":497,
+  "q":"Is the University of Melbourne a public or private institution?",
+  "ta":"public",
+  "entropy":0.3001704378377798
+ },
+ {
+  "id":498,
+  "q":"What year did Pop Idol make its television debut?",
+  "ta":"2001",
+  "entropy":0.03639283442486201
+ },
+ {
+  "id":499,
+  "q":"When was the first typewritter with a shift key created?",
+  "ta":"1878",
+  "entropy":0.21173431958242772
+ },
+ {
+  "id":500,
+  "q":"What modern-day country is South-West Africa?",
+  "ta":"Namibia",
+  "entropy":0.12344093071765702
+ },
+ {
+  "id":501,
+  "q":"What year did the intercommunal violence between Greek and Cypriots occur?",
+  "ta":"1963",
+  "entropy":0.12052254481048236
+ },
+ {
+  "id":502,
+  "q":"What school is Philip Hamburger associated with?",
+  "ta":"Columbia Law school",
+  "entropy":0.1183621215650079
+ },
+ {
+  "id":503,
+  "q":"What year did the US enter World War I?",
+  "ta":"1917",
+  "entropy":8.164749959505813e-08
+ },
+ {
+  "id":504,
+  "q":"In what year did the Puritans survey New Haven Harbor?",
+  "ta":"1637",
+  "entropy":0.06072808288315502
+ },
+ {
+  "id":505,
+  "q":"Who was the god of wine?",
+  "ta":"Dionysus",
+  "entropy":0.07756662950996406
+ },
+ {
+  "id":506,
+  "q":"What company is Kotick the CEO of?",
+  "ta":"Activision Blizzard",
+  "entropy":0.22733222890769825
+ },
+ {
+  "id":507,
+  "q":"In what year was Henri IV assassinated?",
+  "ta":"1610",
+  "entropy":9.11770455660395e-05
+ },
+ {
+  "id":508,
+  "q":"What religion did William Penn practice?",
+  "ta":"Quaker",
+  "entropy":0.19583785513520194
+ },
+ {
+  "id":509,
+  "q":"What team did favorite play Luis Figo leave Barcelona to join?",
+  "ta":"Real Madrid",
+  "entropy":0.3082985119792866
+ },
+ {
+  "id":510,
+  "q":"What was the first fossil to display both clearly traditional reptilian characteristics?",
+  "ta":"Archaeopteryx",
+  "entropy":0.23148760197162346
+ },
+ {
+  "id":511,
+  "q":"When did Nigeria get independence?",
+  "ta":"1960",
+  "entropy":0.001117161856794258
+ },
+ {
+  "id":512,
+  "q":"At what point were all members of the household named on a census?",
+  "ta":"1850",
+  "entropy":0.1665568998270682
+ },
+ {
+  "id":513,
+  "q":"When was Houston founded?",
+  "ta":"1836",
+  "entropy":0.01454222859701355
+ },
+ {
+  "id":514,
+  "q":"How many people died on the General Slocum?",
+  "ta":"1,021",
+  "entropy":0.010604183172002981
+ },
+ {
+  "id":515,
+  "q":"In what year did the Dutch buy Manhattan?",
+  "ta":"1626",
+  "entropy":0.06611119635967323
+ },
+ {
+  "id":516,
+  "q":"When was New Zealand discovered by the Dutch?",
+  "ta":"1642",
+  "entropy":0.0008301336270618054
+ },
+ {
+  "id":517,
+  "q":"Which mathematical figure did Archimedes approximate?",
+  "ta":"Pi",
+  "entropy":0.547575415308131
+ },
+ {
+  "id":518,
+  "q":"Generally speaking, what is the earliest decade represented by the \"oldies\" on soft AC stations?",
+  "ta":"1960s",
+  "entropy":0.0010161147469958359
+ },
+ {
+  "id":519,
+  "q":"How many PlayStation 3 units had been purchased as of early 2016?",
+  "ta":"85 million",
+  "entropy":0.10728146377955028
+ },
+ {
+  "id":520,
+  "q":"What is an integral part of the Alpine economy?",
+  "ta":"tourism",
+  "entropy":0.44300113587971895
+ },
+ {
+  "id":521,
+  "q":"What actor performed the role of Archie Bunker?",
+  "ta":"Carroll O'Connor",
+  "entropy":0.0837384298890511
+ },
+ {
+  "id":522,
+  "q":"What year did Tajikistan become an independant nation?",
+  "ta":"1991",
+  "entropy":0.16662314873470066
+ },
+ {
+  "id":523,
+  "q":"During what decade were musicians like Al Jarreau and Luther Vandross notably successful?",
+  "ta":"1980s",
+  "entropy":0.05657508763419254
+ },
+ {
+  "id":524,
+  "q":"What year were the Oaths of Strasbourg written?",
+  "ta":"842",
+  "entropy":0.18099246696461646
+ },
+ {
+  "id":525,
+  "q":"When did Geneva convert to Protestantism?",
+  "ta":"1536",
+  "entropy":0.07766842503857649
+ },
+ {
+  "id":526,
+  "q":"What term refers to the legislature of the Isle of man?",
+  "ta":"Tynwald",
+  "entropy":0.08821942631948991
+ },
+ {
+  "id":527,
+  "q":"Who commissioned the Aeneid according to Propertius?",
+  "ta":"Augustus",
+  "entropy":0.44212390176253547
+ },
+ {
+  "id":528,
+  "q":"When did students protest for political reforms?",
+  "ta":"1968",
+  "entropy":0.2564957207282403
+ },
+ {
+  "id":529,
+  "q":"Greece's climate is mainly of what type?",
+  "ta":"Mediterranean",
+  "entropy":0.04362864121612111
+ },
+ {
+  "id":530,
+  "q":"When did Archimedes die?",
+  "ta":"212 BC",
+  "entropy":0.07918739042329694
+ },
+ {
+  "id":531,
+  "q":"Who discovered morphine?",
+  "ta":"Friedrich Sert\u00fcrner",
+  "entropy":0.11616253584969342
+ },
+ {
+  "id":532,
+  "q":"Where did Kerry go to college?",
+  "ta":"Yale University",
+  "entropy":0.39623808553580814
+ },
+ {
+  "id":533,
+  "q":"How many people could the Gemini project carry?",
+  "ta":"2",
+  "entropy":0.09516010173190152
+ },
+ {
+  "id":534,
+  "q":"when was mr. fingers' \"can you feel it?\" released?",
+  "ta":"1986",
+  "entropy":0.30283746276102663
+ },
+ {
+  "id":535,
+  "q":"What is the matriarchal brogue of Burma that became the countries' standard vernacular ?",
+  "ta":"Burmese",
+  "entropy":0.23447418503610176
+ },
+ {
+  "id":536,
+  "q":"As a result of what war were many new temples built by victorious generals?",
+  "ta":"Punic Wars",
+  "entropy":0.3191541396607858
+ },
+ {
+  "id":537,
+  "q":"When did Bernard of Clairvaux die?",
+  "ta":"1153",
+  "entropy":0.1702224381085137
+ },
+ {
+  "id":538,
+  "q":"When did Rodolphe T\u00f6pffer create cartoons?",
+  "ta":"1830s",
+  "entropy":0.18686517012837295
+ },
+ {
+  "id":539,
+  "q":"What involves encoding information using fewer bits than the original representation?",
+  "ta":"data compression",
+  "entropy":0.2924824555873279
+ },
+ {
+  "id":540,
+  "q":"What quality of silicate glass allows it to be used for windows?",
+  "ta":"transparency",
+  "entropy":0.4194706774863873
+ },
+ {
+  "id":541,
+  "q":"the Basilica di San Frediano in Lucca has a large golden mosaic facade depicting which figure?",
+  "ta":"Christ",
+  "entropy":0.7537565799959476
+ },
+ {
+  "id":542,
+  "q":"From whom did Britain retake the Falkland Islands?",
+  "ta":"Argentina",
+  "entropy":0.3810245837091058
+ },
+ {
+  "id":543,
+  "q":"When did the Romans make Christianity their official religion?",
+  "ta":"380 AD",
+  "entropy":0.11771201044227778
+ },
+ {
+  "id":544,
+  "q":"Where did Britain switch to sending their convicts after the loss of the American colonies?",
+  "ta":"Australia",
+  "entropy":0.4425122797896442
+ },
+ {
+  "id":545,
+  "q":"In what year did Eisenhower's presidency begin?",
+  "ta":"1953",
+  "entropy":0.00014650179781446193
+ },
+ {
+  "id":546,
+  "q":"What types of cameras have proven to be much more sensitive to light than film?",
+  "ta":"Digital cameras",
+  "entropy":0.09879042214657219
+ },
+ {
+  "id":547,
+  "q":"When did Djibouti achieve independence?",
+  "ta":"1977",
+  "entropy":0.07945151618264602
+ },
+ {
+  "id":548,
+  "q":"What hardwood that starts with the letter \"O\" would have pores?",
+  "ta":"oak",
+  "entropy":0.07246745074549064
+ },
+ {
+  "id":549,
+  "q":"Who founded Eastern Wu?",
+  "ta":"Sun Quan",
+  "entropy":0.299703390259144
+ },
+ {
+  "id":550,
+  "q":"Which city had the nations first zoo?",
+  "ta":"Philadelphia",
+  "entropy":0.4246535328189021
+ },
+ {
+  "id":551,
+  "q":"What was the nationality of historian Henri Pirenne?",
+  "ta":"Belgian",
+  "entropy":0.6312154531234583
+ },
+ {
+  "id":552,
+  "q":"What language was commonly used in scholarly mathematical writings prior to the 19th century?",
+  "ta":"Latin",
+  "entropy":0.21554711816455446
+ },
+ {
+  "id":553,
+  "q":"Paul Stanley and Gene Simmons are members of what musical group?",
+  "ta":"Kiss",
+  "entropy":0.29739183545652237
+ },
+ {
+  "id":554,
+  "q":"Which two members of Queen performed together at several charity concerts?",
+  "ta":"Brian May and Roger Taylor",
+  "entropy":0.13871782104196406
+ },
+ {
+  "id":555,
+  "q":"In what year did the papacy return to Rome?",
+  "ta":"1378",
+  "entropy":0.05693506676716426
+ },
+ {
+  "id":556,
+  "q":"When did the US begin to take census?",
+  "ta":"1790",
+  "entropy":0.0004606409350928941
+ },
+ {
+  "id":557,
+  "q":"Unionists in Northern Ireland want to remain part of which country?",
+  "ta":"United Kingdom",
+  "entropy":0.04345020645246121
+ },
+ {
+  "id":558,
+  "q":"Who has congress delegated the responsibility of establishing the rules of conduct for the courts to? ",
+  "ta":"the Supreme Court",
+  "entropy":0.36563697592939987
+ },
+ {
+  "id":559,
+  "q":"What is the name of Northwestern's main student newspaper?",
+  "ta":"The Daily Northwestern",
+  "entropy":0.14812627588294944
+ },
+ {
+  "id":560,
+  "q":"When was ENIAC fully operational?",
+  "ta":"1945",
+  "entropy":0.005174343878235009
+ },
+ {
+  "id":561,
+  "q":"What instrument did Chopin's mother teach at the boarding house?",
+  "ta":"piano",
+  "entropy":0.2214573467783953
+ },
+ {
+  "id":562,
+  "q":"What lake is to the east of Seattle?",
+  "ta":"Lake Washington",
+  "entropy":0.06284215889720988
+ },
+ {
+  "id":563,
+  "q":"The fashion capital of the world is what city in the US?",
+  "ta":"New York City",
+  "entropy":0.0040170815691821255
+ },
+ {
+  "id":564,
+  "q":"Knighthood is given by being dubbed with what object?",
+  "ta":"a sword",
+  "entropy":0.3372653331621354
+ },
+ {
+  "id":565,
+  "q":"In which year did Poland join NATO?",
+  "ta":"1999",
+  "entropy":0.0782734336820633
+ },
+ {
+  "id":566,
+  "q":"In what year was Descartes' Discourse on Method published?",
+  "ta":"1637",
+  "entropy":1.4869062882175283e-05
+ },
+ {
+  "id":567,
+  "q":"What are the last surviving dinosaurs, according o the fossil record?",
+  "ta":"birds",
+  "entropy":0.8329799820899373
+ },
+ {
+  "id":568,
+  "q":"In what year did the first scientific and literary journal appear?",
+  "ta":"1665",
+  "entropy":0.000707905861748109
+ },
+ {
+  "id":569,
+  "q":"Some people feel that corruption actually reduces costs because it cuts what?",
+  "ta":"bureaucracy",
+  "entropy":0.5134282844365592
+ },
+ {
+  "id":570,
+  "q":"When was the Battle of Leuctra?",
+  "ta":"371 BC",
+  "entropy":0.025142833340841313
+ },
+ {
+  "id":571,
+  "q":"Name an example of an early stem-bird.",
+  "ta":"Archaeopteryx",
+  "entropy":0.0175118709392197
+ },
+ {
+  "id":572,
+  "q":"What is OAS?",
+  "ta":"Organization of American States",
+  "entropy":0.05609308328560902
+ },
+ {
+  "id":573,
+  "q":"What year did the Luftwaffe destroy Rotterdam center?",
+  "ta":"1940",
+  "entropy":3.901651116613157e-05
+ },
+ {
+  "id":574,
+  "q":"When was the 2nd edition of Burke's book published?",
+  "ta":"1757",
+  "entropy":0.233216861735532
+ },
+ {
+  "id":575,
+  "q":"How much were statutory damages raised by?",
+  "ta":"50%",
+  "entropy":0.1403120239298932
+ },
+ {
+  "id":576,
+  "q":"What institution does James Liebman work for?",
+  "ta":"Columbia Law School",
+  "entropy":0.16814866037816564
+ },
+ {
+  "id":577,
+  "q":"Which social media company proclaimed Beyonce fans are know as the Bey Hive?",
+  "ta":"Twitter",
+  "entropy":0.3673528769383063
+ },
+ {
+  "id":578,
+  "q":"Along with manors, where did peasants in the High Middle Ages often live?",
+  "ta":"villages",
+  "entropy":0.3608653665260941
+ },
+ {
+  "id":579,
+  "q":"What year was Britain and allies victorious in the war?",
+  "ta":"1945",
+  "entropy":0.011283440474289249
+ },
+ {
+  "id":580,
+  "q":"What is the name of the dog with three heads in Greek mythology?",
+  "ta":"Cerberus",
+  "entropy":0.218022856044256
+ },
+ {
+  "id":581,
+  "q":"What country helped North Korea invade South Korea?",
+  "ta":"China",
+  "entropy":0.6430468617771344
+ },
+ {
+  "id":582,
+  "q":"What mountain in Tennessee is the Appalachian Trail's highest point?",
+  "ta":"Clingmans Dome",
+  "entropy":0.14508795669573837
+ },
+ {
+  "id":583,
+  "q":"A keyboard is what type of peripheral device?",
+  "ta":"input",
+  "entropy":0.080268939494431
+ },
+ {
+  "id":584,
+  "q":"Sicily and Palermo became part of what Kingdom in 1861?",
+  "ta":"Kingdom of Italy",
+  "entropy":0.19845096176793695
+ },
+ {
+  "id":585,
+  "q":"Which newspaper revealed the Terrorist Finance Tracking Program?",
+  "ta":"The New York Times",
+  "entropy":0.253729782166509
+ },
+ {
+  "id":586,
+  "q":"When was Disraeli returned to office?",
+  "ta":"1874",
+  "entropy":0.03934035447610273
+ },
+ {
+  "id":587,
+  "q":"What percent of applicants were admitted to Olin Business School in 2007? ",
+  "ta":"14%",
+  "entropy":0.590228059755699
+ },
+ {
+  "id":588,
+  "q":"What year did Mt St. Helens erupt causing devastating damage?",
+  "ta":"1980",
+  "entropy":6.098861503549943e-07
+ },
+ {
+  "id":589,
+  "q":"When did Kublai Khan conquer the song dynasty?  ",
+  "ta":"1279",
+  "entropy":0.021014327240773865
+ },
+ {
+  "id":590,
+  "q":"In what year did the United states bomb Libya?",
+  "ta":"1986",
+  "entropy":0.0042767305131695575
+ },
+ {
+  "id":591,
+  "q":"What economic philosophy was associated with the West?",
+  "ta":"capitalism",
+  "entropy":0.2686563439744435
+ },
+ {
+  "id":592,
+  "q":"In what year was the value E associated by Einstein with quantum theories of energy?",
+  "ta":"1905",
+  "entropy":0.00011544704786942794
+ },
+ {
+  "id":593,
+  "q":"Most television sets sold since what year have an ATSC tuner?",
+  "ta":"2009",
+  "entropy":0.04178756168675986
+ },
+ {
+  "id":594,
+  "q":"What are the units called that traditional phonology studies?",
+  "ta":"phonemes",
+  "entropy":0.3319985378850247
+ },
+ {
+  "id":595,
+  "q":"What are the people who live in Hyderabad called?",
+  "ta":"Hyderabadi",
+  "entropy":0.14589679137467038
+ },
+ {
+  "id":596,
+  "q":"Which medium was chapter based like DVD format, Laserdisc or VHS?",
+  "ta":"LaserDisc",
+  "entropy":0.18967026763615985
+ },
+ {
+  "id":597,
+  "q":"What country is Nicobar Island apart of?",
+  "ta":"India",
+  "entropy":0.2544397361253125
+ },
+ {
+  "id":598,
+  "q":"What does the acronym NCAA stand for?",
+  "ta":"National Collegiate Athletic Association",
+  "entropy":0.002729876349400099
+ },
+ {
+  "id":599,
+  "q":"Who was Bush's running mate?",
+  "ta":"Dick Cheney",
+  "entropy":0.3184276118989662
+ },
+ {
+  "id":600,
+  "q":"What year are dogs first listed in Systema Naturae?",
+  "ta":"1758",
+  "entropy":0.047368272350077636
+ },
+ {
+  "id":601,
+  "q":"In ethnic classification for the U.S. Census, What option do respondents have other than not Hispanic or Latino?",
+  "ta":"Hispanic or Latino",
+  "entropy":0.2693706214997893
+ },
+ {
+  "id":602,
+  "q":"When did the Qing surrender to the British?",
+  "ta":"1842",
+  "entropy":0.10103197058877084
+ },
+ {
+  "id":603,
+  "q":"What president authorized the creation of the intelligence service?",
+  "ta":"Franklin D. Roosevelt",
+  "entropy":0.06793733712093074
+ },
+ {
+  "id":604,
+  "q":"What country was the top producer of copper in 2005?",
+  "ta":"Chile",
+  "entropy":0.33521972092954366
+ },
+ {
+  "id":605,
+  "q":"Who found the Archaemenid Empire in 550 BC?",
+  "ta":"Cyrus the Great",
+  "entropy":0.02283499851585114
+ },
+ {
+  "id":606,
+  "q":"In 2008, Melbourne overtook what city with the amount of money that domestic tourists spent in the city?",
+  "ta":"Sydney",
+  "entropy":0.5195823947390398
+ },
+ {
+  "id":607,
+  "q":"Which country's government wanted Samoa to grow bananas for them?",
+  "ta":"New Zealand",
+  "entropy":0.29351005494993554
+ },
+ {
+  "id":608,
+  "q":"Who wrote a book describing a cold region in 350 B.C.?",
+  "ta":"Aristotle",
+  "entropy":0.7190736111107493
+ },
+ {
+  "id":609,
+  "q":"What city in Scotland would you visit to see the Millennium clock tower?",
+  "ta":"Edinburgh",
+  "entropy":0.02507724990165137
+ },
+ {
+  "id":610,
+  "q":"Which two consecutive Bond films did Mendes direct?",
+  "ta":"Skyfall and Spectre",
+  "entropy":0.16804550108785096
+ },
+ {
+  "id":611,
+  "q":"What is Brazil's Supreme Court called?",
+  "ta":"Supremo Tribunal Federal",
+  "entropy":0.14427744477048687
+ },
+ {
+  "id":612,
+  "q":"What municipality serves as the seat of Government for India?",
+  "ta":"New Delhi",
+  "entropy":0.16736610975994357
+ },
+ {
+  "id":613,
+  "q":"Of the 16 satellites launched for the BeiDou-2 system, how many are operational?",
+  "ta":"14",
+  "entropy":0.3764682653696241
+ },
+ {
+  "id":614,
+  "q":"What's the German word for \"seven\"?",
+  "ta":"sieben",
+  "entropy":0.08834558071091013
+ },
+ {
+  "id":615,
+  "q":"What team beat Arsenal to win the 2006 UEFA Champions League?",
+  "ta":"Barcelona",
+  "entropy":0.887355512073791
+ },
+ {
+  "id":616,
+  "q":"Some seabird species only come ashore for what purpose?",
+  "ta":"to breed",
+  "entropy":0.2739423211117433
+ },
+ {
+  "id":617,
+  "q":"In what year did the fall of Constantinople happen? ",
+  "ta":"1453",
+  "entropy":4.9950041440301785e-08
+ },
+ {
+  "id":618,
+  "q":"When did the implementers receive a Nobel Prize for making the transistor?",
+  "ta":"1956",
+  "entropy":0.01747825628075814
+ },
+ {
+  "id":619,
+  "q":"Many insects are what to the environment?",
+  "ta":"beneficial",
+  "entropy":0.3652481568762247
+ },
+ {
+  "id":620,
+  "q":"What is the study of the chemicals that plants produce?",
+  "ta":"Phytochemistry",
+  "entropy":0.20037306817795641
+ },
+ {
+  "id":621,
+  "q":"What was Jane Stirling's national heritage?",
+  "ta":"Scottish",
+  "entropy":0.49091808940028675
+ },
+ {
+  "id":622,
+  "q":"What nationality was Evlija Chelebija?",
+  "ta":"Turkish",
+  "entropy":0.5867977794322747
+ },
+ {
+  "id":623,
+  "q":"What's another name for Old Frisian?",
+  "ta":"Anglo-Frisian",
+  "entropy":0.24993211020878167
+ },
+ {
+  "id":624,
+  "q":"Yale claim to have the oldest college art museum in the United States, what is the name of the place?",
+  "ta":"Yale University Art Gallery",
+  "entropy":0.10878712823974619
+ },
+ {
+  "id":625,
+  "q":"What decade did House music first develop?",
+  "ta":"1980s",
+  "entropy":0.0006201953362626072
+ },
+ {
+  "id":626,
+  "q":"In what region of modern-day France did the Vikings settle?",
+  "ta":"Normandy",
+  "entropy":0.037698457150551645
+ },
+ {
+  "id":627,
+  "q":"In what year did the Endangered Species Act become law?",
+  "ta":"1973",
+  "entropy":5.368479737326008e-05
+ },
+ {
+  "id":628,
+  "q":"What type of language is Catalan?",
+  "ta":"Romance language",
+  "entropy":0.2883247668115356
+ },
+ {
+  "id":629,
+  "q":"What does \"ROIC\" stand for?",
+  "ta":"return on invested capital",
+  "entropy":0.16859584579009917
+ },
+ {
+  "id":630,
+  "q":"What century produced the first Russian univeristy, library, theatre, public museum, and independent press?",
+  "ta":"18th century",
+  "entropy":0.15589699823411454
+ },
+ {
+  "id":631,
+  "q":"What sign of TB infection would a lab be looking for in a sputum culture?",
+  "ta":"acid-fast bacilli",
+  "entropy":0.07425056222667822
+ },
+ {
+  "id":632,
+  "q":"How many batters did Kerry Wood strike out against Houston?",
+  "ta":"20",
+  "entropy":0.061919488176189315
+ },
+ {
+  "id":633,
+  "q":"Who leads the nation in solar energy use?",
+  "ta":"Israel",
+  "entropy":0.9519058555713312
+ },
+ {
+  "id":634,
+  "q":"What year did the International Astronomical Union define the word planet? ",
+  "ta":"2006",
+  "entropy":4.739730109212464e-06
+ },
+ {
+  "id":635,
+  "q":"When was the Treaty of Alliance with France signed? ",
+  "ta":"1778",
+  "entropy":0.07072571099386794
+ },
+ {
+  "id":636,
+  "q":"In which year did Detroit's population peak?",
+  "ta":"1950",
+  "entropy":0.001606516236028489
+ },
+ {
+  "id":637,
+  "q":"In which year did the poet Rumi die?",
+  "ta":"1273",
+  "entropy":0.00012464429634938832
+ },
+ {
+  "id":638,
+  "q":"To what was the European Economic Community the precurser?",
+  "ta":"European Union",
+  "entropy":0.18446086262143746
+ },
+ {
+  "id":639,
+  "q":"What year did the USSR disband?",
+  "ta":"1991",
+  "entropy":0.000224520083819607
+ },
+ {
+  "id":640,
+  "q":"Michigan uses what letter to designate roads that connect major highways?",
+  "ta":"M",
+  "entropy":0.4965951440205244
+ },
+ {
+  "id":641,
+  "q":"Along with Venice and Pisa, what was a notable Italian maritime republic?",
+  "ta":"Genoa",
+  "entropy":0.020271438238372234
+ },
+ {
+  "id":642,
+  "q":"What was the cause of death on Chopin's death certificate?",
+  "ta":"tuberculosis",
+  "entropy":0.1568511596943805
+ },
+ {
+  "id":643,
+  "q":"When did the first Archivist start at the National Archives?",
+  "ta":"1934",
+  "entropy":0.04464457344951249
+ },
+ {
+  "id":644,
+  "q":"Were the European empires satisfied or unsatisfied by the Treaty of Nanjing?",
+  "ta":"unsatisfied",
+  "entropy":0.06916970420875561
+ },
+ {
+  "id":645,
+  "q":"How many days are counted between Passover and Shavuot?",
+  "ta":"49",
+  "entropy":0.038314166009545826
+ },
+ {
+  "id":646,
+  "q":"How many firefighters died in the World Trade Center attack?",
+  "ta":"343",
+  "entropy":0.00021853454829130452
+ },
+ {
+  "id":647,
+  "q":"After Estonia achieved independence what was made their state language?",
+  "ta":"Estonian",
+  "entropy":0.10034449242461284
+ },
+ {
+  "id":648,
+  "q":"What year marks Elizabeth's Diamond Jubilee?",
+  "ta":"2012",
+  "entropy":3.67403436878853e-05
+ },
+ {
+  "id":649,
+  "q":"The Community Party of China gained power in China, what year did it happen?",
+  "ta":"1949",
+  "entropy":5.162872072634925e-05
+ },
+ {
+  "id":650,
+  "q":"In subtractive methods, what metal covers the board and is then partially removed?",
+  "ta":"copper",
+  "entropy":0.7438530068583852
+ },
+ {
+  "id":651,
+  "q":"Which Enlightenment theorist was extended an invitation to live at the palace after being iprisoned by the French government?",
+  "ta":"Voltaire",
+  "entropy":0.09608185270542619
+ },
+ {
+  "id":652,
+  "q":"What is very similar to Valencian and is considered another variety of the same language?",
+  "ta":"Catalan",
+  "entropy":0.2759532027371272
+ },
+ {
+  "id":653,
+  "q":"What gene is responsible for coding for a sodium channel necessary for conducting pain nerve stimuli?",
+  "ta":"SCN9A",
+  "entropy":0.25862737816179293
+ },
+ {
+  "id":654,
+  "q":"Feynman wrote many books and gave many ___",
+  "ta":"lectures",
+  "entropy":0.06784724887278423
+ },
+ {
+  "id":655,
+  "q":"The Times is based in what major British city?",
+  "ta":"London",
+  "entropy":0.00593110006378806
+ },
+ {
+  "id":656,
+  "q":"Which test has fewer false positives: IGRAs or the Mantoux skin test?",
+  "ta":"IGRAs",
+  "entropy":0.06193210554306442
+ },
+ {
+  "id":657,
+  "q":"In what city was Chopin born and raised?",
+  "ta":"Warsaw",
+  "entropy":0.09197843732880834
+ },
+ {
+  "id":658,
+  "q":"Beyonc\u00e9's Pepsi commercial inspired which star to join Pepsi's global campaign in 2012?",
+  "ta":"Nicki Minaj",
+  "entropy":0.17973750467504515
+ },
+ {
+  "id":659,
+  "q":"The double bass, brass and percussion sections are predominately what gender?",
+  "ta":"male",
+  "entropy":0.04572210768735122
+ },
+ {
+  "id":660,
+  "q":"In order to be considered a fundamental change, a change in circumstances must have been what at the time of the adoption of the treaty?",
+  "ta":"unforeseen",
+  "entropy":0.14730518380810226
+ },
+ {
+  "id":661,
+  "q":"Who is the ultimate owner of Universal Studios?",
+  "ta":"Comcast",
+  "entropy":0.5525180134159694
+ },
+ {
+  "id":662,
+  "q":"Cape Canaveral Air Force Station is located in what state?",
+  "ta":"Florida",
+  "entropy":0.0218210072650193
+ },
+ {
+  "id":663,
+  "q":"In what state was Gary Gilmore executed?",
+  "ta":"Utah",
+  "entropy":0.026071657819386293
+ },
+ {
+  "id":664,
+  "q":"What was the nationality of Est\u00eav\u00e3o Gomes?",
+  "ta":"Portuguese",
+  "entropy":0.13006603395591282
+ },
+ {
+  "id":665,
+  "q":"What does FBI stand for?",
+  "ta":"Federal Bureau of Investigation",
+  "entropy":0.0033081291437245105
+ },
+ {
+  "id":666,
+  "q":"Which famed professional baseball player is known to have visited at Lighthouse Point Park in New Haven during the 1920's?",
+  "ta":"Babe Ruth",
+  "entropy":0.25805131078967125
+ },
+ {
+  "id":667,
+  "q":"What piece of information is almost always listed on a pub sign?",
+  "ta":"the name of the pub",
+  "entropy":0.19327311950550916
+ },
+ {
+  "id":668,
+  "q":"What kind of genetic material can be produced from retrotransposons?",
+  "ta":"RNA",
+  "entropy":0.4145640624830279
+ },
+ {
+  "id":669,
+  "q":"What did Renaissance painters call the pigment made from cochineal?",
+  "ta":"carmine",
+  "entropy":0.08695605116201753
+ },
+ {
+  "id":670,
+  "q":"Bermuda stands as a northern point in what susposed area of strange activity and disappearances?",
+  "ta":"Bermuda Triangle",
+  "entropy":0.006764882457416815
+ },
+ {
+  "id":671,
+  "q":"Which language did the Romans introduce to Galicia?",
+  "ta":"latin",
+  "entropy":0.16777346866034876
+ },
+ {
+  "id":672,
+  "q":"Korean Presbyterian missionaries being sent over seas are second in numbers to only which other country?",
+  "ta":"United States",
+  "entropy":0.17749689181559736
+ },
+ {
+  "id":673,
+  "q":"What person wrote The Incoherence of the Philosophers?",
+  "ta":"Al-Ghazali",
+  "entropy":0.23981087398114248
+ },
+ {
+  "id":674,
+  "q":"What other term is given to the director of studies?",
+  "ta":"tutor",
+  "entropy":0.3918917413538099
+ },
+ {
+  "id":675,
+  "q":"What former Arsenal player became manager in 1986?",
+  "ta":"George Graham",
+  "entropy":0.5824186648610261
+ },
+ {
+  "id":676,
+  "q":"What year was the Third French Republic established?",
+  "ta":"1870",
+  "entropy":0.0032967225864654138
+ },
+ {
+  "id":677,
+  "q":"How many feet above sea level is Oklahoma's highest point?",
+  "ta":"4,973",
+  "entropy":0.07960215167957141
+ },
+ {
+  "id":678,
+  "q":"What year was game theory established?",
+  "ta":"1928",
+  "entropy":0.0366666463326939
+ },
+ {
+  "id":679,
+  "q":"In what state is Argonne National Laboratory's Experimental Breeder Reactor I located?",
+  "ta":"Idaho",
+  "entropy":0.0777192970343092
+ },
+ {
+  "id":680,
+  "q":"In what year did New York cease the be the capital of the United States?",
+  "ta":"1790",
+  "entropy":0.004165315469973533
+ },
+ {
+  "id":681,
+  "q":"Bermuda is located in what ocean?",
+  "ta":"Atlantic Ocean",
+  "entropy":0.1064211680739921
+ },
+ {
+  "id":682,
+  "q":"When were US forces withdrawn from Vietnam?",
+  "ta":"1973",
+  "entropy":0.02038282142119494
+ },
+ {
+  "id":683,
+  "q":"In what year did Wigner win Nobel Prize?",
+  "ta":"1963",
+  "entropy":0.001486804190852601
+ },
+ {
+  "id":684,
+  "q":"What god was the father of Romulus and Remus?",
+  "ta":"Mars",
+  "entropy":0.7565907926983926
+ },
+ {
+  "id":685,
+  "q":"What annual parade takes place on the Rajpath each January?",
+  "ta":"Republic Day parade",
+  "entropy":0.2328127917473876
+ },
+ {
+  "id":686,
+  "q":"Which gender typically performs some form of courtship display?",
+  "ta":"male",
+  "entropy":0.16047953137862248
+ },
+ {
+  "id":687,
+  "q":"What is an organism that can regrow lost arms?",
+  "ta":"Starfish",
+  "entropy":0.4106872570674094
+ },
+ {
+  "id":688,
+  "q":"Who referred to acts of genocide in 1941?",
+  "ta":"Winston Churchill",
+  "entropy":0.45105745570420086
+ },
+ {
+  "id":689,
+  "q":"Which goddess was worshipped in Ephesus before Mary?",
+  "ta":"Artemis",
+  "entropy":0.06358590923243806
+ },
+ {
+  "id":690,
+  "q":"What is the official name of Portugal?",
+  "ta":"Portuguese Republic",
+  "entropy":0.3311291421845858
+ },
+ {
+  "id":691,
+  "q":"When did James I negotiate the Treaty of London?",
+  "ta":"1604",
+  "entropy":0.06299656130278414
+ },
+ {
+  "id":692,
+  "q":"When did the seven companies begin developing USB's?",
+  "ta":"1994",
+  "entropy":0.14946695251069922
+ },
+ {
+  "id":693,
+  "q":"In what year was the Pure Food and Drugs Act passed?",
+  "ta":"1906",
+  "entropy":5.060050619869392e-05
+ },
+ {
+  "id":694,
+  "q":"What year was the Republic of Ireland formed?",
+  "ta":"1949",
+  "entropy":0.0015902885079844395
+ },
+ {
+  "id":695,
+  "q":"In what year did The Catholic church begin diplomatic relations with the Methodist church?",
+  "ta":"1965",
+  "entropy":0.10034298014485085
+ },
+ {
+  "id":696,
+  "q":"What's the common name of polytetrafluoroethylene?",
+  "ta":"Teflon",
+  "entropy":0.002770304385282507
+ },
+ {
+  "id":697,
+  "q":"What is the most used language in Catalonia?",
+  "ta":"Spanish",
+  "entropy":0.5174759814966238
+ },
+ {
+  "id":698,
+  "q":"What was the name of the first sulfonamine antibiotic?",
+  "ta":"Prontosil",
+  "entropy":0.14059184341148578
+ },
+ {
+  "id":699,
+  "q":"The first successful water landing in the Indian Ocean by the Soviets was was when?",
+  "ta":"1968",
+  "entropy":0.1835094503362939
+ },
+ {
+  "id":700,
+  "q":"Who spoke the words of the Torah to Moses?",
+  "ta":"God",
+  "entropy":0.2550019805691904
+ },
+ {
+  "id":701,
+  "q":"The devastating wreck of the flotilla is said to have inspired what playwrite?",
+  "ta":"William Shakespeare",
+  "entropy":0.45020080981445765
+ },
+ {
+  "id":702,
+  "q":"When did the strife between Austria and Prussia erupt?",
+  "ta":"1866",
+  "entropy":0.11872345399423509
+ },
+ {
+  "id":703,
+  "q":"What is the nickname of the University of Tennessee, Knoxville athletic teams?",
+  "ta":"Volunteers",
+  "entropy":0.08486295172201944
+ },
+ {
+  "id":704,
+  "q":"What is the per capita tax imposed on free adult non-Muslim males known as?",
+  "ta":"jizya",
+  "entropy":0.2177132904012552
+ },
+ {
+  "id":705,
+  "q":"The Langone Medical Center is part of what college?",
+  "ta":"New York University",
+  "entropy":0.05563772583708316
+ },
+ {
+  "id":706,
+  "q":"In addition to dogs, what other animal is responsible for over 86,000 falls every year?",
+  "ta":"cats",
+  "entropy":0.7177723645434266
+ },
+ {
+  "id":707,
+  "q":"What year did the US lose its monopoly to the atomic bomb?",
+  "ta":"1949",
+  "entropy":0.0035796050564548196
+ },
+ {
+  "id":708,
+  "q":"What flew by Neptune in 1989? ",
+  "ta":"Voyager 2",
+  "entropy":0.055092950837758954
+ },
+ {
+  "id":709,
+  "q":"When did Peirce die?",
+  "ta":"1914",
+  "entropy":0.023231261270084902
+ },
+ {
+  "id":710,
+  "q":"Who's authority did Truman want to increase throughout the states?",
+  "ta":"federal",
+  "entropy":0.5242561416163933
+ },
+ {
+  "id":711,
+  "q":"In what year did the Crusade sack Constantinople?",
+  "ta":"1204",
+  "entropy":0.0009262015610195026
+ },
+ {
+  "id":712,
+  "q":"IBM has how many members on its Board of Directors?",
+  "ta":"14",
+  "entropy":0.011142392868579211
+ },
+ {
+  "id":713,
+  "q":"In what year did the Ottoman's have a victory at Kosovo?",
+  "ta":"1389",
+  "entropy":0.00024307328110778934
+ },
+ {
+  "id":714,
+  "q":"In English the first letter of a sentence is which type of letter?",
+  "ta":"capital",
+  "entropy":0.4366848831478602
+ },
+ {
+  "id":715,
+  "q":"Which character tortures Bond?",
+  "ta":"Blofeld",
+  "entropy":0.44658328241435713
+ },
+ {
+  "id":716,
+  "q":"Which city is home to Australia's largest and busiest seaport?",
+  "ta":"Melbourne",
+  "entropy":0.5453908529063671
+ },
+ {
+  "id":717,
+  "q":"Who was the first dog to orbit the earth in 1957?",
+  "ta":"Laika",
+  "entropy":0.11766103632025184
+ },
+ {
+  "id":718,
+  "q":"What Samanid dynasty capital was Avicenna born near?",
+  "ta":"Bukhara",
+  "entropy":0.011707954758387646
+ },
+ {
+  "id":719,
+  "q":"Who provides law enforcement within Tennessee's state parks?",
+  "ta":"Tennessee State Park Rangers",
+  "entropy":0.3631076732166102
+ },
+ {
+  "id":720,
+  "q":"What are the inhabitants of Melbourne called?",
+  "ta":"Melburnians",
+  "entropy":0.27645922081381125
+ },
+ {
+  "id":721,
+  "q":"Along with petroleum and iron ore, what resource was abundant in the RSFSR?",
+  "ta":"natural gas",
+  "entropy":0.3226120639723622
+ },
+ {
+  "id":722,
+  "q":"What is consideredt the most important part of maritime transport in middle east?",
+  "ta":"The Suez Canal",
+  "entropy":0.2908065908288075
+ },
+ {
+  "id":723,
+  "q":"How many people migrated between the newly created countries of India and Pakistan?",
+  "ta":"12 million",
+  "entropy":0.3587157760428969
+ },
+ {
+  "id":724,
+  "q":"Who founded the Han dynasty?",
+  "ta":"Liu Bang",
+  "entropy":0.027003554308542017
+ },
+ {
+  "id":725,
+  "q":"The English word Alps derives from what Latin Word? ",
+  "ta":"Alpes",
+  "entropy":0.11897693060985633
+ },
+ {
+  "id":726,
+  "q":"What year did the United Nations Earth Summit define \"biological diversity\"?",
+  "ta":"1992",
+  "entropy":2.2127726670541787e-05
+ },
+ {
+  "id":727,
+  "q":"When did Aerosmith's album Get A Grip come out?",
+  "ta":"1993",
+  "entropy":0.03625075681297826
+ },
+ {
+  "id":728,
+  "q":"What's the Indonesian word for \"office\"? ",
+  "ta":"kantor",
+  "entropy":0.12587227778732832
+ },
+ {
+  "id":729,
+  "q":"In what year did Tito co-found the Non-Aligned Movement?",
+  "ta":"1961",
+  "entropy":0.03291197845375329
+ },
+ {
+  "id":730,
+  "q":"Female insects reproductive system contain a pair of what?",
+  "ta":"ovaries",
+  "entropy":0.2282008148618012
+ },
+ {
+  "id":731,
+  "q":"When did the Hundred Years' War begin?",
+  "ta":"1337",
+  "entropy":4.32772055109427e-06
+ },
+ {
+  "id":732,
+  "q":"In what year did Cyprus join the European Union?",
+  "ta":"2004",
+  "entropy":0.003232380237213753
+ },
+ {
+  "id":733,
+  "q":"What supercontinent prevailed during the Permian era?",
+  "ta":"Pangaea",
+  "entropy":0.11382814014416655
+ },
+ {
+  "id":734,
+  "q":"In what decade was disco popular?",
+  "ta":"1970s",
+  "entropy":2.0375729613079623e-05
+ },
+ {
+  "id":735,
+  "q":"What year did Blackbeard run his ship aground in North Carolina?",
+  "ta":"1718",
+  "entropy":3.3270221096225785e-05
+ },
+ {
+  "id":736,
+  "q":"According to Eisenhower, all of Southeast Asia would become communist if the communist insurgency won in what country?",
+  "ta":"Vietnam",
+  "entropy":0.8210254733319378
+ },
+ {
+  "id":737,
+  "q":"In what year did the Motion Picture Association of America introduce its rating system?",
+  "ta":"1968",
+  "entropy":0.023723097457642936
+ },
+ {
+  "id":738,
+  "q":"In what year was the Eiffel Tower built?",
+  "ta":"1889",
+  "entropy":5.7198445118196124e-05
+ },
+ {
+  "id":739,
+  "q":"How many princely states were there in India in 1947?",
+  "ta":"565",
+  "entropy":0.10042229272750829
+ },
+ {
+  "id":740,
+  "q":"What year was the Academy of Science in France founded?",
+  "ta":"1635",
+  "entropy":0.12217948310091245
+ },
+ {
+  "id":741,
+  "q":"What is another name for the  United Kingdom of Great Britain and Northern Ireland?",
+  "ta":"United Kingdom",
+  "entropy":0.19005326992965324
+ },
+ {
+  "id":742,
+  "q":"What is the capital city of Norfolk Island?",
+  "ta":"Kingston",
+  "entropy":0.7160211991353471
+ },
+ {
+  "id":743,
+  "q":"In which US state is New Haven located?",
+  "ta":"Connecticut",
+  "entropy":0.21256095745788015
+ },
+ {
+  "id":744,
+  "q":"What does WMD stand for?",
+  "ta":"weapons of mass destruction",
+  "entropy":0.03587067548211564
+ },
+ {
+  "id":745,
+  "q":"How many of the relief team were from the State Seismological Bureau?",
+  "ta":"12",
+  "entropy":0.8040153905156446
+ },
+ {
+  "id":746,
+  "q":"Which famous emperor did Galen serve as a physician to?",
+  "ta":"Marcus Aurelius",
+  "entropy":0.20826846488792541
+ },
+ {
+  "id":747,
+  "q":"Which commander did Liu Bang defeat in the Battle of Gaixia?",
+  "ta":"Xiang Yu",
+  "entropy":0.025073498525513827
+ },
+ {
+  "id":748,
+  "q":"What country borders Egypt to the south?",
+  "ta":"Sudan",
+  "entropy":0.03736476209816005
+ },
+ {
+  "id":749,
+  "q":"To what part of the prey does Richard Dawkins refer to as the \"survival machine\"?",
+  "ta":"the body",
+  "entropy":0.572479746690144
+ },
+ {
+  "id":750,
+  "q":"What is the Michigan Stadium called colloquially?",
+  "ta":"The Big House",
+  "entropy":0.24141786585013147
+ },
+ {
+  "id":751,
+  "q":"When did Napoleon Bonaparte's empire finally collapse?",
+  "ta":"1815",
+  "entropy":0.021548333125550188
+ },
+ {
+  "id":752,
+  "q":"What officeholder selects the Deputy Lord Mayor?",
+  "ta":"the Lord Mayor",
+  "entropy":0.20863499938027816
+ },
+ {
+  "id":753,
+  "q":"What is the capital city of Sichuan?",
+  "ta":"Chengdu",
+  "entropy":0.12598589015670764
+ },
+ {
+  "id":754,
+  "q":"What is the official language of Estonia?",
+  "ta":"Estonian",
+  "entropy":0.0003695850996539238
+ },
+ {
+  "id":755,
+  "q":"What notable football player played at Notre Dame from 1916 to 1920?",
+  "ta":"George Gipp",
+  "entropy":0.3256524458823841
+ },
+ {
+  "id":756,
+  "q":"What is the code for the Unicode replacement character? ",
+  "ta":"U+FFFD",
+  "entropy":0.200811623915009
+ },
+ {
+  "id":757,
+  "q":"The study of syllable structure is part of what discipline?",
+  "ta":"phonology",
+  "entropy":0.10605669513615221
+ },
+ {
+  "id":758,
+  "q":"When did Cook visit New Zealand and claim the North Island?",
+  "ta":"1769",
+  "entropy":0.14346999524345294
+ },
+ {
+  "id":759,
+  "q":"What is the most common source of new genes in eukaryotic lineages?",
+  "ta":"gene duplication",
+  "entropy":0.40227045512549503
+ },
+ {
+  "id":760,
+  "q":"When were the Houston Astros formed?",
+  "ta":"1962",
+  "entropy":0.05196601997049505
+ },
+ {
+  "id":761,
+  "q":"Other than boats, what do people often build with wood?",
+  "ta":"houses",
+  "entropy":0.39844230520604884
+ },
+ {
+  "id":762,
+  "q":"What name was the Eastern Roman Empire also known by?",
+  "ta":"Byzantine Empire",
+  "entropy":0.0762365625359902
+ },
+ {
+  "id":763,
+  "q":"What city is the official capital of the National Capital Territory of Delhi?",
+  "ta":"New Delhi",
+  "entropy":0.10381531783555203
+ },
+ {
+  "id":764,
+  "q":"Slavic and Germanic languages also use a similar loanword from what source?",
+  "ta":"Latin",
+  "entropy":0.5868749015189352
+ },
+ {
+  "id":765,
+  "q":"What was Tito's form of communism called?",
+  "ta":"Titoism",
+  "entropy":0.06819185839133476
+ },
+ {
+  "id":766,
+  "q":"When was the Ottoman empire founded?",
+  "ta":"1299",
+  "entropy":0.0035001957711407973
+ },
+ {
+  "id":767,
+  "q":"In what year did Russian soldiers cross the Pruth River?",
+  "ta":"1853",
+  "entropy":0.09009841168127788
+ },
+ {
+  "id":768,
+  "q":"What is resistance to infection known technically as?",
+  "ta":"immunity",
+  "entropy":0.18246730924908502
+ },
+ {
+  "id":769,
+  "q":"What artistic style was prominent in New York in the 1950s?",
+  "ta":"abstract expressionism",
+  "entropy":0.06429991637794323
+ },
+ {
+  "id":770,
+  "q":"Roman Catholic population is predominant in which Asian country?",
+  "ta":"Philippines",
+  "entropy":0.6779551902596336
+ },
+ {
+  "id":771,
+  "q":"What is the official name of the Marshall Islands?",
+  "ta":"Republic of the Marshall Islands",
+  "entropy":0.09112764241172312
+ },
+ {
+  "id":772,
+  "q":"What general was fired for defying President Truman's containment strategy?",
+  "ta":"Douglas MacArthur",
+  "entropy":0.20471429969598742
+ },
+ {
+  "id":773,
+  "q":"In which year was the Warsaw Pact established?",
+  "ta":"1955",
+  "entropy":3.99180942238389e-05
+ },
+ {
+  "id":774,
+  "q":"Tango, candombe and murga are three main styles of what?",
+  "ta":"music",
+  "entropy":0.5872840199865151
+ },
+ {
+  "id":775,
+  "q":"In what year was the Convention on the Rights of the Child created?",
+  "ta":"1989",
+  "entropy":0.0009580339993232643
+ },
+ {
+  "id":776,
+  "q":"The policy of containment in Asia was aimed at what ideology?",
+  "ta":"Communism",
+  "entropy":0.20201967866288212
+ },
+ {
+  "id":777,
+  "q":"Somalia was one of the last countries on what continent to get connected tothe internet?",
+  "ta":"Africa",
+  "entropy":0.2540081616863402
+ },
+ {
+  "id":778,
+  "q":"Who collaborated with Freddie Mercury on the song Under Pressure?",
+  "ta":"David Bowie",
+  "entropy":0.3437603361101234
+ },
+ {
+  "id":779,
+  "q":"What is another term for the Amazigh?",
+  "ta":"Berber",
+  "entropy":0.030265858442756758
+ },
+ {
+  "id":780,
+  "q":"What is the name of the desert that is located in the driest region in the US?",
+  "ta":"Mojave Desert",
+  "entropy":0.14415145559032527
+ },
+ {
+  "id":781,
+  "q":"When was The Neverhood released?",
+  "ta":"1996",
+  "entropy":0.15017290863030944
+ },
+ {
+  "id":782,
+  "q":"What instrument was all of Chopin's compositions written for?",
+  "ta":"piano",
+  "entropy":0.05480263450015418
+ },
+ {
+  "id":783,
+  "q":"The headquarters what organization was done being build in 1952 in New York?",
+  "ta":"United Nations",
+  "entropy":0.12185227946273468
+ },
+ {
+  "id":784,
+  "q":"When had the Ukrainian Greek-Catholic Church been broken up by the Soviets?",
+  "ta":"1946",
+  "entropy":0.0001900253396501553
+ },
+ {
+  "id":785,
+  "q":"What is the term for how the church as a whole works?",
+  "ta":"ecclesiology",
+  "entropy":0.21814867876910082
+ },
+ {
+  "id":786,
+  "q":"When did France sell Oklahoma's land to the US?",
+  "ta":"1803",
+  "entropy":0.02816223362387225
+ },
+ {
+  "id":787,
+  "q":"What grain is a staple for residents near the coast of Guinea-Bissau?",
+  "ta":"Rice",
+  "entropy":0.6558656950980634
+ },
+ {
+  "id":788,
+  "q":"What was the name of the new musical style that emerged from New York in the 1970s?",
+  "ta":"hip hop",
+  "entropy":0.4295445207213922
+ },
+ {
+  "id":789,
+  "q":"Who directed 'Armageddon'?",
+  "ta":"Michael Bay",
+  "entropy":0.5099898768894939
+ },
+ {
+  "id":790,
+  "q":"When did Armenia adopt Christianity?",
+  "ta":"301 AD",
+  "entropy":0.01883579541009525
+ },
+ {
+  "id":791,
+  "q":"What locale in Memphis is know as the place where blues was born?",
+  "ta":"Beale Street",
+  "entropy":0.010027084394501418
+ },
+ {
+  "id":792,
+  "q":"The University of Kansas had the highest rated law school in which state?",
+  "ta":"Kansas",
+  "entropy":0.14305483356446377
+ },
+ {
+  "id":793,
+  "q":"What was the first skill Gautama learnt?",
+  "ta":"meditation",
+  "entropy":0.8066602113656351
+ },
+ {
+  "id":794,
+  "q":"What subject did Avicenna start studying at 16?",
+  "ta":"medicine",
+  "entropy":0.21395351548191163
+ },
+ {
+  "id":795,
+  "q":"What Georgia city was Kanye West born?",
+  "ta":"Atlanta",
+  "entropy":0.16313381600456053
+ },
+ {
+  "id":796,
+  "q":"How many Federal Reserve Banks exist in the United States?",
+  "ta":"12",
+  "entropy":2.3172996702809287e-06
+ },
+ {
+  "id":797,
+  "q":"What city in Montana has over 100,000 people?",
+  "ta":"Billings",
+  "entropy":0.05892530618060261
+ },
+ {
+  "id":798,
+  "q":"Noyce's IC was made up of what material?",
+  "ta":"silicon",
+  "entropy":0.128445971620342
+ },
+ {
+  "id":799,
+  "q":"The state hosts populations of birds of both endemic species and what?",
+  "ta":"migratory species",
+  "entropy":0.1570903344939442
+ },
+ {
+  "id":800,
+  "q":"What type of music is John Lee Hooker known for?",
+  "ta":"blues",
+  "entropy":0.09323355011698903
+ },
+ {
+  "id":801,
+  "q":"What type of music does Kraftwerk make?",
+  "ta":"electronic",
+  "entropy":0.8522841034943955
+ },
+ {
+  "id":802,
+  "q":"What year was Koch awarded a Nobel Prize?",
+  "ta":"1905",
+  "entropy":0.03367098421797297
+ },
+ {
+  "id":803,
+  "q":"When did Finland join the Russian Empire?",
+  "ta":"1809",
+  "entropy":0.00886574675186525
+ },
+ {
+  "id":804,
+  "q":"Although Dutch Low Saxon is similar to Low German, it's synchronically included with which language?",
+  "ta":"Dutch",
+  "entropy":0.2826707905872708
+ },
+ {
+  "id":805,
+  "q":"Who does the Islamic religion hold to be the One, Unique God?",
+  "ta":"Allah",
+  "entropy":0.4355851655321802
+ },
+ {
+  "id":806,
+  "q":"In what Central American country has cotton use been found from early times?",
+  "ta":"Mexico",
+  "entropy":0.5745292891109406
+ },
+ {
+  "id":807,
+  "q":"Who was the leader of the Scottish Reformation?",
+  "ta":"John Knox",
+  "entropy":0.19353871590763946
+ },
+ {
+  "id":808,
+  "q":"Whatyear did Victoria marry Prince Albert?",
+  "ta":"1840",
+  "entropy":0.00021336729646369
+ },
+ {
+  "id":809,
+  "q":"Who were targeted by restrictive laws passed in Southern states at the end of the 19th century?",
+  "ta":"African Americans",
+  "entropy":0.16867219001717026
+ },
+ {
+  "id":810,
+  "q":"What is the Islamic term for issuing a legal opinion?",
+  "ta":"fatwa",
+  "entropy":0.34588508771850296
+ },
+ {
+  "id":811,
+  "q":"Agriculture varies across the state because of the variation in what?",
+  "ta":"climate",
+  "entropy":0.4108279097534381
+ },
+ {
+  "id":812,
+  "q":"How many cultures does the Constitution of Bolivia recognize?",
+  "ta":"36",
+  "entropy":0.069604608944165
+ },
+ {
+  "id":813,
+  "q":"When did Celcil Woodham-Smith also write a well recieved biography about Victoria? ",
+  "ta":"1972",
+  "entropy":0.08334400468615231
+ },
+ {
+  "id":814,
+  "q":"In what year did Charles II ascend to the throne?",
+  "ta":"1660",
+  "entropy":0.00015391450722257777
+ },
+ {
+  "id":815,
+  "q":"What group was an influence to Roman culture?",
+  "ta":"Greeks",
+  "entropy":0.7394235457721062
+ },
+ {
+  "id":816,
+  "q":"Who published a Cyborg Manifesto?",
+  "ta":"Donna Haraway",
+  "entropy":0.21109316430013678
+ },
+ {
+  "id":817,
+  "q":"What year did Hudson first present his two-hour daylight saving theory to the Wellington Philosophical Society?",
+  "ta":"1895",
+  "entropy":0.03037101315121863
+ },
+ {
+  "id":818,
+  "q":"What is the official language of Guinea-Bissau?",
+  "ta":"Portuguese",
+  "entropy":0.10566599675931311
+ },
+ {
+  "id":819,
+  "q":"What year did Bell die?",
+  "ta":"1922",
+  "entropy":0.049241190613475413
+ },
+ {
+  "id":820,
+  "q":"When did Rome begin to use the Julian calendar?",
+  "ta":"45 BC",
+  "entropy":0.09428469822994646
+ },
+ {
+  "id":821,
+  "q":"To compare qualities, sound files are evaluated on a scale that ranges from 1 to what?",
+  "ta":"5",
+  "entropy":0.01061687150667991
+ },
+ {
+  "id":822,
+  "q":"What is the name of the rugby union in Paris?",
+  "ta":"Stade Fran\u00e7ais",
+  "entropy":0.16359526997668283
+ },
+ {
+  "id":823,
+  "q":"What city has the highest prices for property in Europe?",
+  "ta":"London",
+  "entropy":0.8413070156817617
+ },
+ {
+  "id":824,
+  "q":"When did William James die?",
+  "ta":"1910",
+  "entropy":0.0749324634495005
+ },
+ {
+  "id":825,
+  "q":"When did the first World War begin? ",
+  "ta":"1914",
+  "entropy":0.07189612731948311
+ },
+ {
+  "id":826,
+  "q":"When was the case of Lemon v. Kurtzman?",
+  "ta":"1971",
+  "entropy":0.0014264090164518345
+ },
+ {
+  "id":827,
+  "q":"When did El Salvador adopt the US Dollar as its currency?",
+  "ta":"2001",
+  "entropy":0.012893010506370308
+ },
+ {
+  "id":828,
+  "q":"What two metals are mixed to create Brass?",
+  "ta":"copper and zinc",
+  "entropy":0.21854211340831084
+ },
+ {
+  "id":829,
+  "q":"Who was soon allied with Caesar's adopted son following his death?",
+  "ta":"Mark Antony",
+  "entropy":0.2529643836524011
+ },
+ {
+  "id":830,
+  "q":"How many cantons are in Switzerland's federal directorial republic?",
+  "ta":"26",
+  "entropy":0.0009637913759611128
+ },
+ {
+  "id":831,
+  "q":"When did England annex the island of Jamaica from the Spanish?",
+  "ta":"1655",
+  "entropy":0.0013141717749475823
+ },
+ {
+  "id":832,
+  "q":"What has the West historically referred Iran as?",
+  "ta":"Persia",
+  "entropy":0.24381707758255142
+ },
+ {
+  "id":833,
+  "q":"Who wrote To Kill a Mockingbird?",
+  "ta":"Harper Lee",
+  "entropy":0.13295849267413618
+ },
+ {
+  "id":834,
+  "q":"From what language is North Germanic derived?",
+  "ta":"Old Norse",
+  "entropy":0.24886316090214605
+ },
+ {
+  "id":835,
+  "q":"In what year did the Marshall Islands receive sovereignty?",
+  "ta":"1986",
+  "entropy":0.001877354624113015
+ },
+ {
+  "id":836,
+  "q":"When was the German green party founded in West Germany?",
+  "ta":"1980",
+  "entropy":0.0816447305867693
+ },
+ {
+  "id":837,
+  "q":"What is the discipline taught in mantiq courses?",
+  "ta":"logic",
+  "entropy":0.6232076607311176
+ },
+ {
+  "id":838,
+  "q":"What is the main lanuage of Bern?",
+  "ta":"German",
+  "entropy":0.5134982109205272
+ },
+ {
+  "id":839,
+  "q":"What is the accepted source of knowledge in the Astika system?",
+  "ta":"Vedas",
+  "entropy":0.37839769217933056
+ },
+ {
+  "id":840,
+  "q":"Which Chinese admiral was related to the development of Islam in Indonesia & Malaya?",
+  "ta":"Admiral Zheng He",
+  "entropy":0.511849363510863
+ },
+ {
+  "id":841,
+  "q":"Who accused Eritrea of planting bombs at an African Union summit?",
+  "ta":"Ethiopia",
+  "entropy":0.6680962231489387
+ },
+ {
+  "id":842,
+  "q":"In what year did the first zeppelin make flight?",
+  "ta":"1900",
+  "entropy":0.07422002751196309
+ },
+ {
+  "id":843,
+  "q":"Who was a known composer of A cappella music in the 15th century?",
+  "ta":"Josquin des Prez",
+  "entropy":0.13393817066042238
+ },
+ {
+  "id":844,
+  "q":"Who was Apollo's mother?",
+  "ta":"Leto",
+  "entropy":0.17246760462627397
+ },
+ {
+  "id":845,
+  "q":"What is a well known NPO that helps people from low incomes become homeowners?",
+  "ta":"Habitat for Humanity",
+  "entropy":0.21943462251758894
+ },
+ {
+  "id":846,
+  "q":"What was Le Corbusier 's profession?",
+  "ta":"Architect",
+  "entropy":0.33719861195226664
+ },
+ {
+  "id":847,
+  "q":"Ann Arbor has been linked with which university?",
+  "ta":"University of Michigan",
+  "entropy":0.050532413769190355
+ },
+ {
+  "id":848,
+  "q":"What is Seattle's musical genre developed in the 1990s? ",
+  "ta":"grunge",
+  "entropy":0.17661417478113617
+ },
+ {
+  "id":849,
+  "q":"Until what year was the Academie royale de peinture et de sculpture the top art school?",
+  "ta":"1793",
+  "entropy":0.015597017295942818
+ },
+ {
+  "id":850,
+  "q":"Who headed the Nazis?",
+  "ta":"Adolf Hitler",
+  "entropy":0.20534860085612905
+ },
+ {
+  "id":851,
+  "q":"In what year did India gain independence?",
+  "ta":"1947",
+  "entropy":1.1279295545343701e-05
+ },
+ {
+  "id":852,
+  "q":"What is the German name of Operation Sea Lion?",
+  "ta":"Unternehmen Seel\u00f6we",
+  "entropy":0.16347527472932527
+ },
+ {
+  "id":853,
+  "q":"What is the transitional period between childhood and adulthood viewed as?",
+  "ta":"adolescence",
+  "entropy":0.029115665180382437
+ },
+ {
+  "id":854,
+  "q":"What country borders Eritrea in the west?",
+  "ta":"Sudan",
+  "entropy":0.32779459839777964
+ },
+ {
+  "id":855,
+  "q":"What share of the US digital music player market does iPod hold?",
+  "ta":"90%",
+  "entropy":0.46129034170756916
+ },
+ {
+  "id":856,
+  "q":"What group polled the 27 EU member states in 2010?",
+  "ta":"Eurobarometer",
+  "entropy":0.18912035672792668
+ },
+ {
+  "id":857,
+  "q":"What company produced nylon and acrylic in the 1930s and 1940s?",
+  "ta":"DuPont",
+  "entropy":0.11142380923626566
+ },
+ {
+  "id":858,
+  "q":"Where are the TImberwolves based?",
+  "ta":"Minnesota",
+  "entropy":0.4780266831560692
+ },
+ {
+  "id":859,
+  "q":"Which Tennessee city has the largest African-American population?",
+  "ta":"Memphis",
+  "entropy":0.12603776446539552
+ },
+ {
+  "id":860,
+  "q":"What substance settles and make beer clear after it ferments? ",
+  "ta":"yeast",
+  "entropy":0.3987700854145017
+ },
+ {
+  "id":861,
+  "q":"How many people make up the Guam legislation?",
+  "ta":"15",
+  "entropy":0.1430607343209297
+ },
+ {
+  "id":862,
+  "q":"[p\u02ed s\u02ed] and [p\u02b0 \u02b0p s\u02b0] are separate what?",
+  "ta":"phonemes",
+  "entropy":0.5222845354630083
+ },
+ {
+  "id":863,
+  "q":"In what year did the Presbyterian Church of Australia , the Congregational Union of Australia , and all the Methodist Church of Australasia merge?",
+  "ta":"1977",
+  "entropy":0.14436260899362588
+ },
+ {
+  "id":864,
+  "q":"Where does a eukaryote store the cell's DNA?",
+  "ta":"in the nucleus",
+  "entropy":0.18759590685600766
+ },
+ {
+  "id":865,
+  "q":"What color does a plant with chlorophyll appear to be?",
+  "ta":"green",
+  "entropy":0.0720619137664634
+ },
+ {
+  "id":866,
+  "q":"In what year did Ben Franklin write a satire suggesting firing cannons at sunrise to wake people up?",
+  "ta":"1784",
+  "entropy":0.05032549091217177
+ },
+ {
+  "id":867,
+  "q":"What is Armenia's biggest University?",
+  "ta":"Yerevan State University",
+  "entropy":0.1358410386663705
+ },
+ {
+  "id":868,
+  "q":"What magazine rated Beyonce as the most powerful female musician in 2015?",
+  "ta":"Forbes",
+  "entropy":0.5423578259821473
+ },
+ {
+  "id":869,
+  "q":"What is the term for the letter \u00fe?",
+  "ta":"thorn",
+  "entropy":0.5452723632636731
+ },
+ {
+  "id":870,
+  "q":"When was Hume born?",
+  "ta":"1711",
+  "entropy":0.009280942610484351
+ },
+ {
+  "id":871,
+  "q":"What famous monument is located in Trafalgar Square?",
+  "ta":"Nelson's Column",
+  "entropy":0.1849083853736597
+ },
+ {
+  "id":872,
+  "q":"In what year was a women's tournament added to the Summer Olympics?",
+  "ta":"1996",
+  "entropy":0.024248235174032736
+ },
+ {
+  "id":873,
+  "q":"Who was the Notre Dame men's basketball coach in 2014?",
+  "ta":"Mike Brey",
+  "entropy":0.3218297428995063
+ },
+ {
+  "id":874,
+  "q":"Which of Chopin's sisters would play music with him?",
+  "ta":"Ludwika",
+  "entropy":0.1501878599735182
+ },
+ {
+  "id":875,
+  "q":"When was the Michelin guide created?",
+  "ta":"1900",
+  "entropy":0.0038677292796110464
+ },
+ {
+  "id":876,
+  "q":"Where was John Edwards a senator?",
+  "ta":"North Carolina",
+  "entropy":0.13006610255385767
+ },
+ {
+  "id":877,
+  "q":"How many times did Barcelona win the Copa del Rey?",
+  "ta":"25",
+  "entropy":0.7999818202261444
+ },
+ {
+  "id":878,
+  "q":"When did the Sex Pistols break up?",
+  "ta":"1978",
+  "entropy":0.000647911297090766
+ },
+ {
+  "id":879,
+  "q":"What American invented the cotton gin?",
+  "ta":"Eli Whitney",
+  "entropy":0.1423450714585491
+ },
+ {
+  "id":880,
+  "q":"What year did Bill Clinton win North Carolina?",
+  "ta":"1992",
+  "entropy":0.010974148641784162
+ },
+ {
+  "id":881,
+  "q":"New Brunswick was split off from which province?",
+  "ta":"Nova Scotia",
+  "entropy":0.16694345017351095
+ },
+ {
+  "id":882,
+  "q":"In what year did the Human Development Report introduce the IHDI?",
+  "ta":"2010",
+  "entropy":0.006379673774837195
+ },
+ {
+  "id":883,
+  "q":"What scientific field tries to understand the mind and behavior?",
+  "ta":"Psychology",
+  "entropy":0.15441992257974668
+ },
+ {
+  "id":884,
+  "q":"Who wrote \"The Greatest Show on Earth: The Evidence for Evolution\"?",
+  "ta":"Richard Dawkins",
+  "entropy":0.27279837894764786
+ },
+ {
+  "id":885,
+  "q":"When was the 'education through recreation\" applied to childhood?",
+  "ta":"19th century",
+  "entropy":0.24828603542081856
+ },
+ {
+  "id":886,
+  "q":"In what year did Southampton lead preparations for the Invasion of Europe?",
+  "ta":"1944",
+  "entropy":0.10012167397958906
+ },
+ {
+  "id":887,
+  "q":"What is a notable brewery in Kent that owns hundreds of pubs?",
+  "ta":"Shepherd Neame",
+  "entropy":0.2860844777584293
+ },
+ {
+  "id":888,
+  "q":"What is the capital of Oklahoma?",
+  "ta":"Oklahoma City",
+  "entropy":0.007171495943301635
+ },
+ {
+  "id":889,
+  "q":"What feature of a piece of pine with more latewood would be more clear and pronounced?",
+  "ta":"growth rings",
+  "entropy":0.4092100942108967
+ },
+ {
+  "id":890,
+  "q":"Under what handle were Marvel's detective fiction comics published?",
+  "ta":"Marvel Mystery Comics",
+  "entropy":0.2980062851917591
+ },
+ {
+  "id":891,
+  "q":"What was the brand name of simvastatin?",
+  "ta":"Zocor",
+  "entropy":0.06144552932078379
+ },
+ {
+  "id":892,
+  "q":"What company sponsors the Thanksgiving Day parade?",
+  "ta":"Macy's",
+  "entropy":0.07646840044254724
+ },
+ {
+  "id":893,
+  "q":"What's the Dutch word for \"bird\"?",
+  "ta":"vogel",
+  "entropy":0.28030110522787866
+ },
+ {
+  "id":894,
+  "q":"Koch's conviction that human and bovine strains of TB were unrelated meant more people were exposed by drinking what?",
+  "ta":"milk",
+  "entropy":0.26688416567591366
+ },
+ {
+  "id":895,
+  "q":"In what year did Hayek come to London?",
+  "ta":"1931",
+  "entropy":0.004456794274699424
+ },
+ {
+  "id":896,
+  "q":"What disease killed almost a third of the population of Hispaniola in 1518?",
+  "ta":"Smallpox",
+  "entropy":0.22162323777989937
+ },
+ {
+  "id":897,
+  "q":"What political machine controlled New York politics in this era?",
+  "ta":"Tammany Hall",
+  "entropy":0.05166901202885487
+ },
+ {
+  "id":898,
+  "q":"What is the collective name for languages derived from Latin?",
+  "ta":"Romance languages",
+  "entropy":0.06866029675062398
+ },
+ {
+  "id":899,
+  "q":"What year was Uruguay consolidated as an independent state?",
+  "ta":"1828",
+  "entropy":0.03164340432007604
+ },
+ {
+  "id":900,
+  "q":"What year did the number of Tourists from china and the UK top the list?",
+  "ta":"2014",
+  "entropy":0.19987520645868598
+ },
+ {
+  "id":901,
+  "q":"What pope was involved in the Investiture Controversy?",
+  "ta":"Pope Gregory VII",
+  "entropy":0.06668204859621342
+ },
+ {
+  "id":902,
+  "q":"Who did Victoria try to convince Disraeli  to act against during the Russo-Turkish war?",
+  "ta":"Russia",
+  "entropy":0.8306849729953744
+ },
+ {
+  "id":903,
+  "q":"What genre was Spielberg's first film \"The Last Gunfight\"",
+  "ta":"Western",
+  "entropy":0.35498627115027037
+ },
+ {
+  "id":904,
+  "q":"John Glenn's spaceship was named what when he orbited the Earth?",
+  "ta":"Friendship 7",
+  "entropy":0.03987216282430569
+ },
+ {
+  "id":905,
+  "q":"As indentured servants improved the economy, there became a greater need to import more what?",
+  "ta":"slaves",
+  "entropy":0.6735618481609804
+ },
+ {
+  "id":906,
+  "q":"What is a group of endothermic vertebrates characterised by feathers and toothless beaked jaws?",
+  "ta":"Birds",
+  "entropy":0.5291241747948526
+ },
+ {
+  "id":907,
+  "q":"What team did Rooney transfer to?",
+  "ta":"Manchester United",
+  "entropy":0.2930156743167718
+ },
+ {
+  "id":908,
+  "q":"The regional office of the World Bank in India is located in what city?",
+  "ta":"New Delhi",
+  "entropy":0.1383220186876031
+ },
+ {
+  "id":909,
+  "q":"What is a brewery called that makes a small amount of beer?",
+  "ta":"microbrewery",
+  "entropy":0.2470718766078905
+ },
+ {
+  "id":910,
+  "q":"Tajwid deals with what aspect of the phonemes in the Quran?",
+  "ta":"pronunciation",
+  "entropy":0.8659043028547474
+ },
+ {
+  "id":911,
+  "q":"What year was the U.S. army organized?",
+  "ta":"1775",
+  "entropy":0.008643815770486259
+ },
+ {
+  "id":912,
+  "q":"New Delhi's service sector has expanded largely due to skilled workers that speak what language?",
+  "ta":"English",
+  "entropy":0.013977231881626674
+ },
+ {
+  "id":913,
+  "q":"What year did building begin of Fort Amsterdam on Manhattan Island?",
+  "ta":"1625",
+  "entropy":0.13936161862516788
+ },
+ {
+  "id":914,
+  "q":"what was the type of  Revolution that allowed Britian to move ahead of its European rivals?",
+  "ta":"Industrial Revolution",
+  "entropy":0.05084993339853029
+ },
+ {
+  "id":915,
+  "q":"Island records is a subsidiary of what group?",
+  "ta":"Universal Music Group",
+  "entropy":0.1592825211621838
+ },
+ {
+  "id":916,
+  "q":"What is the marketed name given in the meat industry when you involve a european or indian domestic cattle mixed with an American bison?",
+  "ta":"Beefalo",
+  "entropy":0.13898144697194073
+ },
+ {
+  "id":917,
+  "q":"Who founded the Spoleto Festival USA?",
+  "ta":"Gian Carlo Menotti",
+  "entropy":0.2178428061262113
+ },
+ {
+  "id":918,
+  "q":"When did the US declare independence?",
+  "ta":"1776",
+  "entropy":0.0010176410881555728
+ },
+ {
+  "id":919,
+  "q":"What does DRM stand for?",
+  "ta":"digital rights management",
+  "entropy":0.0200750421618943
+ },
+ {
+  "id":920,
+  "q":"What kind of particles make up every object in the world that can be touched?",
+  "ta":"atoms",
+  "entropy":0.2559298533471772
+ },
+ {
+  "id":921,
+  "q":"What is the name of the National postal service of Somalia?",
+  "ta":"Somali Post",
+  "entropy":0.2788667438403257
+ },
+ {
+  "id":922,
+  "q":"According to NPD, who has generally dominated the premium PC market?",
+  "ta":"Apple",
+  "entropy":0.47985335003799984
+ },
+ {
+  "id":923,
+  "q":"In what year did Portugal experience defeat in the War of the Oranges?",
+  "ta":"1801",
+  "entropy":0.15035329767521732
+ },
+ {
+  "id":924,
+  "q":"In what year did an Ottoman press produce its first book?",
+  "ta":"1729",
+  "entropy":0.2259200826702435
+ },
+ {
+  "id":925,
+  "q":"What is Plymouth's National Health Service hospital?",
+  "ta":"Derriford Hospital",
+  "entropy":0.18346327667315238
+ },
+ {
+  "id":926,
+  "q":"The Enlightenment is frequently linked to the French Revolution of what year?",
+  "ta":"1789",
+  "entropy":3.5689047516369085e-07
+ },
+ {
+  "id":927,
+  "q":"What religion do most Greek Cypriots identify with?",
+  "ta":"Greek Orthodox",
+  "entropy":0.4394800938288923
+ },
+ {
+  "id":928,
+  "q":"What sorts of telescopes completely avoid water vapor in Earth's atmosphere?",
+  "ta":"Space telescopes",
+  "entropy":0.4131661748469511
+ },
+ {
+  "id":929,
+  "q":"In what year did Nintendo reveal the start of development on what would become Twilight Princess?",
+  "ta":"2003",
+  "entropy":0.11632331399881124
+ },
+ {
+  "id":930,
+  "q":"In what year did New York become the United States capital?",
+  "ta":"1785",
+  "entropy":0.04812930275292409
+ },
+ {
+  "id":931,
+  "q":"What country is the birthplace of the Red Cross?",
+  "ta":"Switzerland",
+  "entropy":0.07757992097846618
+ },
+ {
+  "id":932,
+  "q":"When was slavery completely outlawed in the state of New York?",
+  "ta":"1827",
+  "entropy":0.001110749038329992
+ },
+ {
+  "id":933,
+  "q":"Paraneopter and Endopterygota are closely what?",
+  "ta":"related",
+  "entropy":0.22451888240963414
+ },
+ {
+  "id":934,
+  "q":"Special relativity says matter can disappear by conversion into what state?",
+  "ta":"energy",
+  "entropy":0.10597410389666347
+ },
+ {
+  "id":935,
+  "q":"Who took over directing 'Interstellar'?",
+  "ta":"Christopher Nolan",
+  "entropy":0.21973842684419595
+ },
+ {
+  "id":936,
+  "q":"In what year did Philip lose the Battle of Cynoscephalae?",
+  "ta":"197 BC",
+  "entropy":0.015853211343161363
+ },
+ {
+  "id":937,
+  "q":"Vaccination is a way in which what may be acquired?",
+  "ta":"immunity",
+  "entropy":0.9068765748015931
+ },
+ {
+  "id":938,
+  "q":"What does CD stand for?",
+  "ta":"Compact Disc",
+  "entropy":0.14456968752127658
+ },
+ {
+  "id":939,
+  "q":"What is another name for the Armenian Revolutionary Federation?",
+  "ta":"Dashnaktsutyun",
+  "entropy":0.17367308217918995
+ },
+ {
+  "id":940,
+  "q":"What year did Russia decide to never turn its clocks back?",
+  "ta":"2011",
+  "entropy":0.0692579075022276
+ },
+ {
+  "id":941,
+  "q":"When did Fidel Castro overthrow the Cuban government?",
+  "ta":"1959",
+  "entropy":0.0029597457325836046
+ },
+ {
+  "id":942,
+  "q":"Who helped \"graphic novel\" get public attention?",
+  "ta":"Will Eisner",
+  "entropy":0.012813114616956724
+ },
+ {
+  "id":943,
+  "q":"Which planet is compositionally similar to Neptune? ",
+  "ta":"Uranus",
+  "entropy":0.0049044153145490306
+ },
+ {
+  "id":944,
+  "q":"Along with Kenya, Djibouti and Somalia, in what Horn of Africa country do Somali people live?",
+  "ta":"Ethiopia",
+  "entropy":0.047516312245500895
+ },
+ {
+  "id":945,
+  "q":"What latin word was used to describe the cross used?",
+  "ta":"crux",
+  "entropy":0.22842949561272996
+ },
+ {
+  "id":946,
+  "q":"Outside what city did the Battle of Borodino occur?",
+  "ta":"Moscow",
+  "entropy":0.004023593009259344
+ },
+ {
+  "id":947,
+  "q":"In which year was gold convertability terminated?",
+  "ta":"1971",
+  "entropy":0.05541254853269263
+ },
+ {
+  "id":948,
+  "q":"Which mountain is a holy pilgrimage for both Hindus and Tibetans?",
+  "ta":"Mount Kailash",
+  "entropy":0.06425552688012856
+ },
+ {
+  "id":949,
+  "q":"What are logograms used in the writing of Chinese?",
+  "ta":"Chinese characters",
+  "entropy":0.3412431200850001
+ },
+ {
+  "id":950,
+  "q":"The Sykes\u2013Picot Agreement was signed in what year?",
+  "ta":"1916",
+  "entropy":0.0002520541031405868
+ },
+ {
+  "id":951,
+  "q":"What are primarily morphosyllabic?",
+  "ta":"Chinese characters",
+  "entropy":0.25179293749460036
+ },
+ {
+  "id":952,
+  "q":"What was the name of the US's Afghanistan operation?",
+  "ta":"Operation Enduring Freedom",
+  "entropy":0.09361389214071411
+ },
+ {
+  "id":953,
+  "q":"In which year did Sante Fe inhabitants return home from seeking refuge?",
+  "ta":"1692",
+  "entropy":0.19520645163059352
+ },
+ {
+  "id":954,
+  "q":"What was the first samurai armor called?",
+  "ta":"yoroi",
+  "entropy":0.4660708249825544
+ },
+ {
+  "id":955,
+  "q":"What is the name of Chopin's eldest sister?",
+  "ta":"Ludwika",
+  "entropy":0.06615617095989253
+ },
+ {
+  "id":956,
+  "q":"In what year was \"The Essence of Christianity\" written?",
+  "ta":"1841",
+  "entropy":0.024684347505027647
+ },
+ {
+  "id":957,
+  "q":"Britain wanted to retain control of the Suez Canal to help its importance in what region?",
+  "ta":"Middle East",
+  "entropy":0.22436854575010168
+ },
+ {
+  "id":958,
+  "q":"In what year did Eisenhower have a heart attack?",
+  "ta":"1955",
+  "entropy":0.00011524021559373704
+ },
+ {
+  "id":959,
+  "q":"Who was able to determine the circumference of the Earth?",
+  "ta":"Eratosthenes",
+  "entropy":0.06841910990602007
+ },
+ {
+  "id":960,
+  "q":"Who are the only players allowed to touch the ball with their hands?",
+  "ta":"goalkeepers",
+  "entropy":0.10022547149361628
+ },
+ {
+  "id":961,
+  "q":"How many state make up the United States?",
+  "ta":"50",
+  "entropy":1.8021493814845706e-06
+ },
+ {
+  "id":962,
+  "q":"Which country did Britain acquire Newfoundland and Acadia from?",
+  "ta":"France",
+  "entropy":0.4661621615579664
+ },
+ {
+  "id":963,
+  "q":"Most inhabitants of historic Moravia considered themselves as what?",
+  "ta":"Czechs",
+  "entropy":0.20619791636620935
+ },
+ {
+  "id":964,
+  "q":"What is the largest lake in Switzerland?",
+  "ta":"Lake Geneva",
+  "entropy":0.04966298943086517
+ },
+ {
+  "id":965,
+  "q":"Who was the labor leader of the Teamsters?",
+  "ta":"Jimmy Hoffa",
+  "entropy":0.12863226581304346
+ },
+ {
+  "id":966,
+  "q":"Along with drama and melodrama, in what filmmaking genre does emotion play an important role?",
+  "ta":"romance",
+  "entropy":0.5703587104619687
+ },
+ {
+  "id":967,
+  "q":"When did the Notre Dame marching band form?",
+  "ta":"1846",
+  "entropy":0.1345749775101176
+ },
+ {
+  "id":968,
+  "q":"The vast majority of the Jewish victims of the Holocaust spoke which language?",
+  "ta":"Yiddish",
+  "entropy":0.13322815911016408
+ },
+ {
+  "id":969,
+  "q":"What aided the rapid development of explanations of chemical processes by Clausius, Gibbs and Nernst?",
+  "ta":"Thermodynamics",
+  "entropy":0.29529602028747154
+ },
+ {
+  "id":970,
+  "q":"What European national ancestry was claimed by 45% of Tennessee residents in 1980?",
+  "ta":"English",
+  "entropy":0.20120598727421135
+ },
+ {
+  "id":971,
+  "q":"In what year did the Sweet Adelines become an international group?",
+  "ta":"1953",
+  "entropy":0.2074341397211456
+ },
+ {
+  "id":972,
+  "q":"In the Paleocene period Greenland was joined to which continent?",
+  "ta":"North America",
+  "entropy":0.1344118666212874
+ },
+ {
+  "id":973,
+  "q":"In which battle did Pelayos defeat the Moors?",
+  "ta":"Battle of Covadonga",
+  "entropy":0.17243822298701916
+ },
+ {
+  "id":974,
+  "q":"The CPU is an abbreviation for what?",
+  "ta":"central processing unit",
+  "entropy":0.003372045640687931
+ },
+ {
+  "id":975,
+  "q":"What year did the Football Association form?",
+  "ta":"1863",
+  "entropy":3.016380011969546e-06
+ },
+ {
+  "id":976,
+  "q":"What percentage of recovery of bitumen is by oil wells?",
+  "ta":"80%",
+  "entropy":0.4794494260678217
+ },
+ {
+  "id":977,
+  "q":"The U.E. employment rate was 10.2% in October 2009, which was the highest rate since what year?",
+  "ta":"1983",
+  "entropy":0.05717064494568801
+ },
+ {
+  "id":978,
+  "q":"What language family is Somali a part of?",
+  "ta":"Afro-Asiatic",
+  "entropy":0.14189571288124472
+ },
+ {
+  "id":979,
+  "q":"He instituted a series of what regarding the Prussian military?",
+  "ta":"reforms",
+  "entropy":0.26281454721991254
+ },
+ {
+  "id":980,
+  "q":"What year was the International Chopin Piano Competition founded?",
+  "ta":"1927",
+  "entropy":0.010373456924204924
+ },
+ {
+  "id":981,
+  "q":"Which Greek historian made that notation?",
+  "ta":"Thucydides",
+  "entropy":0.21818426094834242
+ },
+ {
+  "id":982,
+  "q":"What year did Elizabeth I grant the charter to Raleigh to travel to North Carolina?",
+  "ta":"1584",
+  "entropy":0.000629341913290137
+ },
+ {
+  "id":983,
+  "q":"What East Asian philosophy emphasized virtuous leadership? ",
+  "ta":"Confucianism",
+  "entropy":0.10898179972173817
+ },
+ {
+  "id":984,
+  "q":"In what year did the parliament of Scotland adopt the Scots Confession?",
+  "ta":"1560",
+  "entropy":0.047878163457911245
+ },
+ {
+  "id":985,
+  "q":"Bell's goal was to instruct the deaf to speak and not use what?",
+  "ta":"sign language",
+  "entropy":0.1559372739129792
+ },
+ {
+  "id":986,
+  "q":"When was the Airline Deregulation act?",
+  "ta":"1978",
+  "entropy":0.0002973702164393307
+ },
+ {
+  "id":987,
+  "q":"What is the dominant language of science?",
+  "ta":"English",
+  "entropy":0.35494051011680455
+ },
+ {
+  "id":988,
+  "q":"What instrument can you use to examine the microstructure of the brain?",
+  "ta":"microscope",
+  "entropy":0.2712933205651128
+ },
+ {
+  "id":989,
+  "q":"Which insect hinders livestock development?",
+  "ta":"tsetse fly",
+  "entropy":0.2899587529495059
+ },
+ {
+  "id":990,
+  "q":" What must match between the transmission line and elements?",
+  "ta":"impedance",
+  "entropy":0.6976381221437712
+ },
+ {
+  "id":991,
+  "q":"When was the Charlottetown Accord signed?",
+  "ta":"1992",
+  "entropy":0.03415931697876687
+ },
+ {
+  "id":992,
+  "q":"The Great Mississippi occurred during what year?",
+  "ta":"1927",
+  "entropy":0.024325527676966194
+ },
+ {
+  "id":993,
+  "q":"What educational institution is at home in Seattle?",
+  "ta":"University of Washington",
+  "entropy":0.018575791874906784
+ },
+ {
+  "id":994,
+  "q":"When was the Nigerian EFCC created?",
+  "ta":"2003",
+  "entropy":0.11771600655968335
+ },
+ {
+  "id":995,
+  "q":"What Portuguese explorer visited India in 1498?",
+  "ta":"Vasco da Gama",
+  "entropy":0.024711449209902706
+ },
+ {
+  "id":996,
+  "q":"What is the father of a litter referred as?",
+  "ta":"sire",
+  "entropy":0.5967713104179825
+ },
+ {
+  "id":997,
+  "q":"When was the Young Turk Revolution?",
+  "ta":"1908",
+  "entropy":0.0007696587513931763
+ },
+ {
+  "id":998,
+  "q":"The gladiator mosaic is on par with the Alexander mosaic in which city?",
+  "ta":"Pompeii",
+  "entropy":0.3320047899069796
+ },
+ {
+  "id":999,
+  "q":"Leotards are an example of what type of garment?",
+  "ta":"sportswear",
+  "entropy":0.31314088119979133
+ }
+]
