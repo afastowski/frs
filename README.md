@@ -43,12 +43,10 @@ Before running the code, you need to set the following environment variables:
 If you find our work useful, please cite our paper:
 
 ```
-@inproceedings{
-fastowski2025from,
-title={From Confidence to Collapse in {LLM} Factual Robustness},
-author={Alina Fastowski and Bardh Prenkaj and Gjergji Kasneci},
-booktitle={The 2025 Conference on Empirical Methods in Natural Language Processing},
-year={2025},
-url={https://openreview.net/forum?id=r17fkWB2QM}
+@article{fastowski2025confidence,
+  title={From Confidence to Collapse in LLM Factual Robustness},
+  author={Fastowski, Alina and Prenkaj, Bardh and Kasneci, Gjergji},
+  journal={arXiv preprint arXiv:2508.16267},
+  year={2025}
 }
 ```
